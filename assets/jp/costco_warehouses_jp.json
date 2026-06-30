@@ -1,0 +1,1889 @@
+[
+  {
+    "id": "costco-jp-costcojapanamagasakiwarehouse",
+    "name": "Amagasaki",
+    "address": "兵庫県尼崎市次屋3-13-55, Amagasaki, Japan, 661-0965",
+    "country": "JP",
+    "region": null,
+    "city": "Amagasaki",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.742,
+    "lon": 135.443784,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanAmagasakiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanchibanewtownwarehouse",
+    "name": "Chiba New Town",
+    "address": "千葉県印西市泉野3-1186-4, Chiba New Town, Japan, 270-1360",
+    "country": "JP",
+    "region": null,
+    "city": "Chiba New Town",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.806155,
+    "lon": 140.128457,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanChibaNewtownWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanchubuwarehouse",
+    "name": "Chubu Airport",
+    "address": "愛知県常滑市りんくう町1-25-14, Chubu Airport, Japan, 479-0882",
+    "country": "JP",
+    "region": null,
+    "city": "Chubu Airport",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.888606,
+    "lon": 136.825873,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanChubuWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapangifuhashimawarehouse",
+    "name": "Gifu Hashima",
+    "address": "岐阜県羽島市上中町長間2422-1, Gifu Hashima, Japan, 501-6311",
+    "country": "JP",
+    "region": null,
+    "city": "Gifu Hashima",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.304075,
+    "lon": 136.697818,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanGifuHashimaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanhamamatsuwarehouse",
+    "name": "Hamamatsu",
+    "address": "静岡県浜松市中央区上西町1020-28, Hamamatsu, Japan, 435-0048",
+    "country": "JP",
+    "region": null,
+    "city": "Hamamatsu",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.724361,
+    "lon": 137.764444,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanHamamatsuWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanhigashiomiwarehouse",
+    "name": "Higashiomi",
+    "address": "滋賀県東近江市中小路町201-1, Higashiomi, Japan, 527-0045",
+    "country": "JP",
+    "region": null,
+    "city": "Higashiomi",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.1029499,
+    "lon": 136.2308481,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanHigashiomiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanhiroshimawarehouse",
+    "name": "Hiroshima",
+    "address": "広島県広島市南区南蟹屋2-3-4, Hiroshima, Japan, 732-0803",
+    "country": "JP",
+    "region": null,
+    "city": "Hiroshima",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.390528,
+    "lon": 132.484465,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanHiroshimaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanhisayamawarehouse",
+    "name": "Hisayama",
+    "address": "福岡県糟屋郡久山町大字山田字高柳1152-1【トリアス久山 西ゾーン内】, Hisayama, Japan, 811-2502",
+    "country": "JP",
+    "region": null,
+    "city": "Hisayama",
+    "timezone": "Asia/Tokyo",
+    "lat": 33.6525079,
+    "lon": 130.4871172,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanHisayamaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanhitachinakawarehouse",
+    "name": "Hitachinaka",
+    "address": "茨城県ひたちなか市新光町41-2, Hitachinaka, Japan, 312-0005",
+    "country": "JP",
+    "region": null,
+    "city": "Hitachinaka",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.399947,
+    "lon": 140.584664,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanHitachinakaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanimizuwarehouse",
+    "name": "Imizu",
+    "address": "富山県射水市上野1001番, Imizu, Japan, 939-0322",
+    "country": "JP",
+    "region": null,
+    "city": "Imizu",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.690972,
+    "lon": 137.086972,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanImizuWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanirumawarehouse",
+    "name": "Iruma",
+    "address": "埼玉県入間市宮寺3169-2, Iruma, Japan, 358-0014",
+    "country": "JP",
+    "region": null,
+    "city": "Iruma",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.811218,
+    "lon": 139.379121,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanIrumaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanishikariwarehouse",
+    "name": "Ishikari",
+    "address": "北海道石狩市新港南2丁目733番地１, Ishikari, Japan, 061-3244",
+    "country": "JP",
+    "region": null,
+    "city": "Ishikari",
+    "timezone": "Asia/Tokyo",
+    "lat": 43.1834671,
+    "lon": 141.3096024,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanIshikariWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanizumiwarehouse",
+    "name": "Izumi",
+    "address": "大阪府和泉市あゆみ野4-4-45, Izumi, Japan, 594-1157",
+    "country": "JP",
+    "region": null,
+    "city": "Izumi",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.435301,
+    "lon": 135.446672,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanIzumiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankadomawarehouse",
+    "name": "Kadoma",
+    "address": "大阪府門真市松生町1番5号, Kadoma, Japan, 571-0044",
+    "country": "JP",
+    "region": null,
+    "city": "Kadoma",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.7291889,
+    "lon": 135.5836849,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanKadomaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankaminoyamawarehouse",
+    "name": "Kaminoyama",
+    "address": "山形県上山市みはらしの丘21番, Kaminoyama, Japan, 999-3107",
+    "country": "JP",
+    "region": null,
+    "city": "Kaminoyama",
+    "timezone": "Asia/Tokyo",
+    "lat": 38.184796,
+    "lon": 140.297147,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKaminoyamaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankanazawawarehouse",
+    "name": "Kanazawa Seaside",
+    "address": "神奈川県横浜市金沢区幸浦 2-6, Kanazawa Seaside, Japan, 236-0003",
+    "country": "JP",
+    "region": null,
+    "city": "Kanazawa Seaside",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.362561,
+    "lon": 139.646947,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKanazawaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankawasakiwarehouse",
+    "name": "Kawasaki",
+    "address": "神奈川県川崎市川崎区池上新町3-1-4, Kawasaki, Japan, 210-0832",
+    "country": "JP",
+    "region": null,
+    "city": "Kawasaki",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.522377,
+    "lon": 139.732507,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKawasakiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankisarazuwarehouse",
+    "name": "Kisarazu",
+    "address": "千葉県木更津市瓜倉823番地（金田西2街区1画地）, Kisarazu, Japan, 292-0007",
+    "country": "JP",
+    "region": null,
+    "city": "Kisarazu",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.42755,
+    "lon": 139.915129,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKisarazuWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankitakyushuwarehouse",
+    "name": "Kitakyushu",
+    "address": "福岡県北九州市八幡西区本城学研台1-2-12, Kitakyushu, Japan, 807-0807",
+    "country": "JP",
+    "region": null,
+    "city": "Kitakyushu",
+    "timezone": "Asia/Tokyo",
+    "lat": 33.88807,
+    "lon": 130.721382,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKitakyushuWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankobewarehouse",
+    "name": "Kobe",
+    "address": "兵庫県神戸市垂水区多聞町字小束山868-26, Kobe, Japan, 655-0001",
+    "country": "JP",
+    "region": null,
+    "city": "Kobe",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.669976,
+    "lon": 135.054973,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKobeWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankumamotomifunewarehouse",
+    "name": "Kumamoto Mifune",
+    "address": "熊本県上益城郡御船町大字小坂字宮田689-1, Kumamoto Mifune, Japan, 861-3202",
+    "country": "JP",
+    "region": null,
+    "city": "Kumamoto Mifune",
+    "timezone": "Asia/Tokyo",
+    "lat": 32.7293108,
+    "lon": 130.7799123,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKumamotoMifuneWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapankyotoyawatawarehouse",
+    "name": "Kyoto Yawata",
+    "address": "京都府八幡市欽明台北5番地, Kyoto Yawata, Japan, 614-8294",
+    "country": "JP",
+    "region": null,
+    "city": "Kyoto Yawata",
+    "timezone": "Asia/Tokyo",
+    "lat": 34.841695,
+    "lon": 135.714635,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanKyotoYawataWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanmaebashiwarehouse",
+    "name": "Maebashi",
+    "address": "群馬県前橋市鶴光路町137-2, Maebashi, Japan, 379-2141",
+    "country": "JP",
+    "region": null,
+    "city": "Maebashi",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.332819,
+    "lon": 139.093856,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanMaebashiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanmakuhariwarehouse",
+    "name": "Makuhari",
+    "address": "千葉県千葉市美浜区豊砂1-4, Makuhari, Japan, 261-0024",
+    "country": "JP",
+    "region": null,
+    "city": "Makuhari",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.655169,
+    "lon": 140.027938,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanMakuhariWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanmeiwawarehouse",
+    "name": "Meiwa",
+    "address": "群馬県邑楽郡明和町矢島35-1, Meiwa, Japan, 370-0712",
+    "country": "JP",
+    "region": null,
+    "city": "Meiwa",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.2148004,
+    "lon": 139.5119156,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanMeiwaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanmibuwarehouse",
+    "name": "Mibu",
+    "address": "栃木県下都賀郡壬生町大字安塚3360, Mibu, Japan, 321-0201",
+    "country": "JP",
+    "region": null,
+    "city": "Mibu",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.4619024,
+    "lon": 139.842598536,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanMibuWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanminamialpsiwarehouse",
+    "name": "Minami Alps",
+    "address": "山梨県南アルプス市寺部2200-1, Minami Alps, Japan, 400-0337",
+    "country": "JP",
+    "region": null,
+    "city": "Minami Alps",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.6122332,
+    "lon": 138.4843116,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanMinamiAlpsiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanmoriyamawarehouse",
+    "name": "Moriyama",
+    "address": "愛知県名古屋市守山区中志段味特定土地区画整理組合地区内70街区1-1, Moriyama, Japan, 463-0002",
+    "country": "JP",
+    "region": null,
+    "city": "Moriyama",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.2516997,
+    "lon": 137.0269139,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanMoriyamaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapannonoichiwarehouse",
+    "name": "Nonoichi",
+    "address": "石川県野々市市柳町301-1, Nonoichi, Japan, 921-8848",
+    "country": "JP",
+    "region": null,
+    "city": "Nonoichi",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.528361,
+    "lon": 136.5815,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanNonoichiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanogoriiwarehouse",
+    "name": "Ogori",
+    "address": "福岡県小郡市上岩田818-3, Ogori, Japan, 838-0121",
+    "country": "JP",
+    "region": null,
+    "city": "Ogori",
+    "timezone": "Asia/Tokyo",
+    "lat": 33.4046494,
+    "lon": 130.5884681,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanOgoriiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanokinawananjowarehouse",
+    "name": "Okinawa Nanjo",
+    "address": "沖縄県南城市つきしろIC南土地区画整理事業地内1街区1, Okinawa Nanjo, Japan, 901-0601",
+    "country": "JP",
+    "region": null,
+    "city": "Okinawa Nanjo",
+    "timezone": "Asia/Tokyo",
+    "lat": 26.1558362,
+    "lon": 127.7870984,
+    "canonical_maps_url": null,
+    "external_place_id": "CostcoJapanOkinawaNanjoWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapansapporowarehouse",
+    "name": "Sapporo",
+    "address": "北海道札幌市清田区美しが丘一条9-3-1, Sapporo, Japan, 004-0811",
+    "country": "JP",
+    "region": null,
+    "city": "Sapporo",
+    "timezone": "Asia/Tokyo",
+    "lat": 42.977274,
+    "lon": 141.466332,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanSapporoWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanshinmisatowarehouse",
+    "name": "Shinmisato",
+    "address": "埼玉県三郷市新三郷ららシティ3-1-2, Shinmisato, Japan, 341-0009",
+    "country": "JP",
+    "region": null,
+    "city": "Shinmisato",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.861039,
+    "lon": 139.864172,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanShinmisatoWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapantamasakaiwarehouse",
+    "name": "Tamasakai",
+    "address": "東京都町田市小山ヶ丘3-6-1, Tamasakai, Japan, 194-0215",
+    "country": "JP",
+    "region": null,
+    "city": "Tamasakai",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.602044,
+    "lon": 139.376585,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanTamasakaiWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapantomiyawarehouse",
+    "name": "Tomiya",
+    "address": "宮城県富谷市高屋敷26, Tomiya, Japan, 981-3313",
+    "country": "JP",
+    "region": null,
+    "city": "Tomiya",
+    "timezone": "Asia/Tokyo",
+    "lat": 38.392992,
+    "lon": 140.875784,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanTomiyaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapantsukubawarehouse",
+    "name": "Tsukuba",
+    "address": "茨城県つくば市学園の森2-19, Tsukuba, Japan, 305-0816",
+    "country": "JP",
+    "region": null,
+    "city": "Tsukuba",
+    "timezone": "Asia/Tokyo",
+    "lat": 36.096642,
+    "lon": 140.079934,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanTsukubaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-jp-costcojapanzamawarehouse",
+    "name": "Zama",
+    "address": "神奈川県座間市東原1-13-3, Zama, Japan, 252-0004",
+    "country": "JP",
+    "region": null,
+    "city": "Zama",
+    "timezone": "Asia/Tokyo",
+    "lat": 35.482304,
+    "lon": 139.426736,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoJapanZamaWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  }
+]

@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "costco-kr-856",
+    "name": "Busan",
+    "address": "부산광역시 수영구 구락로 137, (망미동 195-1), Busan, South Korea, 48212",
+    "country": "KR",
+    "region": null,
+    "city": "Busan",
+    "timezone": "Asia/Seoul",
+    "lat": 35.1785594,
+    "lon": 129.1131993,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse856",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-052",
+    "name": "Cheonan",
+    "address": "충청남도 천안시 서북구 3공단 6로 77, (차암동 438), Cheonan, South Korea, 31085",
+    "country": "KR",
+    "region": null,
+    "city": "Cheonan",
+    "timezone": "Asia/Seoul",
+    "lat": 36.84258,
+    "lon": 127.105224,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse052",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-063",
+    "name": "Cheongna",
+    "address": "인천 서구 첨단서로 188, (청라동 12-2), Cheongna, South Korea, 22756",
+    "country": "KR",
+    "region": null,
+    "city": "Cheongna",
+    "timezone": "Asia/Seoul",
+    "lat": 37.5396377,
+    "lon": 126.6165795,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse063",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-851",
+    "name": "Daegu",
+    "address": "대구광역시 북구 검단로 97, (산격동 1817), Daegu, South Korea, 41516",
+    "country": "KR",
+    "region": null,
+    "city": "Daegu",
+    "timezone": "Asia/Seoul",
+    "lat": 35.9063933,
+    "lon": 128.6159164,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse851",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-059",
+    "name": "DaeguInnovationCity",
+    "address": "대구광역시 동구 첨단로 10, (신서동 1187), DaeguInnovationCity, South Korea, 41069",
+    "country": "KR",
+    "region": null,
+    "city": "DaeguInnovationCity",
+    "timezone": "Asia/Seoul",
+    "lat": 35.8770503,
+    "lon": 128.7307368,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse059",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 570,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-852",
+    "name": "Daejeon",
+    "address": "대전광역시 중구 오류로 41, (오류동 116-3), Daejeon, South Korea, 34906",
+    "country": "KR",
+    "region": null,
+    "city": "Daejeon",
+    "timezone": "Asia/Seoul",
+    "lat": 36.324444,
+    "lon": 127.403515,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse852",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-053",
+    "name": "Euijeongbu",
+    "address": "경기도 의정부시 용민로 489번길 9, (민락동 903-1), Euijeongbu, South Korea, 11815",
+    "country": "KR",
+    "region": null,
+    "city": "Euijeongbu",
+    "timezone": "Asia/Seoul",
+    "lat": 37.750644,
+    "lon": 127.119474,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse053",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-061",
+    "name": "Gimhae",
+    "address": "경상남도 김해시 주촌면 선천남로 16, (천곡리 1522), Gimhae, South Korea, 51025",
+    "country": "KR",
+    "region": null,
+    "city": "Gimhae",
+    "timezone": "Asia/Seoul",
+    "lat": 35.2356,
+    "lon": 128.8387,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse061",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-062",
+    "name": "Gocheok",
+    "address": "서울특별시 구로구 경인로43길 49, (고척동 100-7), Gocheok, South Korea, 08226",
+    "country": "KR",
+    "region": null,
+    "city": "Gocheok",
+    "timezone": "Asia/Seoul",
+    "lat": 37.4974,
+    "lon": 126.861,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse062",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-056",
+    "name": "Gongse",
+    "address": "경기도 용인시 기흥구 탑실로 38, (공세동 734-1), Gongse, South Korea, 17084",
+    "country": "KR",
+    "region": null,
+    "city": "Gongse",
+    "timezone": "Asia/Seoul",
+    "lat": 37.2383731,
+    "lon": 127.1058574,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse056",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-051",
+    "name": "Gwangmyeong",
+    "address": "경기도 광명시 일직로 40, (일직동 163-3), Gwangmyeong, South Korea, 14347",
+    "country": "KR",
+    "region": null,
+    "city": "Gwangmyeong",
+    "timezone": "Asia/Seoul",
+    "lat": 37.420739,
+    "lon": 126.886415,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse051",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 480,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-060",
+    "name": "Hanam",
+    "address": "경기도 하남시 미사강변중앙로 40, (풍산동 609), Hanam, South Korea, 12938",
+    "country": "KR",
+    "region": null,
+    "city": "Hanam",
+    "timezone": "Asia/Seoul",
+    "lat": 37.5506306,
+    "lon": 127.1915575,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse060",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-855",
+    "name": "Ilsan",
+    "address": "경기도 고양시 일산동구 장백로 25, (백석동 1312), Ilsan, South Korea, 10449",
+    "country": "KR",
+    "region": null,
+    "city": "Ilsan",
+    "timezone": "Asia/Seoul",
+    "lat": 37.6404891,
+    "lon": 126.7861402,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse855",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-064",
+    "name": "Pyeongtaek",
+    "address": "경기도 평택시 경기대로 975, (장당동 153-1), Pyeongtaek, South Korea, 17784",
+    "country": "KR",
+    "region": null,
+    "city": "Pyeongtaek",
+    "timezone": "Asia/Seoul",
+    "lat": 37.0358,
+    "lon": 127.0692,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse064",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-854",
+    "name": "Sangbong",
+    "address": "서울특별시 중랑구 망우로 336, (상봉동 81), Sangbong, South Korea, 02150",
+    "country": "KR",
+    "region": null,
+    "city": "Sangbong",
+    "timezone": "Asia/Seoul",
+    "lat": 37.5968633,
+    "lon": 127.0880572,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse854",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-058",
+    "name": "Sejong",
+    "address": "세종특별자치시 종합운동장 1로 14, (대평동 584-7), Sejong, South Korea, 30154",
+    "country": "KR",
+    "region": null,
+    "city": "Sejong",
+    "timezone": "Asia/Seoul",
+    "lat": 36.4679813,
+    "lon": 127.2668772,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse058",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-057",
+    "name": "Songdo",
+    "address": "인천 연수구 컨벤시아대로230번길 60, (송도동 98), Songdo, South Korea, 22009",
+    "country": "KR",
+    "region": null,
+    "city": "Songdo",
+    "timezone": "Asia/Seoul",
+    "lat": 37.3902286,
+    "lon": 126.6333036,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse057",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-050",
+    "name": "Ulsan",
+    "address": "울산광역시 북구 진장유통로 78-12, (진장동 283-3), Ulsan, South Korea, 44248",
+    "country": "KR",
+    "region": null,
+    "city": "Ulsan",
+    "timezone": "Asia/Seoul",
+    "lat": 35.577283,
+    "lon": 129.357973,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse050",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-853",
+    "name": "Yangjae",
+    "address": "서울특별시 서초구 양재대로 159, (양재동 217-6), Yangjae, South Korea, 06772",
+    "country": "KR",
+    "region": null,
+    "city": "Yangjae",
+    "timezone": "Asia/Seoul",
+    "lat": 37.4620183,
+    "lon": 127.0340753,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse853",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 480,
+        "close_minutes": 1320
+      }
+    ]
+  },
+  {
+    "id": "costco-kr-850",
+    "name": "Yangpyung",
+    "address": "서울특별시 영등포구 선유로 156, (양평동 3가 65), Yangpyung, South Korea, 07255",
+    "country": "KR",
+    "region": null,
+    "city": "Yangpyung",
+    "timezone": "Asia/Seoul",
+    "lat": 37.528066,
+    "lon": 126.892092,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoKoreaWarehouse850",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1320
+      }
+    ]
+  }
+]

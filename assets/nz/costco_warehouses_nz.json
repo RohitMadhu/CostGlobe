@@ -1,0 +1,53 @@
+[
+  {
+    "id": "costco-nz-701",
+    "name": "Auckland",
+    "address": "2 Gunton Drive, Westgate, New Zealand, 0814",
+    "country": "NZ",
+    "region": null,
+    "city": "Westgate",
+    "timezone": "Pacific/Auckland",
+    "lat": -36.81080699884275,
+    "lon": 174.60858704972705,
+    "canonical_maps_url": null,
+    "external_place_id": "701",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1110
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      }
+    ]
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "costco-ca-1217",
+    "name": "E Calgary Calgary, AB Warehouse",
+    "address": "75 EAST HILLS BLVD SE, CALGARY, AB T2A 6J8",
+    "country": "CA",
+    "region": "AB",
+    "city": "Calgary",
+    "timezone": "America/Edmonton",
+    "lat": 51.04271327,
+    "lon": -113.9168985,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2075%20EAST%20HILLS%20BLVD%20SE%2C%20CALGARY%2C%20AB%20T2A%206J8",
+    "external_place_id": "1217",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-251",
+    "name": "S Calgary Calgary, AB Warehouse",
+    "address": "99 HERITAGE GATE SE, CALGARY, AB T2H 3A7",
+    "country": "CA",
+    "region": "AB",
+    "city": "Calgary",
+    "timezone": "America/Edmonton",
+    "lat": 50.98956876,
+    "lon": -114.0459116,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2099%20HERITAGE%20GATE%20SE%2C%20CALGARY%2C%20AB%20T2H%203A7",
+    "external_place_id": "251",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  }
+]

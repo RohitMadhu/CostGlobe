@@ -1,0 +1,359 @@
+[
+  {
+    "id": "costco-cn-5571",
+    "name": "深圳",
+    "address": "广东省深圳市龙华区民达路68号",
+    "country": "CN",
+    "region": "Guangdong",
+    "city": "深圳",
+    "timezone": "Asia/Shanghai",
+    "lat": 22.626641,
+    "lon": 114.013784,
+    "canonical_maps_url": null,
+    "external_place_id": "5571",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-cn-5575",
+    "name": "南京",
+    "address": "南京市江宁区吉印大道3788号",
+    "country": "CN",
+    "region": "Jiangsu",
+    "city": "南京",
+    "timezone": "Asia/Shanghai",
+    "lat": 31.879753,
+    "lon": 118.873145,
+    "canonical_maps_url": null,
+    "external_place_id": "5575",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-cn-5564",
+    "name": "苏州",
+    "address": "江苏省苏州市高新区城际路9号",
+    "country": "CN",
+    "region": "Jiangsu",
+    "city": "苏州",
+    "timezone": "Asia/Shanghai",
+    "lat": 31.363823,
+    "lon": 120.53492,
+    "canonical_maps_url": null,
+    "external_place_id": "5564",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-cn-5559",
+    "name": "上海浦东",
+    "address": "上海市浦东新区康新公路5178号",
+    "country": "CN",
+    "region": "Shanghai",
+    "city": "上海浦东",
+    "timezone": "Asia/Shanghai",
+    "lat": 31.131624,
+    "lon": 121.616855,
+    "canonical_maps_url": null,
+    "external_place_id": "5559",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-cn-5557",
+    "name": "上海闵行",
+    "address": "上海市闵行区朱建路235号",
+    "country": "CN",
+    "region": "Shanghai",
+    "city": "上海闵行",
+    "timezone": "Asia/Shanghai",
+    "lat": 31.217607,
+    "lon": 121.276344,
+    "canonical_maps_url": null,
+    "external_place_id": "5557",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-cn-5573",
+    "name": "宁波",
+    "address": "浙江省宁波市鄞州区首南东路1998号",
+    "country": "CN",
+    "region": "Zhejiang",
+    "city": "宁波",
+    "timezone": "Asia/Shanghai",
+    "lat": 29.798344,
+    "lon": 121.602124,
+    "canonical_maps_url": null,
+    "external_place_id": "5573",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  },
+  {
+    "id": "costco-cn-5567",
+    "name": "杭州",
+    "address": "浙江省杭州市萧山区宁围街道鸿达路63号",
+    "country": "CN",
+    "region": "Zhejiang",
+    "city": "杭州",
+    "timezone": "Asia/Shanghai",
+    "lat": 30.234997,
+    "lon": 120.304654,
+    "canonical_maps_url": null,
+    "external_place_id": "5567",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      }
+    ]
+  }
+]

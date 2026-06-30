@@ -1,0 +1,19 @@
+{
+  "url": "https://www.google.com/maps/place/Costco+Wholesale/@40.6557617,-74.0092635,17z/data=!3m1!4b1!4m6!3m5!1s0x89c25ab8b1538913:0xb2823f5dbd75f07f!8m2!3d40.6557617!4d-74.0092635!16s%2Fg%2F1th5kcmy?hl=en&entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D",
+  "title": "Costco Wholesale",
+  "secondaryTitle": "Updates from customers",
+  "address": "976 3rd Ave, Brooklyn, NY 11232",
+  "website": "costco.com",
+  "phone": "(718) 965-7603",
+  "hours": {},
+  "limitedView": false,
+  "busyPhrases": [
+    "Popular times",
+    "Currently 63% busy"
+  ],
+  "currentPopularity": 63,
+  "currentUsualPopularity": 54,
+  "currentPopularityDay": "Tuesday",
+  "currentPopularityTime": "7 PM",
+  "classification": "busy_text_visible"
+}

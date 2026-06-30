@@ -1,0 +1,2959 @@
+{
+  "records": [
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/nj/hackensack/bd/729",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2080%20S%20RIVER%20ST%2C%20HACKENSACK%2C%20NJ%2007601-6954",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/nj/hackensack/bd/729#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "HACKENSACK",
+          "addressRegion": "NJ",
+          "postalCode": "07601-6954",
+          "streetAddress": "80 S RIVER ST"
+        },
+        "description": "Shop Costco's Hackensack, NJ location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "40.87639008",
+          "longitude": "-74.03887121"
+        },
+        "name": "Hackensack Business Center Hackensack, NJ Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/nj/hackensack/bd/729#hours"
+          }
+        ],
+        "telephone": "(201) 296-3044",
+        "url": "https://www.costcobusinessdelivery.com/w/-/nj/hackensack/bd/729"
+      },
+      "title": "Hackensack Business Center Hackensack, NJ Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/mi/southfield/bd/1663",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2021110%20NORTHWESTERN%20HWY%2C%20SOUTHFIELD%2C%20MI%2048075-5013",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/mi/southfield/bd/1663#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "SOUTHFIELD",
+          "addressRegion": "MI",
+          "postalCode": "48075-5013",
+          "streetAddress": "21110 NORTHWESTERN HWY"
+        },
+        "description": "Shop Costco's Southfield, MI location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "42.447734581720425",
+          "longitude": "-83.20456013556013"
+        },
+        "name": "Southfield Business Center Southfield, MI Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/mi/southfield/bd/1663#hours"
+          }
+        ],
+        "telephone": "(248) 233-8431",
+        "url": "https://www.costcobusinessdelivery.com/w/-/mi/southfield/bd/1663"
+      },
+      "title": "Southfield Business Center Southfield, MI Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ga/morrow/bd/579",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201700%20MOUNT%20ZION%20RD%2C%20MORROW%2C%20GA%2030260-3014",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ga/morrow/bd/579#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "MORROW",
+          "addressRegion": "GA",
+          "postalCode": "30260-3014",
+          "streetAddress": "1700 MOUNT ZION RD"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ga/morrow/bd/579#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": "(678) 422-9906"
+          }
+        ],
+        "description": "Shop Costco's Morrow, GA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "33.57211196",
+          "longitude": "-84.33365782"
+        },
+        "name": "Morrow Business Center Morrow, GA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ga/morrow/bd/579#hours"
+          }
+        ],
+        "telephone": "(678) 201-0003",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ga/morrow/bd/579"
+      },
+      "title": "Morrow Business Center Morrow, GA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/il/chicago/bd/580",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207300%20S%20CICERO%20AVE%2C%20CHICAGO%2C%20IL%2060629-5817",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/il/chicago/bd/580#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "CHICAGO",
+          "addressRegion": "IL",
+          "postalCode": "60629-5817",
+          "streetAddress": "7300 S CICERO AVE"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/il/chicago/bd/580#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Chicago, IL location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "41.75878519",
+          "longitude": "-87.74459082"
+        },
+        "name": "Bedford Park Business Center Chicago, IL Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/il/chicago/bd/580#hours"
+          }
+        ],
+        "telephone": "(708) 552-9010",
+        "url": "https://www.costcobusinessdelivery.com/w/-/il/chicago/bd/580"
+      },
+      "title": "Bedford Park Business Center Chicago, IL Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/mo/st-louis/bd/1665",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%208421%20ST%20JOHN%20INDUSTRIAL%20LANE%2C%20ST.%20LOUIS%2C%20MO%2063114-4550",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/mo/st-louis/bd/1665#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "ST. LOUIS",
+          "addressRegion": "MO",
+          "postalCode": "63114-4550",
+          "streetAddress": "8421 ST JOHN INDUSTRIAL LANE"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/mo/st-louis/bd/1665#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's St. Louis, MO location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "38.704879",
+          "longitude": "-90.334843"
+        },
+        "name": "St John Business Center St. Louis, MO Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/mo/st-louis/bd/1665#hours"
+          }
+        ],
+        "telephone": "(314) 219-1195",
+        "url": "https://www.costcobusinessdelivery.com/w/-/mo/st-louis/bd/1665"
+      },
+      "title": "St John Business Center St. Louis, MO Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/fl/orlando/bd/651",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202101%20WATERBRIDGE%20BLVD%2C%20ORLANDO%2C%20FL%2032837-9283",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/fl/orlando/bd/651#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "ORLANDO",
+          "addressRegion": "FL",
+          "postalCode": "32837-9283",
+          "streetAddress": "2101 WATERBRIDGE BLVD"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/fl/orlando/bd/651#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Orlando, FL location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "28.40404658",
+          "longitude": "-81.40614041"
+        },
+        "name": "Orlando Business Center Orlando, FL Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/fl/orlando/bd/651#hours"
+          }
+        ],
+        "telephone": "(407) 586-7271",
+        "url": "https://www.costcobusinessdelivery.com/w/-/fl/orlando/bd/651"
+      },
+      "title": "Orlando Business Center Orlando, FL Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/mn/minneapolis/bd/652",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203311%20BROADWAY%20ST%20NE%2C%20MINNEAPOLIS%2C%20MN%2055413-4553",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/mn/minneapolis/bd/652#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "MINNEAPOLIS",
+          "addressRegion": "MN",
+          "postalCode": "55413-4553",
+          "streetAddress": "3311 BROADWAY ST NE"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/mn/minneapolis/bd/652#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Minneapolis, MN location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "45.00039617",
+          "longitude": "-93.21626094"
+        },
+        "name": "Minneapolis Business Center Minneapolis, MN Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/mn/minneapolis/bd/652#hours"
+          }
+        ],
+        "telephone": "(651) 502-7600",
+        "url": "https://www.costcobusinessdelivery.com/w/-/mn/minneapolis/bd/652"
+      },
+      "title": "Minneapolis Business Center Minneapolis, MN Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/tx/dallas/bd/655",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%208282%20PARK%20LN%2C%20DALLAS%2C%20TX%2075231-6023",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/tx/dallas/bd/655#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "DALLAS",
+          "addressRegion": "TX",
+          "postalCode": "75231-6023",
+          "streetAddress": "8282 PARK LN"
+        },
+        "description": "Shop Costco's Dallas, TX location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "32.86888258",
+          "longitude": "-96.76383365"
+        },
+        "name": "Dallas Business Center Dallas, TX Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/tx/dallas/bd/655#hours"
+          }
+        ],
+        "telephone": "(469) 498-6623",
+        "url": "https://www.costcobusinessdelivery.com/w/-/tx/dallas/bd/655"
+      },
+      "title": "Dallas Business Center Dallas, TX Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/tx/stafford/bd/1487",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2012717%20NETWORK%20DR%2C%20STAFFORD%2C%20TX%2077477-1738",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/tx/stafford/bd/1487#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "STAFFORD",
+          "addressRegion": "TX",
+          "postalCode": "77477-1738",
+          "streetAddress": "12717 NETWORK DR"
+        },
+        "description": "Shop Costco's Stafford, TX location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "29.63782024",
+          "longitude": "-95.57688291"
+        },
+        "name": "Stafford Business Center Stafford, TX Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/tx/stafford/bd/1487#hours"
+          }
+        ],
+        "telephone": "(346) 309-3871",
+        "url": "https://www.costcobusinessdelivery.com/w/-/tx/stafford/bd/1487"
+      },
+      "title": "Stafford Business Center Stafford, TX Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/co/denver/bd/650",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20400%20S%20ZUNI%20ST%2C%20DENVER%2C%20CO%2080223-1969",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/co/denver/bd/650#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "DENVER",
+          "addressRegion": "CO",
+          "postalCode": "80223-1969",
+          "streetAddress": "400 S ZUNI ST"
+        },
+        "description": "Shop Costco's Denver, CO location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "39.70884378",
+          "longitude": "-105.0138643"
+        },
+        "name": "Denver Business Center Denver, CO Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/co/denver/bd/650#hours"
+          }
+        ],
+        "telephone": "(303) 830-4529",
+        "url": "https://www.costcobusinessdelivery.com/w/-/co/denver/bd/650"
+      },
+      "title": "Denver Business Center Denver, CO Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/az/phoenix/bd/827",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203801%20N%2033RD%20AVE%2C%20PHOENIX%2C%20AZ%2085017-4508",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/az/phoenix/bd/827#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "PHOENIX",
+          "addressRegion": "AZ",
+          "postalCode": "85017-4508",
+          "streetAddress": "3801 N 33RD AVE"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/az/phoenix/bd/827#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Phoenix, AZ location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "33.491791",
+          "longitude": "-112.12838"
+        },
+        "name": "Phoenix Business Center Phoenix, AZ Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/az/phoenix/bd/827#hours"
+          }
+        ],
+        "telephone": "(480) 293-2123",
+        "url": "https://www.costcobusinessdelivery.com/w/-/az/phoenix/bd/827"
+      },
+      "title": "Phoenix Business Center Phoenix, AZ Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/nv/las-vegas/bd/563",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20222%20S%20MARTIN%20L%20KING%20BLVD%2C%20LAS%20VEGAS%2C%20NV%2089106-4305",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/nv/las-vegas/bd/563#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "LAS VEGAS",
+          "addressRegion": "NV",
+          "postalCode": "89106-4305",
+          "streetAddress": "222 S MARTIN L KING BLVD"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/nv/las-vegas/bd/563#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Las Vegas, NV location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "36.17164508",
+          "longitude": "-115.1620639"
+        },
+        "name": "Las Vegas Business Center Las Vegas, NV Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/nv/las-vegas/bd/563#hours"
+          }
+        ],
+        "telephone": "(702) 384-6247",
+        "url": "https://www.costcobusinessdelivery.com/w/-/nv/las-vegas/bd/563"
+      },
+      "title": "Las Vegas Business Center Las Vegas, NV Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/ontario/bd/947",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203680%20E%20GUASTI%20RD%2C%20ONTARIO%2C%20CA%2091761-3708",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/ontario/bd/947#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "ONTARIO",
+          "addressRegion": "CA",
+          "postalCode": "91761-3708",
+          "streetAddress": "3680 E GUASTI RD"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/ontario/bd/947#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": "(909) 789-1255"
+          }
+        ],
+        "description": "Shop Costco's Ontario, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "34.06393134",
+          "longitude": "-117.5729052"
+        },
+        "name": "Ontario Business Center Ontario, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/ontario/bd/947#hours"
+          }
+        ],
+        "telephone": "(909) 789-1221",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/ontario/bd/947"
+      },
+      "title": "Ontario Business Center Ontario, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/san-marcos/bd/1581",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20150%20S.%20BENT%20AVE%2C%20SAN%20MARCOS%2C%20CA%2092078-1202",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/san-marcos/bd/1581#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "SAN MARCOS",
+          "addressRegion": "CA",
+          "postalCode": "92078-1202",
+          "streetAddress": "150 S. BENT AVE"
+        },
+        "description": "Shop Costco's San Marcos, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "33.13745264",
+          "longitude": "-117.1841061"
+        },
+        "name": "San Marcos Business Center San Marcos, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/san-marcos/bd/1581#hours"
+          }
+        ],
+        "telephone": "(760) 410-5681",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/san-marcos/bd/1581"
+      },
+      "title": "San Marcos Business Center San Marcos, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/san-diego/bd/578",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207803%20OTHELLO%20AVE%2C%20SAN%20DIEGO%2C%20CA%2092111-3709",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/san-diego/bd/578#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "SAN DIEGO",
+          "addressRegion": "CA",
+          "postalCode": "92111-3709",
+          "streetAddress": "7803 OTHELLO AVE"
+        },
+        "description": "Shop Costco's San Diego, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "32.81627172",
+          "longitude": "-117.1528837"
+        },
+        "name": "San Diego Business Center San Diego, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/san-diego/bd/578#hours"
+          }
+        ],
+        "telephone": "(858) 810-5835",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/san-diego/bd/578"
+      },
+      "title": "San Diego Business Center San Diego, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/westminster/bd/943",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2013225%20BEACH%20BLVD%2C%20WESTMINSTER%2C%20CA%2092683-9210",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/westminster/bd/943#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "WESTMINSTER",
+          "addressRegion": "CA",
+          "postalCode": "92683-9210",
+          "streetAddress": "13225 BEACH BLVD"
+        },
+        "description": "Shop Costco's Westminster, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "33.76905632",
+          "longitude": "-117.9928498"
+        },
+        "name": "Westminster Business Center Westminster, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/westminster/bd/943#hours"
+          }
+        ],
+        "telephone": "(657) 400-7006",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/westminster/bd/943"
+      },
+      "title": "Westminster Business Center Westminster, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/commerce/bd/569",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%206333%20TELEGRAPH%20RD%2C%20COMMERCE%2C%20CA%2090040-2513",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/commerce/bd/569#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "COMMERCE",
+          "addressRegion": "CA",
+          "postalCode": "90040-2513",
+          "streetAddress": "6333 TELEGRAPH RD"
+        },
+        "department": [
+          {
+            "@type": "FastFoodRestaurant",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/commerce/bd/569#address",
+            "name": "Food Court",
+            "telephone": "(323) 767-2650"
+          },
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/commerce/bd/569#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Commerce, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "33.99473793",
+          "longitude": "-118.1409049"
+        },
+        "name": "Commerce Business Center Commerce, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/commerce/bd/569#hours"
+          }
+        ],
+        "telephone": "(323) 767-2640",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/commerce/bd/569"
+      },
+      "title": "Commerce Business Center Commerce, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/north-hollywood/bd/653",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2011428%20SHERMAN%20WAY%2C%20NORTH%20HOLLYWOOD%2C%20CA%2091605-5807",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/north-hollywood/bd/653#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "NORTH HOLLYWOOD",
+          "addressRegion": "CA",
+          "postalCode": "91605-5807",
+          "streetAddress": "11428 SHERMAN WAY"
+        },
+        "department": [
+          {
+            "@type": "FastFoodRestaurant",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/north-hollywood/bd/653#address",
+            "name": "Food Court",
+            "telephone": "(818) 423-7099"
+          }
+        ],
+        "description": "Shop Costco's North Hollywood, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "34.20002236",
+          "longitude": "-118.3799325"
+        },
+        "name": "Burbank Business Center North Hollywood, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/north-hollywood/bd/653#hours"
+          }
+        ],
+        "telephone": "(818) 423-7082",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/north-hollywood/bd/653"
+      },
+      "title": "Burbank Business Center North Hollywood, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/hawthorne/bd/564",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2012530%20PRAIRIE%20AVE%2C%20HAWTHORNE%2C%20CA%2090250-4638",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/hawthorne/bd/564#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "HAWTHORNE",
+          "addressRegion": "CA",
+          "postalCode": "90250-4638",
+          "streetAddress": "12530 PRAIRIE AVE"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/hawthorne/bd/564#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Hawthorne, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "33.91863689",
+          "longitude": "-118.34312"
+        },
+        "name": "Hawthorne Business Center Hawthorne, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/hawthorne/bd/564#hours"
+          }
+        ],
+        "telephone": "(310) 220-8826",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/hawthorne/bd/564"
+      },
+      "title": "Hawthorne Business Center Hawthorne, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/wa/lynnwood/bd/115",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2019105%20HIGHWAY%2099%2C%20LYNNWOOD%2C%20WA%2098036-5228",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/wa/lynnwood/bd/115#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "LYNNWOOD",
+          "addressRegion": "WA",
+          "postalCode": "98036-5228",
+          "streetAddress": "19105 HIGHWAY 99"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/wa/lynnwood/bd/115#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": "(425) 640-7747"
+          }
+        ],
+        "description": "Shop Costco's Lynnwood, WA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "47.82565564",
+          "longitude": "-122.3104726"
+        },
+        "name": "Lynnwood Business Center Lynnwood, WA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/wa/lynnwood/bd/115#hours"
+          }
+        ],
+        "telephone": "(425) 640-7700",
+        "url": "https://www.costcobusinessdelivery.com/w/-/wa/lynnwood/bd/115"
+      },
+      "title": "Lynnwood Business Center Lynnwood, WA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/wa/fife/bd/767",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203900%2020TH%20ST%20E%2C%20FIFE%2C%20WA%2098424-1818",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/wa/fife/bd/767#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "FIFE",
+          "addressRegion": "WA",
+          "postalCode": "98424-1818",
+          "streetAddress": "3900 20TH ST E"
+        },
+        "description": "Shop Costco's Fife, WA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "47.23829293",
+          "longitude": "-122.3740171"
+        },
+        "name": "Fife Business Center Fife, WA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/wa/fife/bd/767#hours"
+          }
+        ],
+        "telephone": "(253) 719-1950",
+        "url": "https://www.costcobusinessdelivery.com/w/-/wa/fife/bd/767"
+      },
+      "title": "Fife Business Center Fife, WA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/sacramento/bd/893",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203360%20EL%20CAMINO%20AVE%2C%20SACRAMENTO%2C%20CA%2095821-6308",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/sacramento/bd/893#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "SACRAMENTO",
+          "addressRegion": "CA",
+          "postalCode": "95821-6308",
+          "streetAddress": "3360 EL CAMINO AVE"
+        },
+        "description": "Shop Costco's Sacramento, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "38.60793781",
+          "longitude": "-121.3859483"
+        },
+        "name": "Sacramento Business Center Sacramento, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/sacramento/bd/893#hours"
+          }
+        ],
+        "telephone": "(916) 426-4560",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/sacramento/bd/893"
+      },
+      "title": "Sacramento Business Center Sacramento, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/san-jose/bd/848",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202376%20S%20EVERGREEN%20LOOP%2C%20SAN%20JOSE%2C%20CA%2095122-4030",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/san-jose/bd/848#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "SAN JOSE",
+          "addressRegion": "CA",
+          "postalCode": "95122-4030",
+          "streetAddress": "2376 S EVERGREEN LOOP"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/san-jose/bd/848#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's San Jose, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "37.31796462",
+          "longitude": "-121.8113073"
+        },
+        "name": "San Jose Business Center San Jose, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/san-jose/bd/848#hours"
+          }
+        ],
+        "telephone": "(669) 236-4679",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/san-jose/bd/848"
+      },
+      "title": "San Jose Business Center San Jose, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/hayward/bd/823",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2022330%20HATHAWAY%20AVE%2C%20HAYWARD%2C%20CA%2094541-4861",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/hayward/bd/823#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "HAYWARD",
+          "addressRegion": "CA",
+          "postalCode": "94541-4861",
+          "streetAddress": "22330 HATHAWAY AVE"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinessdelivery.com/w/-/ca/hayward/bd/823#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "22:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "05:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "05:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "05:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Hayward, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "37.66759283",
+          "longitude": "-122.1030431"
+        },
+        "name": "Hayward Business Center Hayward, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/hayward/bd/823#hours"
+          }
+        ],
+        "telephone": "(510) 259-6600",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/hayward/bd/823"
+      },
+      "title": "Hayward Business Center Hayward, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ca/south-san-francisco/bd/654",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20900%20DUBUQUE%20AVE%2C%20SOUTH%20SAN%20FRANCISCO%2C%20CA%2094080-1805",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ca/south-san-francisco/bd/654#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "SOUTH SAN FRANCISCO",
+          "addressRegion": "CA",
+          "postalCode": "94080-1805",
+          "streetAddress": "900 DUBUQUE AVE"
+        },
+        "description": "Shop Costco's South San Francisco, CA location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "37.66110395",
+          "longitude": "-122.4010963"
+        },
+        "name": "S San Francisco Business Center South San Francisco, CA Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ca/south-san-francisco/bd/654#hours"
+          }
+        ],
+        "telephone": "(650) 784-4047",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ca/south-san-francisco/bd/654"
+      },
+      "title": "S San Francisco Business Center South San Francisco, CA Warehouse | Costco"
+    },
+    {
+      "country": "US",
+      "base": "https://www.costcobusinessdelivery.com",
+      "href": "/w/-/ak/anchorage/bd/1661",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201074%20N%20MULDOON%20RD%2C%20ANCHORAGE%2C%20AK%2099504-2073",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinessdelivery.com/w/-/ak/anchorage/bd/1661#address",
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "ANCHORAGE",
+          "addressRegion": "AK",
+          "postalCode": "99504-2073",
+          "streetAddress": "1074 N MULDOON RD"
+        },
+        "description": "Shop Costco's Anchorage, AK location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "61.229188",
+          "longitude": "-149.737765"
+        },
+        "name": "Anchorage Business Center Anchorage, AK Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "18:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinessdelivery.com/w/-/ak/anchorage/bd/1661#hours"
+          }
+        ],
+        "telephone": "(907) 416-9780",
+        "url": "https://www.costcobusinessdelivery.com/w/-/ak/anchorage/bd/1661"
+      },
+      "title": "Anchorage Business Center Anchorage, AK Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/on/scarborough/bd/595",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2050%20THERMOS%20RD%2C%20SCARBOROUGH%2C%20ON%20M1L%200E6",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/on/scarborough/bd/595#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "SCARBOROUGH",
+          "addressRegion": "ON",
+          "postalCode": "M1L 0E6",
+          "streetAddress": "50 THERMOS RD"
+        },
+        "description": "Shop Costco's Scarborough, ON location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "43.73089694",
+          "longitude": "-79.28347154"
+        },
+        "name": "Scarborough Business Centre Scarborough, ON Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/on/scarborough/bd/595#hours"
+          }
+        ],
+        "telephone": "(647) 484-5840",
+        "url": "https://www.costcobusinesscentre.ca/w/-/on/scarborough/bd/595"
+      },
+      "title": "Scarborough Business Centre Scarborough, ON Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/on/mississauga/bd/1740",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203115%20ARGENTIA%20ROAD%2C%20MISSISSAUGA%2C%20ON%20L5N%208E1",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/on/mississauga/bd/1740#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "MISSISSAUGA",
+          "addressRegion": "ON",
+          "postalCode": "L5N 8E1",
+          "streetAddress": "3115 ARGENTIA ROAD"
+        },
+        "description": "Shop Costco's Mississauga, ON location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "43.598301",
+          "longitude": "-79.789757"
+        },
+        "name": "Mississauga Business Centre Mississauga, ON Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/on/mississauga/bd/1740#hours"
+          }
+        ],
+        "telephone": "(289) 334-8984",
+        "url": "https://www.costcobusinesscentre.ca/w/-/on/mississauga/bd/1740"
+      },
+      "title": "Mississauga Business Centre Mississauga, ON Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/on/east-gwillimbury/bd/1668",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2018182%20YONGE%20ST.%2C%20EAST%20GWILLIMBURY%2C%20ON%20L9N%200J3",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/on/east-gwillimbury/bd/1668#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "EAST GWILLIMBURY",
+          "addressRegion": "ON",
+          "postalCode": "L9N 0J3",
+          "streetAddress": "18182 YONGE ST."
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinesscentre.ca/w/-/on/east-gwillimbury/bd/1668#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "21:30:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's East Gwillimbury, ON location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "44.0707712",
+          "longitude": "-79.4889165"
+        },
+        "name": "East Gwillimbury Business Centre East Gwillimbury, ON Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/on/east-gwillimbury/bd/1668#hours"
+          }
+        ],
+        "telephone": "(289) 319-4556",
+        "url": "https://www.costcobusinesscentre.ca/w/-/on/east-gwillimbury/bd/1668"
+      },
+      "title": "East Gwillimbury Business Centre East Gwillimbury, ON Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/on/st-catharines/bd/1436",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203%20NORTH%20SERVICE%20RD%2C%20ST.%20CATHARINES%2C%20ON%20L2N%207R1",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/on/st-catharines/bd/1436#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "ST. CATHARINES",
+          "addressRegion": "ON",
+          "postalCode": "L2N 7R1",
+          "streetAddress": "3 NORTH SERVICE RD"
+        },
+        "description": "Shop Costco's St. Catharines, ON location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "43.17788877",
+          "longitude": "-79.24814552"
+        },
+        "name": "St Catharines Business Centre St. Catharines, ON Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/on/st-catharines/bd/1436#hours"
+          }
+        ],
+        "telephone": "(289) 434-6011",
+        "url": "https://www.costcobusinesscentre.ca/w/-/on/st-catharines/bd/1436"
+      },
+      "title": "St Catharines Business Centre St. Catharines, ON Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/on/gloucester/bd/802",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201900%20CYRVILLE%20RD%2C%20GLOUCESTER%2C%20ON%20K1B%201A5",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/on/gloucester/bd/802#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "GLOUCESTER",
+          "addressRegion": "ON",
+          "postalCode": "K1B 1A5",
+          "streetAddress": "1900 CYRVILLE RD"
+        },
+        "description": "Shop Costco's Gloucester, ON location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "45.41475269",
+          "longitude": "-75.60233317"
+        },
+        "name": "Gloucester Business Centre Gloucester, ON Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/on/gloucester/bd/802#hours"
+          }
+        ],
+        "telephone": "(343) 771-2100",
+        "url": "https://www.costcobusinesscentre.ca/w/-/on/gloucester/bd/802"
+      },
+      "title": "Gloucester Business Centre Gloucester, ON Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/qc/anjou/bd/1447",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207373%20RUE%20BOMBARDIER%2C%20ANJOU%2C%20QC%20H1J%202V2",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/qc/anjou/bd/1447#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "ANJOU",
+          "addressRegion": "QC",
+          "postalCode": "H1J 2V2",
+          "streetAddress": "7373 RUE BOMBARDIER"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinesscentre.ca/w/-/qc/anjou/bd/1447#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "21:30:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Anjou, QC location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "45.60919228",
+          "longitude": "-73.58509259"
+        },
+        "name": "Anjou Business Centre Anjou, QC Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/qc/anjou/bd/1447#hours"
+          }
+        ],
+        "telephone": "(438) 858-5451",
+        "url": "https://www.costcobusinesscentre.ca/w/-/qc/anjou/bd/1447"
+      },
+      "title": "Anjou Business Centre Anjou, QC Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/qc/saint-hubert/bd/801",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%205025%20BOUL%20COUSINEAU%2C%20SAINT-HUBERT%2C%20QC%20J3Y%203K7",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/qc/saint-hubert/bd/801#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "SAINT-HUBERT",
+          "addressRegion": "QC",
+          "postalCode": "J3Y 3K7",
+          "streetAddress": "5025 BOUL COUSINEAU"
+        },
+        "description": "Shop Costco's Saint-hubert, QC location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "45.50539155",
+          "longitude": "-73.43094581"
+        },
+        "name": "St Hubert Business Centre Saint-hubert, QC Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/qc/saint-hubert/bd/801#hours"
+          }
+        ],
+        "telephone": "(438) 469-5703",
+        "url": "https://www.costcobusinesscentre.ca/w/-/qc/saint-hubert/bd/801"
+      },
+      "title": "St Hubert Business Centre Saint-hubert, QC Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/qc/quebec-city/bd/1775",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20999%20RUE%20DU%20MARAIS%2C%20QUEBEC%20CITY%2C%20QC%20G1M%203T9",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/qc/quebec-city/bd/1775#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "QUEBEC CITY",
+          "addressRegion": "QC",
+          "postalCode": "G1M 3T9",
+          "streetAddress": "999 RUE DU MARAIS"
+        },
+        "description": "Shop Costco's Quebec City, QC location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "46.82432536217208",
+          "longitude": "-71.28868094385392"
+        },
+        "name": "Quebec City Business Centre Quebec City, QC Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/qc/quebec-city/bd/1775#hours"
+          }
+        ],
+        "telephone": "(418) 317-7082",
+        "url": "https://www.costcobusinesscentre.ca/w/-/qc/quebec-city/bd/1775"
+      },
+      "title": "Quebec City Business Centre Quebec City, QC Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/mb/winnipeg/bd/1768",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201315%20ST.%20JAMES%20STREET%2C%20WINNIPEG%2C%20MB%20R3H%200K9",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/mb/winnipeg/bd/1768#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "WINNIPEG",
+          "addressRegion": "MB",
+          "postalCode": "R3H 0K9",
+          "streetAddress": "1315 ST. JAMES STREET"
+        },
+        "department": [
+          {
+            "@type": "Pharmacy",
+            "address": "https://www.costcobusinesscentre.ca/w/-/mb/winnipeg/bd/1768#address",
+            "name": "Pharmacy",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:00:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "07:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:00:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "07:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "19:00:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "09:00:00"
+              }
+            ],
+            "telephone": "(431) 317-9652"
+          }
+        ],
+        "description": "Shop Costco's Winnipeg, MB location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "49.9038554",
+          "longitude": "-97.1980781"
+        },
+        "name": "Winnipeg Business Centre Winnipeg, MB Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/mb/winnipeg/bd/1768#hours"
+          }
+        ],
+        "telephone": "(431) 317-9645",
+        "url": "https://www.costcobusinesscentre.ca/w/-/mb/winnipeg/bd/1768"
+      },
+      "title": "Winnipeg Business Centre Winnipeg, MB Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/ab/edmonton/bd/656",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2010310%20186%20STREET%20NW%2C%20EDMONTON%2C%20AB%20T5S%200P3",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/ab/edmonton/bd/656#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "EDMONTON",
+          "addressRegion": "AB",
+          "postalCode": "T5S 0P3",
+          "streetAddress": "10310 186 STREET NW"
+        },
+        "department": [
+          {
+            "@type": "GasStation",
+            "address": "https://www.costcobusinesscentre.ca/w/-/ab/edmonton/bd/656#address",
+            "name": "Gas Station",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "21:30:00",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Saturday"
+                ],
+                "opens": "06:00:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "closes": "20:30:00",
+                "dayOfWeek": [
+                  "Sunday"
+                ],
+                "opens": "06:00:00"
+              }
+            ],
+            "telephone": ""
+          }
+        ],
+        "description": "Shop Costco's Edmonton, AB location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "53.54554036",
+          "longitude": "-113.6479485"
+        },
+        "name": "W Edmonton Business Centre Edmonton, AB Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/ab/edmonton/bd/656#hours"
+          }
+        ],
+        "telephone": "(825) 525-5771",
+        "url": "https://www.costcobusinesscentre.ca/w/-/ab/edmonton/bd/656"
+      },
+      "title": "W Edmonton Business Centre Edmonton, AB Warehouse | Costco"
+    },
+    {
+      "country": "CA",
+      "base": "https://www.costcobusinesscentre.ca",
+      "href": "/w/-/bc/new-westminster/bd/1723",
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201085%20TANAKA%20CT%2C%20NEW%20WESTMINSTER%2C%20BC%20V3M%200G2",
+      "local": {
+        "@context": "https://www.schema.org",
+        "@type": "LocalBusiness",
+        "address": {
+          "@id": "https://www.costcobusinesscentre.ca/w/-/bc/new-westminster/bd/1723#address",
+          "@type": "PostalAddress",
+          "addressCountry": "CA",
+          "addressLocality": "NEW WESTMINSTER",
+          "addressRegion": "BC",
+          "postalCode": "V3M 0G2",
+          "streetAddress": "1085 TANAKA CT"
+        },
+        "description": "Shop Costco's New Westminster, BC location for electronics, groceries, small appliances, and more. Find quality brand-name products at warehouse prices.",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "49.1878092",
+          "longitude": "-122.95295"
+        },
+        "name": "New Westminster Business Centre New Westminster, BC Warehouse | Costco",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "07:00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "19:00:00",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "09:00:00"
+          },
+          {
+            "@id": "https://www.costcobusinesscentre.ca/w/-/bc/new-westminster/bd/1723#hours"
+          }
+        ],
+        "telephone": "(778) 727-4008",
+        "url": "https://www.costcobusinesscentre.ca/w/-/bc/new-westminster/bd/1723"
+      },
+      "title": "New Westminster Business Centre New Westminster, BC Warehouse | Costco"
+    }
+  ],
+  "errors": []
+}

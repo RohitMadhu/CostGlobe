@@ -1,0 +1,12 @@
+/target
+dist
+node_modules
+.DS_Store
+.env
+.env.*
+*.backfill_failures.jsonl
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3

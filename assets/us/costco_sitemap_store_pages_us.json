@@ -1,0 +1,3710 @@
+[
+  {
+    "warehouse_id": "10",
+    "region": "AK",
+    "city_slug": "anchorage",
+    "url": "https://www.costco.com/w/-/ak/anchorage/10"
+  },
+  {
+    "warehouse_id": "1699",
+    "region": "AK",
+    "city_slug": "anchorage",
+    "url": "https://www.costco.com/w/-/ak/anchorage/1699"
+  },
+  {
+    "warehouse_id": "63",
+    "region": "AK",
+    "city_slug": "anchorage",
+    "url": "https://www.costco.com/w/-/ak/anchorage/63"
+  },
+  {
+    "warehouse_id": "1342",
+    "region": "AK",
+    "city_slug": "fairbanks",
+    "url": "https://www.costco.com/w/-/ak/fairbanks/1342"
+  },
+  {
+    "warehouse_id": "107",
+    "region": "AK",
+    "city_slug": "juneau",
+    "url": "https://www.costco.com/w/-/ak/juneau/107"
+  },
+  {
+    "warehouse_id": "362",
+    "region": "AL",
+    "city_slug": "hoover",
+    "url": "https://www.costco.com/w/-/al/hoover/362"
+  },
+  {
+    "warehouse_id": "356",
+    "region": "AL",
+    "city_slug": "huntsville",
+    "url": "https://www.costco.com/w/-/al/huntsville/356"
+  },
+  {
+    "warehouse_id": "1712",
+    "region": "AL",
+    "city_slug": "madison",
+    "url": "https://www.costco.com/w/-/al/madison/1712"
+  },
+  {
+    "warehouse_id": "1192",
+    "region": "AL",
+    "city_slug": "mobile",
+    "url": "https://www.costco.com/w/-/al/mobile/1192"
+  },
+  {
+    "warehouse_id": "1009",
+    "region": "AL",
+    "city_slug": "montgomery",
+    "url": "https://www.costco.com/w/-/al/montgomery/1009"
+  },
+  {
+    "warehouse_id": "1442",
+    "region": "AR",
+    "city_slug": "little-rock",
+    "url": "https://www.costco.com/w/-/ar/little-rock/1442"
+  },
+  {
+    "warehouse_id": "691",
+    "region": "AZ",
+    "city_slug": "avondale",
+    "url": "https://www.costco.com/w/-/az/avondale/691"
+  },
+  {
+    "warehouse_id": "1653",
+    "region": "AZ",
+    "city_slug": "buckeye",
+    "url": "https://www.costco.com/w/-/az/buckeye/1653"
+  },
+  {
+    "warehouse_id": "736",
+    "region": "AZ",
+    "city_slug": "chandler",
+    "url": "https://www.costco.com/w/-/az/chandler/736"
+  },
+  {
+    "warehouse_id": "481",
+    "region": "AZ",
+    "city_slug": "gilbert",
+    "url": "https://www.costco.com/w/-/az/gilbert/481"
+  },
+  {
+    "warehouse_id": "644",
+    "region": "AZ",
+    "city_slug": "gilbert",
+    "url": "https://www.costco.com/w/-/az/gilbert/644"
+  },
+  {
+    "warehouse_id": "674",
+    "region": "AZ",
+    "city_slug": "glendale",
+    "url": "https://www.costco.com/w/-/az/glendale/674"
+  },
+  {
+    "warehouse_id": "1028",
+    "region": "AZ",
+    "city_slug": "mesa",
+    "url": "https://www.costco.com/w/-/az/mesa/1028"
+  },
+  {
+    "warehouse_id": "1058",
+    "region": "AZ",
+    "city_slug": "phoenix",
+    "url": "https://www.costco.com/w/-/az/phoenix/1058"
+  },
+  {
+    "warehouse_id": "465",
+    "region": "AZ",
+    "city_slug": "phoenix",
+    "url": "https://www.costco.com/w/-/az/phoenix/465"
+  },
+  {
+    "warehouse_id": "490",
+    "region": "AZ",
+    "city_slug": "phoenix",
+    "url": "https://www.costco.com/w/-/az/phoenix/490"
+  },
+  {
+    "warehouse_id": "738",
+    "region": "AZ",
+    "city_slug": "phoenix",
+    "url": "https://www.costco.com/w/-/az/phoenix/738"
+  },
+  {
+    "warehouse_id": "466",
+    "region": "AZ",
+    "city_slug": "prescott",
+    "url": "https://www.costco.com/w/-/az/prescott/466"
+  },
+  {
+    "warehouse_id": "1620",
+    "region": "AZ",
+    "city_slug": "queen-creek",
+    "url": "https://www.costco.com/w/-/az/queen-creek/1620"
+  },
+  {
+    "warehouse_id": "427",
+    "region": "AZ",
+    "city_slug": "scottsdale",
+    "url": "https://www.costco.com/w/-/az/scottsdale/427"
+  },
+  {
+    "warehouse_id": "1375",
+    "region": "AZ",
+    "city_slug": "surprise",
+    "url": "https://www.costco.com/w/-/az/surprise/1375"
+  },
+  {
+    "warehouse_id": "436",
+    "region": "AZ",
+    "city_slug": "tempe",
+    "url": "https://www.costco.com/w/-/az/tempe/436"
+  },
+  {
+    "warehouse_id": "1079",
+    "region": "AZ",
+    "city_slug": "tucson",
+    "url": "https://www.costco.com/w/-/az/tucson/1079"
+  },
+  {
+    "warehouse_id": "407",
+    "region": "AZ",
+    "city_slug": "tucson",
+    "url": "https://www.costco.com/w/-/az/tucson/407"
+  },
+  {
+    "warehouse_id": "431",
+    "region": "AZ",
+    "city_slug": "tucson",
+    "url": "https://www.costco.com/w/-/az/tucson/431"
+  },
+  {
+    "warehouse_id": "428",
+    "region": "CA",
+    "city_slug": "alhambra",
+    "url": "https://www.costco.com/w/-/ca/alhambra/428"
+  },
+  {
+    "warehouse_id": "1002",
+    "region": "CA",
+    "city_slug": "antioch",
+    "url": "https://www.costco.com/w/-/ca/antioch/1002"
+  },
+  {
+    "warehouse_id": "412",
+    "region": "CA",
+    "city_slug": "azusa",
+    "url": "https://www.costco.com/w/-/ca/azusa/412"
+  },
+  {
+    "warehouse_id": "643",
+    "region": "CA",
+    "city_slug": "bakersfield",
+    "url": "https://www.costco.com/w/-/ca/bakersfield/643"
+  },
+  {
+    "warehouse_id": "688",
+    "region": "CA",
+    "city_slug": "bakersfield",
+    "url": "https://www.costco.com/w/-/ca/bakersfield/688"
+  },
+  {
+    "warehouse_id": "1662",
+    "region": "CA",
+    "city_slug": "brentwood",
+    "url": "https://www.costco.com/w/-/ca/brentwood/1662"
+  },
+  {
+    "warehouse_id": "677",
+    "region": "CA",
+    "city_slug": "burbank",
+    "url": "https://www.costco.com/w/-/ca/burbank/677"
+  },
+  {
+    "warehouse_id": "462",
+    "region": "CA",
+    "city_slug": "carlsbad",
+    "url": "https://www.costco.com/w/-/ca/carlsbad/462"
+  },
+  {
+    "warehouse_id": "1011",
+    "region": "CA",
+    "city_slug": "chico",
+    "url": "https://www.costco.com/w/-/ca/chico/1011"
+  },
+  {
+    "warehouse_id": "473",
+    "region": "CA",
+    "city_slug": "chino-hills",
+    "url": "https://www.costco.com/w/-/ca/chino-hills/473"
+  },
+  {
+    "warehouse_id": "460",
+    "region": "CA",
+    "city_slug": "chula-vista",
+    "url": "https://www.costco.com/w/-/ca/chula-vista/460"
+  },
+  {
+    "warehouse_id": "781",
+    "region": "CA",
+    "city_slug": "chula-vista",
+    "url": "https://www.costco.com/w/-/ca/chula-vista/781"
+  },
+  {
+    "warehouse_id": "771",
+    "region": "CA",
+    "city_slug": "citrus-heights",
+    "url": "https://www.costco.com/w/-/ca/citrus-heights/771"
+  },
+  {
+    "warehouse_id": "679",
+    "region": "CA",
+    "city_slug": "city-of-industry",
+    "url": "https://www.costco.com/w/-/ca/city-of-industry/679"
+  },
+  {
+    "warehouse_id": "1360",
+    "region": "CA",
+    "city_slug": "clovis",
+    "url": "https://www.costco.com/w/-/ca/clovis/1360"
+  },
+  {
+    "warehouse_id": "663",
+    "region": "CA",
+    "city_slug": "concord",
+    "url": "https://www.costco.com/w/-/ca/concord/663"
+  },
+  {
+    "warehouse_id": "432",
+    "region": "CA",
+    "city_slug": "corona",
+    "url": "https://www.costco.com/w/-/ca/corona/432"
+  },
+  {
+    "warehouse_id": "748",
+    "region": "CA",
+    "city_slug": "cypress",
+    "url": "https://www.costco.com/w/-/ca/cypress/748"
+  },
+  {
+    "warehouse_id": "21",
+    "region": "CA",
+    "city_slug": "danville",
+    "url": "https://www.costco.com/w/-/ca/danville/21"
+  },
+  {
+    "warehouse_id": "1317",
+    "region": "CA",
+    "city_slug": "eastvale",
+    "url": "https://www.costco.com/w/-/ca/eastvale/1317"
+  },
+  {
+    "warehouse_id": "121",
+    "region": "CA",
+    "city_slug": "el-centro",
+    "url": "https://www.costco.com/w/-/ca/el-centro/121"
+  },
+  {
+    "warehouse_id": "1274",
+    "region": "CA",
+    "city_slug": "elk-grove",
+    "url": "https://www.costco.com/w/-/ca/elk-grove/1274"
+  },
+  {
+    "warehouse_id": "125",
+    "region": "CA",
+    "city_slug": "eureka",
+    "url": "https://www.costco.com/w/-/ca/eureka/125"
+  },
+  {
+    "warehouse_id": "453",
+    "region": "CA",
+    "city_slug": "fairfield",
+    "url": "https://www.costco.com/w/-/ca/fairfield/453"
+  },
+  {
+    "warehouse_id": "765",
+    "region": "CA",
+    "city_slug": "folsom",
+    "url": "https://www.costco.com/w/-/ca/folsom/765"
+  },
+  {
+    "warehouse_id": "627",
+    "region": "CA",
+    "city_slug": "fontana",
+    "url": "https://www.costco.com/w/-/ca/fontana/627"
+  },
+  {
+    "warehouse_id": "147",
+    "region": "CA",
+    "city_slug": "foster-city",
+    "url": "https://www.costco.com/w/-/ca/foster-city/147"
+  },
+  {
+    "warehouse_id": "411",
+    "region": "CA",
+    "city_slug": "fountain-valley",
+    "url": "https://www.costco.com/w/-/ca/fountain-valley/411"
+  },
+  {
+    "warehouse_id": "778",
+    "region": "CA",
+    "city_slug": "fremont",
+    "url": "https://www.costco.com/w/-/ca/fremont/778"
+  },
+  {
+    "warehouse_id": "31",
+    "region": "CA",
+    "city_slug": "fresno",
+    "url": "https://www.costco.com/w/-/ca/fresno/31"
+  },
+  {
+    "warehouse_id": "657",
+    "region": "CA",
+    "city_slug": "fresno",
+    "url": "https://www.costco.com/w/-/ca/fresno/657"
+  },
+  {
+    "warehouse_id": "418",
+    "region": "CA",
+    "city_slug": "fullerton",
+    "url": "https://www.costco.com/w/-/ca/fullerton/418"
+  },
+  {
+    "warehouse_id": "126",
+    "region": "CA",
+    "city_slug": "garden-grove",
+    "url": "https://www.costco.com/w/-/ca/garden-grove/126"
+  },
+  {
+    "warehouse_id": "760",
+    "region": "CA",
+    "city_slug": "gilroy",
+    "url": "https://www.costco.com/w/-/ca/gilroy/760"
+  },
+  {
+    "warehouse_id": "474",
+    "region": "CA",
+    "city_slug": "goleta",
+    "url": "https://www.costco.com/w/-/ca/goleta/474"
+  },
+  {
+    "warehouse_id": "1244",
+    "region": "CA",
+    "city_slug": "hanford",
+    "url": "https://www.costco.com/w/-/ca/hanford/1244"
+  },
+  {
+    "warehouse_id": "671",
+    "region": "CA",
+    "city_slug": "hawthorne",
+    "url": "https://www.costco.com/w/-/ca/hawthorne/671"
+  },
+  {
+    "warehouse_id": "1061",
+    "region": "CA",
+    "city_slug": "hayward",
+    "url": "https://www.costco.com/w/-/ca/hayward/1061"
+  },
+  {
+    "warehouse_id": "1715",
+    "region": "CA",
+    "city_slug": "highland",
+    "url": "https://www.costco.com/w/-/ca/highland/1715"
+  },
+  {
+    "warehouse_id": "1110",
+    "region": "CA",
+    "city_slug": "huntington-beach",
+    "url": "https://www.costco.com/w/-/ca/huntington-beach/1110"
+  },
+  {
+    "warehouse_id": "769",
+    "region": "CA",
+    "city_slug": "inglewood",
+    "url": "https://www.costco.com/w/-/ca/inglewood/769"
+  },
+  {
+    "warehouse_id": "454",
+    "region": "CA",
+    "city_slug": "irvine",
+    "url": "https://www.costco.com/w/-/ca/irvine/454"
+  },
+  {
+    "warehouse_id": "777",
+    "region": "CA",
+    "city_slug": "la-habra",
+    "url": "https://www.costco.com/w/-/ca/la-habra/777"
+  },
+  {
+    "warehouse_id": "469",
+    "region": "CA",
+    "city_slug": "la-mesa",
+    "url": "https://www.costco.com/w/-/ca/la-mesa/469"
+  },
+  {
+    "warehouse_id": "638",
+    "region": "CA",
+    "city_slug": "la-quinta",
+    "url": "https://www.costco.com/w/-/ca/la-quinta/638"
+  },
+  {
+    "warehouse_id": "28",
+    "region": "CA",
+    "city_slug": "laguna-niguel",
+    "url": "https://www.costco.com/w/-/ca/laguna-niguel/28"
+  },
+  {
+    "warehouse_id": "690",
+    "region": "CA",
+    "city_slug": "laguna-niguel",
+    "url": "https://www.costco.com/w/-/ca/laguna-niguel/690"
+  },
+  {
+    "warehouse_id": "746",
+    "region": "CA",
+    "city_slug": "lake-elsinore",
+    "url": "https://www.costco.com/w/-/ca/lake-elsinore/746"
+  },
+  {
+    "warehouse_id": "1050",
+    "region": "CA",
+    "city_slug": "lakewood",
+    "url": "https://www.costco.com/w/-/ca/lakewood/1050"
+  },
+  {
+    "warehouse_id": "762",
+    "region": "CA",
+    "city_slug": "lancaster",
+    "url": "https://www.costco.com/w/-/ca/lancaster/762"
+  },
+  {
+    "warehouse_id": "1658",
+    "region": "CA",
+    "city_slug": "linda",
+    "url": "https://www.costco.com/w/-/ca/linda/1658"
+  },
+  {
+    "warehouse_id": "146",
+    "region": "CA",
+    "city_slug": "livermore",
+    "url": "https://www.costco.com/w/-/ca/livermore/146"
+  },
+  {
+    "warehouse_id": "1091",
+    "region": "CA",
+    "city_slug": "lodi",
+    "url": "https://www.costco.com/w/-/ca/lodi/1091"
+  },
+  {
+    "warehouse_id": "1371",
+    "region": "CA",
+    "city_slug": "loomis",
+    "url": "https://www.costco.com/w/-/ca/loomis/1371"
+  },
+  {
+    "warehouse_id": "130",
+    "region": "CA",
+    "city_slug": "los-angeles",
+    "url": "https://www.costco.com/w/-/ca/los-angeles/130"
+  },
+  {
+    "warehouse_id": "1031",
+    "region": "CA",
+    "city_slug": "manteca",
+    "url": "https://www.costco.com/w/-/ca/manteca/1031"
+  },
+  {
+    "warehouse_id": "479",
+    "region": "CA",
+    "city_slug": "marina-del-rey",
+    "url": "https://www.costco.com/w/-/ca/marina-del-rey/479"
+  },
+  {
+    "warehouse_id": "142",
+    "region": "CA",
+    "city_slug": "merced",
+    "url": "https://www.costco.com/w/-/ca/merced/142"
+  },
+  {
+    "warehouse_id": "661",
+    "region": "CA",
+    "city_slug": "modesto",
+    "url": "https://www.costco.com/w/-/ca/modesto/661"
+  },
+  {
+    "warehouse_id": "686",
+    "region": "CA",
+    "city_slug": "montclair",
+    "url": "https://www.costco.com/w/-/ca/montclair/686"
+  },
+  {
+    "warehouse_id": "1318",
+    "region": "CA",
+    "city_slug": "monterey-park",
+    "url": "https://www.costco.com/w/-/ca/monterey-park/1318"
+  },
+  {
+    "warehouse_id": "455",
+    "region": "CA",
+    "city_slug": "moreno-valley",
+    "url": "https://www.costco.com/w/-/ca/moreno-valley/455"
+  },
+  {
+    "warehouse_id": "143",
+    "region": "CA",
+    "city_slug": "mountain-view",
+    "url": "https://www.costco.com/w/-/ca/mountain-view/143"
+  },
+  {
+    "warehouse_id": "1390",
+    "region": "CA",
+    "city_slug": "murrieta",
+    "url": "https://www.costco.com/w/-/ca/murrieta/1390"
+  },
+  {
+    "warehouse_id": "1679",
+    "region": "CA",
+    "city_slug": "napa",
+    "url": "https://www.costco.com/w/-/ca/napa/1679"
+  },
+  {
+    "warehouse_id": "1660",
+    "region": "CA",
+    "city_slug": "newark",
+    "url": "https://www.costco.com/w/-/ca/newark/1660"
+  },
+  {
+    "warehouse_id": "437",
+    "region": "CA",
+    "city_slug": "northridge",
+    "url": "https://www.costco.com/w/-/ca/northridge/437"
+  },
+  {
+    "warehouse_id": "410",
+    "region": "CA",
+    "city_slug": "norwalk",
+    "url": "https://www.costco.com/w/-/ca/norwalk/410"
+  },
+  {
+    "warehouse_id": "141",
+    "region": "CA",
+    "city_slug": "novato",
+    "url": "https://www.costco.com/w/-/ca/novato/141"
+  },
+  {
+    "warehouse_id": "1700",
+    "region": "CA",
+    "city_slug": "ontario",
+    "url": "https://www.costco.com/w/-/ca/ontario/1700"
+  },
+  {
+    "warehouse_id": "420",
+    "region": "CA",
+    "city_slug": "oxnard",
+    "url": "https://www.costco.com/w/-/ca/oxnard/420"
+  },
+  {
+    "warehouse_id": "1071",
+    "region": "CA",
+    "city_slug": "pacoima",
+    "url": "https://www.costco.com/w/-/ca/pacoima/1071"
+  },
+  {
+    "warehouse_id": "441",
+    "region": "CA",
+    "city_slug": "palm-desert",
+    "url": "https://www.costco.com/w/-/ca/palm-desert/441"
+  },
+  {
+    "warehouse_id": "1341",
+    "region": "CA",
+    "city_slug": "pleasanton",
+    "url": "https://www.costco.com/w/-/ca/pleasanton/1341"
+  },
+  {
+    "warehouse_id": "775",
+    "region": "CA",
+    "city_slug": "poway",
+    "url": "https://www.costco.com/w/-/ca/poway/775"
+  },
+  {
+    "warehouse_id": "438",
+    "region": "CA",
+    "city_slug": "rancho-cordova",
+    "url": "https://www.costco.com/w/-/ca/rancho-cordova/438"
+  },
+  {
+    "warehouse_id": "678",
+    "region": "CA",
+    "city_slug": "rancho-cucamonga",
+    "url": "https://www.costco.com/w/-/ca/rancho-cucamonga/678"
+  },
+  {
+    "warehouse_id": "1445",
+    "region": "CA",
+    "city_slug": "redding",
+    "url": "https://www.costco.com/w/-/ca/redding/1445"
+  },
+  {
+    "warehouse_id": "1042",
+    "region": "CA",
+    "city_slug": "redwood-city",
+    "url": "https://www.costco.com/w/-/ca/redwood-city/1042"
+  },
+  {
+    "warehouse_id": "482",
+    "region": "CA",
+    "city_slug": "richmond",
+    "url": "https://www.costco.com/w/-/ca/richmond/482"
+  },
+  {
+    "warehouse_id": "1683",
+    "region": "CA",
+    "city_slug": "riverbank",
+    "url": "https://www.costco.com/w/-/ca/riverbank/1683"
+  },
+  {
+    "warehouse_id": "659",
+    "region": "CA",
+    "city_slug": "rohnert-park",
+    "url": "https://www.costco.com/w/-/ca/rohnert-park/659"
+  },
+  {
+    "warehouse_id": "1702",
+    "region": "CA",
+    "city_slug": "roseville",
+    "url": "https://www.costco.com/w/-/ca/roseville/1702"
+  },
+  {
+    "warehouse_id": "29",
+    "region": "CA",
+    "city_slug": "roseville",
+    "url": "https://www.costco.com/w/-/ca/roseville/29"
+  },
+  {
+    "warehouse_id": "1674",
+    "region": "CA",
+    "city_slug": "sacramento",
+    "url": "https://www.costco.com/w/-/ca/sacramento/1674"
+  },
+  {
+    "warehouse_id": "464",
+    "region": "CA",
+    "city_slug": "sacramento",
+    "url": "https://www.costco.com/w/-/ca/sacramento/464"
+  },
+  {
+    "warehouse_id": "471",
+    "region": "CA",
+    "city_slug": "sacramento",
+    "url": "https://www.costco.com/w/-/ca/sacramento/471"
+  },
+  {
+    "warehouse_id": "472",
+    "region": "CA",
+    "city_slug": "salinas",
+    "url": "https://www.costco.com/w/-/ca/salinas/472"
+  },
+  {
+    "warehouse_id": "478",
+    "region": "CA",
+    "city_slug": "san-bernardino",
+    "url": "https://www.costco.com/w/-/ca/san-bernardino/478"
+  },
+  {
+    "warehouse_id": "401",
+    "region": "CA",
+    "city_slug": "san-diego",
+    "url": "https://www.costco.com/w/-/ca/san-diego/401"
+  },
+  {
+    "warehouse_id": "452",
+    "region": "CA",
+    "city_slug": "san-diego",
+    "url": "https://www.costco.com/w/-/ca/san-diego/452"
+  },
+  {
+    "warehouse_id": "483",
+    "region": "CA",
+    "city_slug": "san-diego",
+    "url": "https://www.costco.com/w/-/ca/san-diego/483"
+  },
+  {
+    "warehouse_id": "488",
+    "region": "CA",
+    "city_slug": "san-diego",
+    "url": "https://www.costco.com/w/-/ca/san-diego/488"
+  },
+  {
+    "warehouse_id": "1015",
+    "region": "CA",
+    "city_slug": "san-dimas",
+    "url": "https://www.costco.com/w/-/ca/san-dimas/1015"
+  },
+  {
+    "warehouse_id": "144",
+    "region": "CA",
+    "city_slug": "san-francisco",
+    "url": "https://www.costco.com/w/-/ca/san-francisco/144"
+  },
+  {
+    "warehouse_id": "1004",
+    "region": "CA",
+    "city_slug": "san-jose",
+    "url": "https://www.costco.com/w/-/ca/san-jose/1004"
+  },
+  {
+    "warehouse_id": "1267",
+    "region": "CA",
+    "city_slug": "san-jose",
+    "url": "https://www.costco.com/w/-/ca/san-jose/1267"
+  },
+  {
+    "warehouse_id": "148",
+    "region": "CA",
+    "city_slug": "san-jose",
+    "url": "https://www.costco.com/w/-/ca/san-jose/148"
+  },
+  {
+    "warehouse_id": "470",
+    "region": "CA",
+    "city_slug": "san-jose",
+    "url": "https://www.costco.com/w/-/ca/san-jose/470"
+  },
+  {
+    "warehouse_id": "429",
+    "region": "CA",
+    "city_slug": "san-juan-capistrano",
+    "url": "https://www.costco.com/w/-/ca/san-juan-capistrano/429"
+  },
+  {
+    "warehouse_id": "118",
+    "region": "CA",
+    "city_slug": "san-leandro",
+    "url": "https://www.costco.com/w/-/ca/san-leandro/118"
+  },
+  {
+    "warehouse_id": "741",
+    "region": "CA",
+    "city_slug": "san-luis-obispo",
+    "url": "https://www.costco.com/w/-/ca/san-luis-obispo/741"
+  },
+  {
+    "warehouse_id": "1080",
+    "region": "CA",
+    "city_slug": "san-marcos",
+    "url": "https://www.costco.com/w/-/ca/san-marcos/1080"
+  },
+  {
+    "warehouse_id": "131",
+    "region": "CA",
+    "city_slug": "sand-city",
+    "url": "https://www.costco.com/w/-/ca/sand-city/131"
+  },
+  {
+    "warehouse_id": "129",
+    "region": "CA",
+    "city_slug": "santa-clara",
+    "url": "https://www.costco.com/w/-/ca/santa-clara/129"
+  },
+  {
+    "warehouse_id": "447",
+    "region": "CA",
+    "city_slug": "santa-clarita",
+    "url": "https://www.costco.com/w/-/ca/santa-clarita/447"
+  },
+  {
+    "warehouse_id": "149",
+    "region": "CA",
+    "city_slug": "santa-cruz",
+    "url": "https://www.costco.com/w/-/ca/santa-cruz/149"
+  },
+  {
+    "warehouse_id": "1275",
+    "region": "CA",
+    "city_slug": "santa-maria",
+    "url": "https://www.costco.com/w/-/ca/santa-maria/1275"
+  },
+  {
+    "warehouse_id": "41",
+    "region": "CA",
+    "city_slug": "santa-rosa",
+    "url": "https://www.costco.com/w/-/ca/santa-rosa/41"
+  },
+  {
+    "warehouse_id": "403",
+    "region": "CA",
+    "city_slug": "santee",
+    "url": "https://www.costco.com/w/-/ca/santee/403"
+  },
+  {
+    "warehouse_id": "424",
+    "region": "CA",
+    "city_slug": "signal-hill",
+    "url": "https://www.costco.com/w/-/ca/signal-hill/424"
+  },
+  {
+    "warehouse_id": "128",
+    "region": "CA",
+    "city_slug": "simi-valley",
+    "url": "https://www.costco.com/w/-/ca/simi-valley/128"
+  },
+  {
+    "warehouse_id": "422",
+    "region": "CA",
+    "city_slug": "south-san-francisco",
+    "url": "https://www.costco.com/w/-/ca/south-san-francisco/422"
+  },
+  {
+    "warehouse_id": "475",
+    "region": "CA",
+    "city_slug": "south-san-francisco",
+    "url": "https://www.costco.com/w/-/ca/south-san-francisco/475"
+  },
+  {
+    "warehouse_id": "38",
+    "region": "CA",
+    "city_slug": "stockton",
+    "url": "https://www.costco.com/w/-/ca/stockton/38"
+  },
+  {
+    "warehouse_id": "423",
+    "region": "CA",
+    "city_slug": "sunnyvale",
+    "url": "https://www.costco.com/w/-/ca/sunnyvale/423"
+  },
+  {
+    "warehouse_id": "491",
+    "region": "CA",
+    "city_slug": "temecula",
+    "url": "https://www.costco.com/w/-/ca/temecula/491"
+  },
+  {
+    "warehouse_id": "1202",
+    "region": "CA",
+    "city_slug": "torrance",
+    "url": "https://www.costco.com/w/-/ca/torrance/1202"
+  },
+  {
+    "warehouse_id": "658",
+    "region": "CA",
+    "city_slug": "tracy",
+    "url": "https://www.costco.com/w/-/ca/tracy/658"
+  },
+  {
+    "warehouse_id": "782",
+    "region": "CA",
+    "city_slug": "turlock",
+    "url": "https://www.costco.com/w/-/ca/turlock/782"
+  },
+  {
+    "warehouse_id": "1001",
+    "region": "CA",
+    "city_slug": "tustin",
+    "url": "https://www.costco.com/w/-/ca/tustin/1001"
+  },
+  {
+    "warehouse_id": "122",
+    "region": "CA",
+    "city_slug": "tustin",
+    "url": "https://www.costco.com/w/-/ca/tustin/122"
+  },
+  {
+    "warehouse_id": "1297",
+    "region": "CA",
+    "city_slug": "ukiah",
+    "url": "https://www.costco.com/w/-/ca/ukiah/1297"
+  },
+  {
+    "warehouse_id": "694",
+    "region": "CA",
+    "city_slug": "vacaville",
+    "url": "https://www.costco.com/w/-/ca/vacaville/694"
+  },
+  {
+    "warehouse_id": "132",
+    "region": "CA",
+    "city_slug": "vallejo",
+    "url": "https://www.costco.com/w/-/ca/vallejo/132"
+  },
+  {
+    "warehouse_id": "48",
+    "region": "CA",
+    "city_slug": "van-nuys",
+    "url": "https://www.costco.com/w/-/ca/van-nuys/48"
+  },
+  {
+    "warehouse_id": "1010",
+    "region": "CA",
+    "city_slug": "victorville",
+    "url": "https://www.costco.com/w/-/ca/victorville/1010"
+  },
+  {
+    "warehouse_id": "1017",
+    "region": "CA",
+    "city_slug": "visalia",
+    "url": "https://www.costco.com/w/-/ca/visalia/1017"
+  },
+  {
+    "warehouse_id": "1741",
+    "region": "CA",
+    "city_slug": "visalia",
+    "url": "https://www.costco.com/w/-/ca/visalia/1741"
+  },
+  {
+    "warehouse_id": "124",
+    "region": "CA",
+    "city_slug": "vista",
+    "url": "https://www.costco.com/w/-/ca/vista/124"
+  },
+  {
+    "warehouse_id": "117",
+    "region": "CA",
+    "city_slug": "westlake-village",
+    "url": "https://www.costco.com/w/-/ca/westlake-village/117"
+  },
+  {
+    "warehouse_id": "1205",
+    "region": "CA",
+    "city_slug": "woodland-hills",
+    "url": "https://www.costco.com/w/-/ca/woodland-hills/1205"
+  },
+  {
+    "warehouse_id": "1003",
+    "region": "CA",
+    "city_slug": "woodland",
+    "url": "https://www.costco.com/w/-/ca/woodland/1003"
+  },
+  {
+    "warehouse_id": "445",
+    "region": "CA",
+    "city_slug": "yorba-linda",
+    "url": "https://www.costco.com/w/-/ca/yorba-linda/445"
+  },
+  {
+    "warehouse_id": "676",
+    "region": "CO",
+    "city_slug": "arvada",
+    "url": "https://www.costco.com/w/-/co/arvada/676"
+  },
+  {
+    "warehouse_id": "439",
+    "region": "CO",
+    "city_slug": "aurora",
+    "url": "https://www.costco.com/w/-/co/aurora/439"
+  },
+  {
+    "warehouse_id": "1014",
+    "region": "CO",
+    "city_slug": "colorado-springs",
+    "url": "https://www.costco.com/w/-/co/colorado-springs/1014"
+  },
+  {
+    "warehouse_id": "1030",
+    "region": "CO",
+    "city_slug": "colorado-springs",
+    "url": "https://www.costco.com/w/-/co/colorado-springs/1030"
+  },
+  {
+    "warehouse_id": "1801",
+    "region": "CO",
+    "city_slug": "colorado-springs",
+    "url": "https://www.costco.com/w/-/co/colorado-springs/1801"
+  },
+  {
+    "warehouse_id": "1652",
+    "region": "CO",
+    "city_slug": "denver",
+    "url": "https://www.costco.com/w/-/co/denver/1652"
+  },
+  {
+    "warehouse_id": "637",
+    "region": "CO",
+    "city_slug": "gypsum",
+    "url": "https://www.costco.com/w/-/co/gypsum/637"
+  },
+  {
+    "warehouse_id": "443",
+    "region": "CO",
+    "city_slug": "littleton",
+    "url": "https://www.costco.com/w/-/co/littleton/443"
+  },
+  {
+    "warehouse_id": "468",
+    "region": "CO",
+    "city_slug": "littleton",
+    "url": "https://www.costco.com/w/-/co/littleton/468"
+  },
+  {
+    "warehouse_id": "1628",
+    "region": "CO",
+    "city_slug": "longmont",
+    "url": "https://www.costco.com/w/-/co/longmont/1628"
+  },
+  {
+    "warehouse_id": "1022",
+    "region": "CO",
+    "city_slug": "parker",
+    "url": "https://www.costco.com/w/-/co/parker/1022"
+  },
+  {
+    "warehouse_id": "1027",
+    "region": "CO",
+    "city_slug": "sheridan",
+    "url": "https://www.costco.com/w/-/co/sheridan/1027"
+  },
+  {
+    "warehouse_id": "480",
+    "region": "CO",
+    "city_slug": "superior",
+    "url": "https://www.costco.com/w/-/co/superior/480"
+  },
+  {
+    "warehouse_id": "629",
+    "region": "CO",
+    "city_slug": "thornton",
+    "url": "https://www.costco.com/w/-/co/thornton/629"
+  },
+  {
+    "warehouse_id": "1178",
+    "region": "CO",
+    "city_slug": "timnath",
+    "url": "https://www.costco.com/w/-/co/timnath/1178"
+  },
+  {
+    "warehouse_id": "440",
+    "region": "CO",
+    "city_slug": "westminster",
+    "url": "https://www.costco.com/w/-/co/westminster/440"
+  },
+  {
+    "warehouse_id": "304",
+    "region": "CT",
+    "city_slug": "brookfield",
+    "url": "https://www.costco.com/w/-/ct/brookfield/304"
+  },
+  {
+    "warehouse_id": "1372",
+    "region": "CT",
+    "city_slug": "east-lyme",
+    "url": "https://www.costco.com/w/-/ct/east-lyme/1372"
+  },
+  {
+    "warehouse_id": "780",
+    "region": "CT",
+    "city_slug": "enfield",
+    "url": "https://www.costco.com/w/-/ct/enfield/780"
+  },
+  {
+    "warehouse_id": "312",
+    "region": "CT",
+    "city_slug": "milford",
+    "url": "https://www.costco.com/w/-/ct/milford/312"
+  },
+  {
+    "warehouse_id": "1196",
+    "region": "CT",
+    "city_slug": "new-britain",
+    "url": "https://www.costco.com/w/-/ct/new-britain/1196"
+  },
+  {
+    "warehouse_id": "324",
+    "region": "CT",
+    "city_slug": "norwalk",
+    "url": "https://www.costco.com/w/-/ct/norwalk/324"
+  },
+  {
+    "warehouse_id": "1493",
+    "region": "CT",
+    "city_slug": "south-windsor",
+    "url": "https://www.costco.com/w/-/ct/south-windsor/1493"
+  },
+  {
+    "warehouse_id": "313",
+    "region": "CT",
+    "city_slug": "waterbury",
+    "url": "https://www.costco.com/w/-/ct/waterbury/313"
+  },
+  {
+    "warehouse_id": "246",
+    "region": "DE",
+    "city_slug": "newark",
+    "url": "https://www.costco.com/w/-/de/newark/246"
+  },
+  {
+    "warehouse_id": "183",
+    "region": "FL",
+    "city_slug": "altamonte-springs",
+    "url": "https://www.costco.com/w/-/fl/altamonte-springs/183"
+  },
+  {
+    "warehouse_id": "345",
+    "region": "FL",
+    "city_slug": "boca-raton",
+    "url": "https://www.costco.com/w/-/fl/boca-raton/345"
+  },
+  {
+    "warehouse_id": "1364",
+    "region": "FL",
+    "city_slug": "bradenton",
+    "url": "https://www.costco.com/w/-/fl/bradenton/1364"
+  },
+  {
+    "warehouse_id": "358",
+    "region": "FL",
+    "city_slug": "brandon",
+    "url": "https://www.costco.com/w/-/fl/brandon/358"
+  },
+  {
+    "warehouse_id": "336",
+    "region": "FL",
+    "city_slug": "clearwater",
+    "url": "https://www.costco.com/w/-/fl/clearwater/336"
+  },
+  {
+    "warehouse_id": "1649",
+    "region": "FL",
+    "city_slug": "clermont",
+    "url": "https://www.costco.com/w/-/fl/clermont/1649"
+  },
+  {
+    "warehouse_id": "1323",
+    "region": "FL",
+    "city_slug": "coral-springs",
+    "url": "https://www.costco.com/w/-/fl/coral-springs/1323"
+  },
+  {
+    "warehouse_id": "91",
+    "region": "FL",
+    "city_slug": "davie",
+    "url": "https://www.costco.com/w/-/fl/davie/91"
+  },
+  {
+    "warehouse_id": "1681",
+    "region": "FL",
+    "city_slug": "daytona-beach",
+    "url": "https://www.costco.com/w/-/fl/daytona-beach/1681"
+  },
+  {
+    "warehouse_id": "351",
+    "region": "FL",
+    "city_slug": "fort-myers",
+    "url": "https://www.costco.com/w/-/fl/fort-myers/351"
+  },
+  {
+    "warehouse_id": "621",
+    "region": "FL",
+    "city_slug": "fort-myers",
+    "url": "https://www.costco.com/w/-/fl/fort-myers/621"
+  },
+  {
+    "warehouse_id": "1294",
+    "region": "FL",
+    "city_slug": "jacksonville",
+    "url": "https://www.costco.com/w/-/fl/jacksonville/1294"
+  },
+  {
+    "warehouse_id": "357",
+    "region": "FL",
+    "city_slug": "jacksonville",
+    "url": "https://www.costco.com/w/-/fl/jacksonville/357"
+  },
+  {
+    "warehouse_id": "180",
+    "region": "FL",
+    "city_slug": "lantana",
+    "url": "https://www.costco.com/w/-/fl/lantana/180"
+  },
+  {
+    "warehouse_id": "1249",
+    "region": "FL",
+    "city_slug": "lutz",
+    "url": "https://www.costco.com/w/-/fl/lutz/1249"
+  },
+  {
+    "warehouse_id": "1450",
+    "region": "FL",
+    "city_slug": "melbourne",
+    "url": "https://www.costco.com/w/-/fl/melbourne/1450"
+  },
+  {
+    "warehouse_id": "181",
+    "region": "FL",
+    "city_slug": "miami-lakes",
+    "url": "https://www.costco.com/w/-/fl/miami-lakes/181"
+  },
+  {
+    "warehouse_id": "1023",
+    "region": "FL",
+    "city_slug": "miami",
+    "url": "https://www.costco.com/w/-/fl/miami/1023"
+  },
+  {
+    "warehouse_id": "1229",
+    "region": "FL",
+    "city_slug": "miami",
+    "url": "https://www.costco.com/w/-/fl/miami/1229"
+  },
+  {
+    "warehouse_id": "354",
+    "region": "FL",
+    "city_slug": "naples",
+    "url": "https://www.costco.com/w/-/fl/naples/354"
+  },
+  {
+    "warehouse_id": "1332",
+    "region": "FL",
+    "city_slug": "north-miami",
+    "url": "https://www.costco.com/w/-/fl/north-miami/1332"
+  },
+  {
+    "warehouse_id": "1682",
+    "region": "FL",
+    "city_slug": "north-port",
+    "url": "https://www.costco.com/w/-/fl/north-port/1682"
+  },
+  {
+    "warehouse_id": "1235",
+    "region": "FL",
+    "city_slug": "orlando",
+    "url": "https://www.costco.com/w/-/fl/orlando/1235"
+  },
+  {
+    "warehouse_id": "93",
+    "region": "FL",
+    "city_slug": "palm-beach-gardens",
+    "url": "https://www.costco.com/w/-/fl/palm-beach-gardens/93"
+  },
+  {
+    "warehouse_id": "742",
+    "region": "FL",
+    "city_slug": "pembroke-pines",
+    "url": "https://www.costco.com/w/-/fl/pembroke-pines/742"
+  },
+  {
+    "warehouse_id": "88",
+    "region": "FL",
+    "city_slug": "pompano-beach",
+    "url": "https://www.costco.com/w/-/fl/pompano-beach/88"
+  },
+  {
+    "warehouse_id": "623",
+    "region": "FL",
+    "city_slug": "royal-palm-beach",
+    "url": "https://www.costco.com/w/-/fl/royal-palm-beach/623"
+  },
+  {
+    "warehouse_id": "1123",
+    "region": "FL",
+    "city_slug": "sarasota",
+    "url": "https://www.costco.com/w/-/fl/sarasota/1123"
+  },
+  {
+    "warehouse_id": "1615",
+    "region": "FL",
+    "city_slug": "st.-augustine",
+    "url": "https://www.costco.com/w/-/fl/st.-augustine/1615"
+  },
+  {
+    "warehouse_id": "1717",
+    "region": "FL",
+    "city_slug": "stuart",
+    "url": "https://www.costco.com/w/-/fl/stuart/1717"
+  },
+  {
+    "warehouse_id": "1026",
+    "region": "FL",
+    "city_slug": "tallahassee",
+    "url": "https://www.costco.com/w/-/fl/tallahassee/1026"
+  },
+  {
+    "warehouse_id": "1262",
+    "region": "FL",
+    "city_slug": "tampa",
+    "url": "https://www.costco.com/w/-/fl/tampa/1262"
+  },
+  {
+    "warehouse_id": "1738",
+    "region": "FL",
+    "city_slug": "the-villages",
+    "url": "https://www.costco.com/w/-/fl/the-villages/1738"
+  },
+  {
+    "warehouse_id": "185",
+    "region": "FL",
+    "city_slug": "winter-park",
+    "url": "https://www.costco.com/w/-/fl/winter-park/185"
+  },
+  {
+    "warehouse_id": "743",
+    "region": "GA",
+    "city_slug": "alpharetta",
+    "url": "https://www.costco.com/w/-/ga/alpharetta/743"
+  },
+  {
+    "warehouse_id": "1621",
+    "region": "GA",
+    "city_slug": "athens",
+    "url": "https://www.costco.com/w/-/ga/athens/1621"
+  },
+  {
+    "warehouse_id": "1084",
+    "region": "GA",
+    "city_slug": "atlanta",
+    "url": "https://www.costco.com/w/-/ga/atlanta/1084"
+  },
+  {
+    "warehouse_id": "188",
+    "region": "GA",
+    "city_slug": "atlanta",
+    "url": "https://www.costco.com/w/-/ga/atlanta/188"
+  },
+  {
+    "warehouse_id": "631",
+    "region": "GA",
+    "city_slug": "atlanta",
+    "url": "https://www.costco.com/w/-/ga/atlanta/631"
+  },
+  {
+    "warehouse_id": "1102",
+    "region": "GA",
+    "city_slug": "augusta",
+    "url": "https://www.costco.com/w/-/ga/augusta/1102"
+  },
+  {
+    "warehouse_id": "366",
+    "region": "GA",
+    "city_slug": "buford",
+    "url": "https://www.costco.com/w/-/ga/buford/366"
+  },
+  {
+    "warehouse_id": "1175",
+    "region": "GA",
+    "city_slug": "cumming",
+    "url": "https://www.costco.com/w/-/ga/cumming/1175"
+  },
+  {
+    "warehouse_id": "1389",
+    "region": "GA",
+    "city_slug": "dallas",
+    "url": "https://www.costco.com/w/-/ga/dallas/1389"
+  },
+  {
+    "warehouse_id": "187",
+    "region": "GA",
+    "city_slug": "duluth",
+    "url": "https://www.costco.com/w/-/ga/duluth/187"
+  },
+  {
+    "warehouse_id": "189",
+    "region": "GA",
+    "city_slug": "kennesaw",
+    "url": "https://www.costco.com/w/-/ga/kennesaw/189"
+  },
+  {
+    "warehouse_id": "1675",
+    "region": "GA",
+    "city_slug": "mcdonough",
+    "url": "https://www.costco.com/w/-/ga/mcdonough/1675"
+  },
+  {
+    "warehouse_id": "1485",
+    "region": "GA",
+    "city_slug": "pooler",
+    "url": "https://www.costco.com/w/-/ga/pooler/1485"
+  },
+  {
+    "warehouse_id": "1083",
+    "region": "GA",
+    "city_slug": "ringgold",
+    "url": "https://www.costco.com/w/-/ga/ringgold/1083"
+  },
+  {
+    "warehouse_id": "1361",
+    "region": "GA",
+    "city_slug": "sharpsburg",
+    "url": "https://www.costco.com/w/-/ga/sharpsburg/1361"
+  },
+  {
+    "warehouse_id": "1295",
+    "region": "GA",
+    "city_slug": "woodstock",
+    "url": "https://www.costco.com/w/-/ga/woodstock/1295"
+  },
+  {
+    "warehouse_id": "120",
+    "region": "HI",
+    "city_slug": "honolulu",
+    "url": "https://www.costco.com/w/-/hi/honolulu/120"
+  },
+  {
+    "warehouse_id": "687",
+    "region": "HI",
+    "city_slug": "honolulu",
+    "url": "https://www.costco.com/w/-/hi/honolulu/687"
+  },
+  {
+    "warehouse_id": "119",
+    "region": "HI",
+    "city_slug": "kahului",
+    "url": "https://www.costco.com/w/-/hi/kahului/119"
+  },
+  {
+    "warehouse_id": "140",
+    "region": "HI",
+    "city_slug": "kailua-kona",
+    "url": "https://www.costco.com/w/-/hi/kailua-kona/140"
+  },
+  {
+    "warehouse_id": "1038",
+    "region": "HI",
+    "city_slug": "kapolei",
+    "url": "https://www.costco.com/w/-/hi/kapolei/1038"
+  },
+  {
+    "warehouse_id": "640",
+    "region": "HI",
+    "city_slug": "lihue",
+    "url": "https://www.costco.com/w/-/hi/lihue/640"
+  },
+  {
+    "warehouse_id": "1698",
+    "region": "HI",
+    "city_slug": "pearl-city",
+    "url": "https://www.costco.com/w/-/hi/pearl-city/1698"
+  },
+  {
+    "warehouse_id": "485",
+    "region": "HI",
+    "city_slug": "waipahu",
+    "url": "https://www.costco.com/w/-/hi/waipahu/485"
+  },
+  {
+    "warehouse_id": "1630",
+    "region": "IA",
+    "city_slug": "ankeny",
+    "url": "https://www.costco.com/w/-/ia/ankeny/1630"
+  },
+  {
+    "warehouse_id": "1111",
+    "region": "IA",
+    "city_slug": "coralville",
+    "url": "https://www.costco.com/w/-/ia/coralville/1111"
+  },
+  {
+    "warehouse_id": "1325",
+    "region": "IA",
+    "city_slug": "davenport",
+    "url": "https://www.costco.com/w/-/ia/davenport/1325"
+  },
+  {
+    "warehouse_id": "788",
+    "region": "IA",
+    "city_slug": "west-des-moines",
+    "url": "https://www.costco.com/w/-/ia/west-des-moines/788"
+  },
+  {
+    "warehouse_id": "761",
+    "region": "ID",
+    "city_slug": "boise",
+    "url": "https://www.costco.com/w/-/id/boise/761"
+  },
+  {
+    "warehouse_id": "773",
+    "region": "ID",
+    "city_slug": "coeur-d-alene",
+    "url": "https://www.costco.com/w/-/id/coeur-d-alene/773"
+  },
+  {
+    "warehouse_id": "1379",
+    "region": "ID",
+    "city_slug": "idaho-falls",
+    "url": "https://www.costco.com/w/-/id/idaho-falls/1379"
+  },
+  {
+    "warehouse_id": "1343",
+    "region": "ID",
+    "city_slug": "meridian",
+    "url": "https://www.costco.com/w/-/id/meridian/1343"
+  },
+  {
+    "warehouse_id": "734",
+    "region": "ID",
+    "city_slug": "nampa",
+    "url": "https://www.costco.com/w/-/id/nampa/734"
+  },
+  {
+    "warehouse_id": "1033",
+    "region": "ID",
+    "city_slug": "pocatello",
+    "url": "https://www.costco.com/w/-/id/pocatello/1033"
+  },
+  {
+    "warehouse_id": "145",
+    "region": "ID",
+    "city_slug": "twin-falls",
+    "url": "https://www.costco.com/w/-/id/twin-falls/145"
+  },
+  {
+    "warehouse_id": "371",
+    "region": "IL",
+    "city_slug": "bloomingdale",
+    "url": "https://www.costco.com/w/-/il/bloomingdale/371"
+  },
+  {
+    "warehouse_id": "1088",
+    "region": "IL",
+    "city_slug": "bolingbrook",
+    "url": "https://www.costco.com/w/-/il/bolingbrook/1088"
+  },
+  {
+    "warehouse_id": "1384",
+    "region": "IL",
+    "city_slug": "champaign",
+    "url": "https://www.costco.com/w/-/il/champaign/1384"
+  },
+  {
+    "warehouse_id": "1107",
+    "region": "IL",
+    "city_slug": "chicago",
+    "url": "https://www.costco.com/w/-/il/chicago/1107"
+  },
+  {
+    "warehouse_id": "380",
+    "region": "IL",
+    "city_slug": "chicago",
+    "url": "https://www.costco.com/w/-/il/chicago/380"
+  },
+  {
+    "warehouse_id": "1126",
+    "region": "IL",
+    "city_slug": "east-peoria",
+    "url": "https://www.costco.com/w/-/il/east-peoria/1126"
+  },
+  {
+    "warehouse_id": "348",
+    "region": "IL",
+    "city_slug": "glenview",
+    "url": "https://www.costco.com/w/-/il/glenview/348"
+  },
+  {
+    "warehouse_id": "774",
+    "region": "IL",
+    "city_slug": "lake-in-the-hills",
+    "url": "https://www.costco.com/w/-/il/lake-in-the-hills/774"
+  },
+  {
+    "warehouse_id": "378",
+    "region": "IL",
+    "city_slug": "lake-zurich",
+    "url": "https://www.costco.com/w/-/il/lake-zurich/378"
+  },
+  {
+    "warehouse_id": "1353",
+    "region": "IL",
+    "city_slug": "loves-park",
+    "url": "https://www.costco.com/w/-/il/loves-park/1353"
+  },
+  {
+    "warehouse_id": "1085",
+    "region": "IL",
+    "city_slug": "melrose-park",
+    "url": "https://www.costco.com/w/-/il/melrose-park/1085"
+  },
+  {
+    "warehouse_id": "1074",
+    "region": "IL",
+    "city_slug": "mettawa",
+    "url": "https://www.costco.com/w/-/il/mettawa/1074"
+  },
+  {
+    "warehouse_id": "779",
+    "region": "IL",
+    "city_slug": "mount-prospect",
+    "url": "https://www.costco.com/w/-/il/mount-prospect/779"
+  },
+  {
+    "warehouse_id": "1443",
+    "region": "IL",
+    "city_slug": "naperville",
+    "url": "https://www.costco.com/w/-/il/naperville/1443"
+  },
+  {
+    "warehouse_id": "342",
+    "region": "IL",
+    "city_slug": "naperville",
+    "url": "https://www.costco.com/w/-/il/naperville/342"
+  },
+  {
+    "warehouse_id": "383",
+    "region": "IL",
+    "city_slug": "niles",
+    "url": "https://www.costco.com/w/-/il/niles/383"
+  },
+  {
+    "warehouse_id": "1153",
+    "region": "IL",
+    "city_slug": "north-riverside",
+    "url": "https://www.costco.com/w/-/il/north-riverside/1153"
+  },
+  {
+    "warehouse_id": "388",
+    "region": "IL",
+    "city_slug": "oak-brook",
+    "url": "https://www.costco.com/w/-/il/oak-brook/388"
+  },
+  {
+    "warehouse_id": "647",
+    "region": "IL",
+    "city_slug": "orland-park",
+    "url": "https://www.costco.com/w/-/il/orland-park/647"
+  },
+  {
+    "warehouse_id": "1388",
+    "region": "IL",
+    "city_slug": "plainfield",
+    "url": "https://www.costco.com/w/-/il/plainfield/1388"
+  },
+  {
+    "warehouse_id": "1040",
+    "region": "IL",
+    "city_slug": "saint-charles",
+    "url": "https://www.costco.com/w/-/il/saint-charles/1040"
+  },
+  {
+    "warehouse_id": "387",
+    "region": "IL",
+    "city_slug": "schaumburg",
+    "url": "https://www.costco.com/w/-/il/schaumburg/387"
+  },
+  {
+    "warehouse_id": "1763",
+    "region": "IL",
+    "city_slug": "yorkville",
+    "url": "https://www.costco.com/w/-/il/yorkville/1763"
+  },
+  {
+    "warehouse_id": "1577",
+    "region": "IN",
+    "city_slug": "avon",
+    "url": "https://www.costco.com/w/-/in/avon/1577"
+  },
+  {
+    "warehouse_id": "1331",
+    "region": "IN",
+    "city_slug": "evansville",
+    "url": "https://www.costco.com/w/-/in/evansville/1331"
+  },
+  {
+    "warehouse_id": "1161",
+    "region": "IN",
+    "city_slug": "fort-wayne",
+    "url": "https://www.costco.com/w/-/in/fort-wayne/1161"
+  },
+  {
+    "warehouse_id": "1183",
+    "region": "IN",
+    "city_slug": "granger",
+    "url": "https://www.costco.com/w/-/in/granger/1183"
+  },
+  {
+    "warehouse_id": "1227",
+    "region": "IN",
+    "city_slug": "indianapolis",
+    "url": "https://www.costco.com/w/-/in/indianapolis/1227"
+  },
+  {
+    "warehouse_id": "346",
+    "region": "IN",
+    "city_slug": "indianapolis",
+    "url": "https://www.costco.com/w/-/in/indianapolis/346"
+  },
+  {
+    "warehouse_id": "347",
+    "region": "IN",
+    "city_slug": "indianapolis",
+    "url": "https://www.costco.com/w/-/in/indianapolis/347"
+  },
+  {
+    "warehouse_id": "370",
+    "region": "IN",
+    "city_slug": "merrillville",
+    "url": "https://www.costco.com/w/-/in/merrillville/370"
+  },
+  {
+    "warehouse_id": "1666",
+    "region": "IN",
+    "city_slug": "noblesville",
+    "url": "https://www.costco.com/w/-/in/noblesville/1666"
+  },
+  {
+    "warehouse_id": "349",
+    "region": "KS",
+    "city_slug": "lenexa",
+    "url": "https://www.costco.com/w/-/ks/lenexa/349"
+  },
+  {
+    "warehouse_id": "369",
+    "region": "KS",
+    "city_slug": "overland-park",
+    "url": "https://www.costco.com/w/-/ks/overland-park/369"
+  },
+  {
+    "warehouse_id": "1200",
+    "region": "KS",
+    "city_slug": "wichita",
+    "url": "https://www.costco.com/w/-/ks/wichita/1200"
+  },
+  {
+    "warehouse_id": "1197",
+    "region": "KY",
+    "city_slug": "florence",
+    "url": "https://www.costco.com/w/-/ky/florence/1197"
+  },
+  {
+    "warehouse_id": "1156",
+    "region": "KY",
+    "city_slug": "lexington",
+    "url": "https://www.costco.com/w/-/ky/lexington/1156"
+  },
+  {
+    "warehouse_id": "1238",
+    "region": "KY",
+    "city_slug": "louisville",
+    "url": "https://www.costco.com/w/-/ky/louisville/1238"
+  },
+  {
+    "warehouse_id": "634",
+    "region": "KY",
+    "city_slug": "louisville",
+    "url": "https://www.costco.com/w/-/ky/louisville/634"
+  },
+  {
+    "warehouse_id": "1172",
+    "region": "LA",
+    "city_slug": "baton-rouge",
+    "url": "https://www.costco.com/w/-/la/baton-rouge/1172"
+  },
+  {
+    "warehouse_id": "1670",
+    "region": "LA",
+    "city_slug": "covington",
+    "url": "https://www.costco.com/w/-/la/covington/1670"
+  },
+  {
+    "warehouse_id": "1201",
+    "region": "LA",
+    "city_slug": "lafayette",
+    "url": "https://www.costco.com/w/-/la/lafayette/1201"
+  },
+  {
+    "warehouse_id": "1147",
+    "region": "LA",
+    "city_slug": "new-orleans",
+    "url": "https://www.costco.com/w/-/la/new-orleans/1147"
+  },
+  {
+    "warehouse_id": "303",
+    "region": "MA",
+    "city_slug": "avon",
+    "url": "https://www.costco.com/w/-/ma/avon/303"
+  },
+  {
+    "warehouse_id": "301",
+    "region": "MA",
+    "city_slug": "danvers",
+    "url": "https://www.costco.com/w/-/ma/danvers/301"
+  },
+  {
+    "warehouse_id": "319",
+    "region": "MA",
+    "city_slug": "dedham",
+    "url": "https://www.costco.com/w/-/ma/dedham/319"
+  },
+  {
+    "warehouse_id": "333",
+    "region": "MA",
+    "city_slug": "everett",
+    "url": "https://www.costco.com/w/-/ma/everett/333"
+  },
+  {
+    "warehouse_id": "1704",
+    "region": "MA",
+    "city_slug": "sharon",
+    "url": "https://www.costco.com/w/-/ma/sharon/1704"
+  },
+  {
+    "warehouse_id": "308",
+    "region": "MA",
+    "city_slug": "waltham",
+    "url": "https://www.costco.com/w/-/ma/waltham/308"
+  },
+  {
+    "warehouse_id": "302",
+    "region": "MA",
+    "city_slug": "west-springfield",
+    "url": "https://www.costco.com/w/-/ma/west-springfield/302"
+  },
+  {
+    "warehouse_id": "208",
+    "region": "MD",
+    "city_slug": "baltimore",
+    "url": "https://www.costco.com/w/-/md/baltimore/208"
+  },
+  {
+    "warehouse_id": "214",
+    "region": "MD",
+    "city_slug": "beltsville",
+    "url": "https://www.costco.com/w/-/md/beltsville/214"
+  },
+  {
+    "warehouse_id": "1039",
+    "region": "MD",
+    "city_slug": "brandywine",
+    "url": "https://www.costco.com/w/-/md/brandywine/1039"
+  },
+  {
+    "warehouse_id": "1000",
+    "region": "MD",
+    "city_slug": "elkridge",
+    "url": "https://www.costco.com/w/-/md/elkridge/1000"
+  },
+  {
+    "warehouse_id": "330",
+    "region": "MD",
+    "city_slug": "frederick",
+    "url": "https://www.costco.com/w/-/md/frederick/330"
+  },
+  {
+    "warehouse_id": "213",
+    "region": "MD",
+    "city_slug": "gaithersburg",
+    "url": "https://www.costco.com/w/-/md/gaithersburg/213"
+  },
+  {
+    "warehouse_id": "203",
+    "region": "MD",
+    "city_slug": "glen-burnie",
+    "url": "https://www.costco.com/w/-/md/glen-burnie/203"
+  },
+  {
+    "warehouse_id": "1078",
+    "region": "MD",
+    "city_slug": "glenarden",
+    "url": "https://www.costco.com/w/-/md/glenarden/1078"
+  },
+  {
+    "warehouse_id": "325",
+    "region": "MD",
+    "city_slug": "hanover",
+    "url": "https://www.costco.com/w/-/md/hanover/325"
+  },
+  {
+    "warehouse_id": "1326",
+    "region": "MD",
+    "city_slug": "owings-mills",
+    "url": "https://www.costco.com/w/-/md/owings-mills/1326"
+  },
+  {
+    "warehouse_id": "1124",
+    "region": "MD",
+    "city_slug": "wheaton",
+    "url": "https://www.costco.com/w/-/md/wheaton/1124"
+  },
+  {
+    "warehouse_id": "1657",
+    "region": "ME",
+    "city_slug": "scarborough",
+    "url": "https://www.costco.com/w/-/me/scarborough/1657"
+  },
+  {
+    "warehouse_id": "1106",
+    "region": "MI",
+    "city_slug": "ann-arbor",
+    "url": "https://www.costco.com/w/-/mi/ann-arbor/1106"
+  },
+  {
+    "warehouse_id": "376",
+    "region": "MI",
+    "city_slug": "auburn-hills",
+    "url": "https://www.costco.com/w/-/mi/auburn-hills/376"
+  },
+  {
+    "warehouse_id": "1037",
+    "region": "MI",
+    "city_slug": "bloomfield",
+    "url": "https://www.costco.com/w/-/mi/bloomfield/1037"
+  },
+  {
+    "warehouse_id": "786",
+    "region": "MI",
+    "city_slug": "brighton",
+    "url": "https://www.costco.com/w/-/mi/brighton/786"
+  },
+  {
+    "warehouse_id": "341",
+    "region": "MI",
+    "city_slug": "commerce-township",
+    "url": "https://www.costco.com/w/-/mi/commerce-township/341"
+  },
+  {
+    "warehouse_id": "1277",
+    "region": "MI",
+    "city_slug": "east-lansing",
+    "url": "https://www.costco.com/w/-/mi/east-lansing/1277"
+  },
+  {
+    "warehouse_id": "1716",
+    "region": "MI",
+    "city_slug": "flint",
+    "url": "https://www.costco.com/w/-/mi/flint/1716"
+  },
+  {
+    "warehouse_id": "1744",
+    "region": "MI",
+    "city_slug": "fruitport",
+    "url": "https://www.costco.com/w/-/mi/fruitport/1744"
+  },
+  {
+    "warehouse_id": "784",
+    "region": "MI",
+    "city_slug": "grand-rapids",
+    "url": "https://www.costco.com/w/-/mi/grand-rapids/784"
+  },
+  {
+    "warehouse_id": "1191",
+    "region": "MI",
+    "city_slug": "kalamazoo",
+    "url": "https://www.costco.com/w/-/mi/kalamazoo/1191"
+  },
+  {
+    "warehouse_id": "390",
+    "region": "MI",
+    "city_slug": "livonia",
+    "url": "https://www.costco.com/w/-/mi/livonia/390"
+  },
+  {
+    "warehouse_id": "391",
+    "region": "MI",
+    "city_slug": "livonia",
+    "url": "https://www.costco.com/w/-/mi/livonia/391"
+  },
+  {
+    "warehouse_id": "393",
+    "region": "MI",
+    "city_slug": "madison-heights",
+    "url": "https://www.costco.com/w/-/mi/madison-heights/393"
+  },
+  {
+    "warehouse_id": "1420",
+    "region": "MI",
+    "city_slug": "midland",
+    "url": "https://www.costco.com/w/-/mi/midland/1420"
+  },
+  {
+    "warehouse_id": "394",
+    "region": "MI",
+    "city_slug": "roseville",
+    "url": "https://www.costco.com/w/-/mi/roseville/394"
+  },
+  {
+    "warehouse_id": "374",
+    "region": "MI",
+    "city_slug": "shelby-township",
+    "url": "https://www.costco.com/w/-/mi/shelby-township/374"
+  },
+  {
+    "warehouse_id": "1279",
+    "region": "MI",
+    "city_slug": "traverse-city",
+    "url": "https://www.costco.com/w/-/mi/traverse-city/1279"
+  },
+  {
+    "warehouse_id": "744",
+    "region": "MI",
+    "city_slug": "wyoming",
+    "url": "https://www.costco.com/w/-/mi/wyoming/744"
+  },
+  {
+    "warehouse_id": "1122",
+    "region": "MN",
+    "city_slug": "baxter",
+    "url": "https://www.costco.com/w/-/mn/baxter/1122"
+  },
+  {
+    "warehouse_id": "1087",
+    "region": "MN",
+    "city_slug": "burnsville",
+    "url": "https://www.costco.com/w/-/mn/burnsville/1087"
+  },
+  {
+    "warehouse_id": "1646",
+    "region": "MN",
+    "city_slug": "chaska",
+    "url": "https://www.costco.com/w/-/mn/chaska/1646"
+  },
+  {
+    "warehouse_id": "1422",
+    "region": "MN",
+    "city_slug": "duluth",
+    "url": "https://www.costco.com/w/-/mn/duluth/1422"
+  },
+  {
+    "warehouse_id": "1363",
+    "region": "MN",
+    "city_slug": "eagan",
+    "url": "https://www.costco.com/w/-/mn/eagan/1363"
+  },
+  {
+    "warehouse_id": "783",
+    "region": "MN",
+    "city_slug": "eden-prairie",
+    "url": "https://www.costco.com/w/-/mn/eden-prairie/783"
+  },
+  {
+    "warehouse_id": "648",
+    "region": "MN",
+    "city_slug": "maple-grove",
+    "url": "https://www.costco.com/w/-/mn/maple-grove/648"
+  },
+  {
+    "warehouse_id": "1021",
+    "region": "MN",
+    "city_slug": "maplewood",
+    "url": "https://www.costco.com/w/-/mn/maplewood/1021"
+  },
+  {
+    "warehouse_id": "372",
+    "region": "MN",
+    "city_slug": "minneapolis",
+    "url": "https://www.costco.com/w/-/mn/minneapolis/372"
+  },
+  {
+    "warehouse_id": "1125",
+    "region": "MN",
+    "city_slug": "rochester",
+    "url": "https://www.costco.com/w/-/mn/rochester/1125"
+  },
+  {
+    "warehouse_id": "1344",
+    "region": "MN",
+    "city_slug": "saint-cloud",
+    "url": "https://www.costco.com/w/-/mn/saint-cloud/1344"
+  },
+  {
+    "warehouse_id": "377",
+    "region": "MN",
+    "city_slug": "saint-louis-park",
+    "url": "https://www.costco.com/w/-/mn/saint-louis-park/377"
+  },
+  {
+    "warehouse_id": "1272",
+    "region": "MN",
+    "city_slug": "woodbury",
+    "url": "https://www.costco.com/w/-/mn/woodbury/1272"
+  },
+  {
+    "warehouse_id": "373",
+    "region": "MO",
+    "city_slug": "independence",
+    "url": "https://www.costco.com/w/-/mo/independence/373"
+  },
+  {
+    "warehouse_id": "1268",
+    "region": "MO",
+    "city_slug": "kansas-city",
+    "url": "https://www.costco.com/w/-/mo/kansas-city/1268"
+  },
+  {
+    "warehouse_id": "375",
+    "region": "MO",
+    "city_slug": "kansas-city",
+    "url": "https://www.costco.com/w/-/mo/kansas-city/375"
+  },
+  {
+    "warehouse_id": "1060",
+    "region": "MO",
+    "city_slug": "manchester",
+    "url": "https://www.costco.com/w/-/mo/manchester/1060"
+  },
+  {
+    "warehouse_id": "1488",
+    "region": "MO",
+    "city_slug": "saint-louis",
+    "url": "https://www.costco.com/w/-/mo/saint-louis/1488"
+  },
+  {
+    "warehouse_id": "368",
+    "region": "MO",
+    "city_slug": "saint-louis",
+    "url": "https://www.costco.com/w/-/mo/saint-louis/368"
+  },
+  {
+    "warehouse_id": "382",
+    "region": "MO",
+    "city_slug": "saint-peters",
+    "url": "https://www.costco.com/w/-/mo/saint-peters/382"
+  },
+  {
+    "warehouse_id": "1486",
+    "region": "MO",
+    "city_slug": "springfield",
+    "url": "https://www.costco.com/w/-/mo/springfield/1486"
+  },
+  {
+    "warehouse_id": "1366",
+    "region": "MS",
+    "city_slug": "ridgeland",
+    "url": "https://www.costco.com/w/-/ms/ridgeland/1366"
+  },
+  {
+    "warehouse_id": "1644",
+    "region": "MT",
+    "city_slug": "billings",
+    "url": "https://www.costco.com/w/-/mt/billings/1644"
+  },
+  {
+    "warehouse_id": "96",
+    "region": "MT",
+    "city_slug": "bozeman",
+    "url": "https://www.costco.com/w/-/mt/bozeman/96"
+  },
+  {
+    "warehouse_id": "633",
+    "region": "MT",
+    "city_slug": "helena",
+    "url": "https://www.costco.com/w/-/mt/helena/633"
+  },
+  {
+    "warehouse_id": "1746",
+    "region": "MT",
+    "city_slug": "kalispell",
+    "url": "https://www.costco.com/w/-/mt/kalispell/1746"
+  },
+  {
+    "warehouse_id": "67",
+    "region": "MT",
+    "city_slug": "missoula",
+    "url": "https://www.costco.com/w/-/mt/missoula/67"
+  },
+  {
+    "warehouse_id": "1206",
+    "region": "NC",
+    "city_slug": "apex",
+    "url": "https://www.costco.com/w/-/nc/apex/1206"
+  },
+  {
+    "warehouse_id": "359",
+    "region": "NC",
+    "city_slug": "charlotte",
+    "url": "https://www.costco.com/w/-/nc/charlotte/359"
+  },
+  {
+    "warehouse_id": "249",
+    "region": "NC",
+    "city_slug": "durham",
+    "url": "https://www.costco.com/w/-/nc/durham/249"
+  },
+  {
+    "warehouse_id": "339",
+    "region": "NC",
+    "city_slug": "greensboro",
+    "url": "https://www.costco.com/w/-/nc/greensboro/339"
+  },
+  {
+    "warehouse_id": "367",
+    "region": "NC",
+    "city_slug": "matthews",
+    "url": "https://www.costco.com/w/-/nc/matthews/367"
+  },
+  {
+    "warehouse_id": "1333",
+    "region": "NC",
+    "city_slug": "mooresville",
+    "url": "https://www.costco.com/w/-/nc/mooresville/1333"
+  },
+  {
+    "warehouse_id": "1587",
+    "region": "NC",
+    "city_slug": "raleigh",
+    "url": "https://www.costco.com/w/-/nc/raleigh/1587"
+  },
+  {
+    "warehouse_id": "645",
+    "region": "NC",
+    "city_slug": "raleigh",
+    "url": "https://www.costco.com/w/-/nc/raleigh/645"
+  },
+  {
+    "warehouse_id": "635",
+    "region": "NC",
+    "city_slug": "wilmington",
+    "url": "https://www.costco.com/w/-/nc/wilmington/635"
+  },
+  {
+    "warehouse_id": "361",
+    "region": "NC",
+    "city_slug": "winston-salem",
+    "url": "https://www.costco.com/w/-/nc/winston-salem/361"
+  },
+  {
+    "warehouse_id": "1380",
+    "region": "ND",
+    "city_slug": "bismarck",
+    "url": "https://www.costco.com/w/-/nd/bismarck/1380"
+  },
+  {
+    "warehouse_id": "1119",
+    "region": "ND",
+    "city_slug": "west-fargo",
+    "url": "https://www.costco.com/w/-/nd/west-fargo/1119"
+  },
+  {
+    "warehouse_id": "1237",
+    "region": "NE",
+    "city_slug": "la-vista",
+    "url": "https://www.costco.com/w/-/ne/la-vista/1237"
+  },
+  {
+    "warehouse_id": "1285",
+    "region": "NE",
+    "city_slug": "lincoln",
+    "url": "https://www.costco.com/w/-/ne/lincoln/1285"
+  },
+  {
+    "warehouse_id": "1012",
+    "region": "NE",
+    "city_slug": "omaha",
+    "url": "https://www.costco.com/w/-/ne/omaha/1012"
+  },
+  {
+    "warehouse_id": "1690",
+    "region": "NE",
+    "city_slug": "omaha",
+    "url": "https://www.costco.com/w/-/ne/omaha/1690"
+  },
+  {
+    "warehouse_id": "307",
+    "region": "NH",
+    "city_slug": "nashua",
+    "url": "https://www.costco.com/w/-/nh/nashua/307"
+  },
+  {
+    "warehouse_id": "1334",
+    "region": "NJ",
+    "city_slug": "bayonne",
+    "url": "https://www.costco.com/w/-/nj/bayonne/1334"
+  },
+  {
+    "warehouse_id": "739",
+    "region": "NJ",
+    "city_slug": "brick",
+    "url": "https://www.costco.com/w/-/nj/brick/739"
+  },
+  {
+    "warehouse_id": "322",
+    "region": "NJ",
+    "city_slug": "bridgewater",
+    "url": "https://www.costco.com/w/-/nj/bridgewater/322"
+  },
+  {
+    "warehouse_id": "1415",
+    "region": "NJ",
+    "city_slug": "cherry-hill",
+    "url": "https://www.costco.com/w/-/nj/cherry-hill/1415"
+  },
+  {
+    "warehouse_id": "306",
+    "region": "NJ",
+    "city_slug": "clifton",
+    "url": "https://www.costco.com/w/-/nj/clifton/306"
+  },
+  {
+    "warehouse_id": "244",
+    "region": "NJ",
+    "city_slug": "east-hanover",
+    "url": "https://www.costco.com/w/-/nj/east-hanover/244"
+  },
+  {
+    "warehouse_id": "323",
+    "region": "NJ",
+    "city_slug": "edison",
+    "url": "https://www.costco.com/w/-/nj/edison/323"
+  },
+  {
+    "warehouse_id": "1236",
+    "region": "NJ",
+    "city_slug": "flemington",
+    "url": "https://www.costco.com/w/-/nj/flemington/1236"
+  },
+  {
+    "warehouse_id": "222",
+    "region": "NJ",
+    "city_slug": "hazlet",
+    "url": "https://www.costco.com/w/-/nj/hazlet/222"
+  },
+  {
+    "warehouse_id": "1199",
+    "region": "NJ",
+    "city_slug": "lawrence-township",
+    "url": "https://www.costco.com/w/-/nj/lawrence-township/1199"
+  },
+  {
+    "warehouse_id": "1093",
+    "region": "NJ",
+    "city_slug": "morganville",
+    "url": "https://www.costco.com/w/-/nj/morganville/1093"
+  },
+  {
+    "warehouse_id": "749",
+    "region": "NJ",
+    "city_slug": "mount-laurel",
+    "url": "https://www.costco.com/w/-/nj/mount-laurel/749"
+  },
+  {
+    "warehouse_id": "1174",
+    "region": "NJ",
+    "city_slug": "north-brunswick",
+    "url": "https://www.costco.com/w/-/nj/north-brunswick/1174"
+  },
+  {
+    "warehouse_id": "1166",
+    "region": "NJ",
+    "city_slug": "north-plainfield",
+    "url": "https://www.costco.com/w/-/nj/north-plainfield/1166"
+  },
+  {
+    "warehouse_id": "329",
+    "region": "NJ",
+    "city_slug": "ocean",
+    "url": "https://www.costco.com/w/-/nj/ocean/329"
+  },
+  {
+    "warehouse_id": "1025",
+    "region": "NJ",
+    "city_slug": "stafford-township",
+    "url": "https://www.costco.com/w/-/nj/stafford-township/1025"
+  },
+  {
+    "warehouse_id": "1214",
+    "region": "NJ",
+    "city_slug": "teterboro",
+    "url": "https://www.costco.com/w/-/nj/teterboro/1214"
+  },
+  {
+    "warehouse_id": "320",
+    "region": "NJ",
+    "city_slug": "union",
+    "url": "https://www.costco.com/w/-/nj/union/320"
+  },
+  {
+    "warehouse_id": "1177",
+    "region": "NJ",
+    "city_slug": "wayne",
+    "url": "https://www.costco.com/w/-/nj/wayne/1177"
+  },
+  {
+    "warehouse_id": "315",
+    "region": "NJ",
+    "city_slug": "wharton",
+    "url": "https://www.costco.com/w/-/nj/wharton/315"
+  },
+  {
+    "warehouse_id": "1016",
+    "region": "NM",
+    "city_slug": "albuquerque",
+    "url": "https://www.costco.com/w/-/nm/albuquerque/1016"
+  },
+  {
+    "warehouse_id": "116",
+    "region": "NM",
+    "city_slug": "albuquerque",
+    "url": "https://www.costco.com/w/-/nm/albuquerque/116"
+  },
+  {
+    "warehouse_id": "667",
+    "region": "NM",
+    "city_slug": "albuquerque",
+    "url": "https://www.costco.com/w/-/nm/albuquerque/667"
+  },
+  {
+    "warehouse_id": "127",
+    "region": "NV",
+    "city_slug": "carson-city",
+    "url": "https://www.costco.com/w/-/nv/carson-city/127"
+  },
+  {
+    "warehouse_id": "1320",
+    "region": "NV",
+    "city_slug": "henderson",
+    "url": "https://www.costco.com/w/-/nv/henderson/1320"
+  },
+  {
+    "warehouse_id": "673",
+    "region": "NV",
+    "city_slug": "henderson",
+    "url": "https://www.costco.com/w/-/nv/henderson/673"
+  },
+  {
+    "warehouse_id": "1709",
+    "region": "NV",
+    "city_slug": "las-vegas",
+    "url": "https://www.costco.com/w/-/nv/las-vegas/1709"
+  },
+  {
+    "warehouse_id": "685",
+    "region": "NV",
+    "city_slug": "las-vegas",
+    "url": "https://www.costco.com/w/-/nv/las-vegas/685"
+  },
+  {
+    "warehouse_id": "737",
+    "region": "NV",
+    "city_slug": "las-vegas",
+    "url": "https://www.costco.com/w/-/nv/las-vegas/737"
+  },
+  {
+    "warehouse_id": "25",
+    "region": "NV",
+    "city_slug": "reno",
+    "url": "https://www.costco.com/w/-/nv/reno/25"
+  },
+  {
+    "warehouse_id": "646",
+    "region": "NV",
+    "city_slug": "sparks",
+    "url": "https://www.costco.com/w/-/nv/sparks/646"
+  },
+  {
+    "warehouse_id": "318",
+    "region": "NY",
+    "city_slug": "brooklyn",
+    "url": "https://www.costco.com/w/-/ny/brooklyn/318"
+  },
+  {
+    "warehouse_id": "1176",
+    "region": "NY",
+    "city_slug": "camillus",
+    "url": "https://www.costco.com/w/-/ny/camillus/1176"
+  },
+  {
+    "warehouse_id": "240",
+    "region": "NY",
+    "city_slug": "commack",
+    "url": "https://www.costco.com/w/-/ny/commack/240"
+  },
+  {
+    "warehouse_id": "230",
+    "region": "NY",
+    "city_slug": "holbrook",
+    "url": "https://www.costco.com/w/-/ny/holbrook/230"
+  },
+  {
+    "warehouse_id": "310",
+    "region": "NY",
+    "city_slug": "lawrence",
+    "url": "https://www.costco.com/w/-/ny/lawrence/310"
+  },
+  {
+    "warehouse_id": "243",
+    "region": "NY",
+    "city_slug": "long-island-city",
+    "url": "https://www.costco.com/w/-/ny/long-island-city/243"
+  },
+  {
+    "warehouse_id": "237",
+    "region": "NY",
+    "city_slug": "melville",
+    "url": "https://www.costco.com/w/-/ny/melville/237"
+  },
+  {
+    "warehouse_id": "305",
+    "region": "NY",
+    "city_slug": "nanuet",
+    "url": "https://www.costco.com/w/-/ny/nanuet/305"
+  },
+  {
+    "warehouse_id": "206",
+    "region": "NY",
+    "city_slug": "nesconset",
+    "url": "https://www.costco.com/w/-/ny/nesconset/206"
+  },
+  {
+    "warehouse_id": "241",
+    "region": "NY",
+    "city_slug": "new-rochelle",
+    "url": "https://www.costco.com/w/-/ny/new-rochelle/241"
+  },
+  {
+    "warehouse_id": "1062",
+    "region": "NY",
+    "city_slug": "new-york",
+    "url": "https://www.costco.com/w/-/ny/new-york/1062"
+  },
+  {
+    "warehouse_id": "1215",
+    "region": "NY",
+    "city_slug": "oceanside",
+    "url": "https://www.costco.com/w/-/ny/oceanside/1215"
+  },
+  {
+    "warehouse_id": "326",
+    "region": "NY",
+    "city_slug": "port-chester",
+    "url": "https://www.costco.com/w/-/ny/port-chester/326"
+  },
+  {
+    "warehouse_id": "1070",
+    "region": "NY",
+    "city_slug": "rego-park",
+    "url": "https://www.costco.com/w/-/ny/rego-park/1070"
+  },
+  {
+    "warehouse_id": "785",
+    "region": "NY",
+    "city_slug": "riverhead",
+    "url": "https://www.costco.com/w/-/ny/riverhead/785"
+  },
+  {
+    "warehouse_id": "1195",
+    "region": "NY",
+    "city_slug": "rochester",
+    "url": "https://www.costco.com/w/-/ny/rochester/1195"
+  },
+  {
+    "warehouse_id": "316",
+    "region": "NY",
+    "city_slug": "staten-island",
+    "url": "https://www.costco.com/w/-/ny/staten-island/316"
+  },
+  {
+    "warehouse_id": "226",
+    "region": "NY",
+    "city_slug": "westbury",
+    "url": "https://www.costco.com/w/-/ny/westbury/226"
+  },
+  {
+    "warehouse_id": "321",
+    "region": "NY",
+    "city_slug": "yonkers",
+    "url": "https://www.costco.com/w/-/ny/yonkers/321"
+  },
+  {
+    "warehouse_id": "343",
+    "region": "OH",
+    "city_slug": "avon",
+    "url": "https://www.costco.com/w/-/oh/avon/343"
+  },
+  {
+    "warehouse_id": "1226",
+    "region": "OH",
+    "city_slug": "boston-heights",
+    "url": "https://www.costco.com/w/-/oh/boston-heights/1226"
+  },
+  {
+    "warehouse_id": "1185",
+    "region": "OH",
+    "city_slug": "centerville",
+    "url": "https://www.costco.com/w/-/oh/centerville/1185"
+  },
+  {
+    "warehouse_id": "384",
+    "region": "OH",
+    "city_slug": "cincinnati",
+    "url": "https://www.costco.com/w/-/oh/cincinnati/384"
+  },
+  {
+    "warehouse_id": "344",
+    "region": "OH",
+    "city_slug": "cleveland",
+    "url": "https://www.costco.com/w/-/oh/cleveland/344"
+  },
+  {
+    "warehouse_id": "1160",
+    "region": "OH",
+    "city_slug": "columbus",
+    "url": "https://www.costco.com/w/-/oh/columbus/1160"
+  },
+  {
+    "warehouse_id": "632",
+    "region": "OH",
+    "city_slug": "columbus",
+    "url": "https://www.costco.com/w/-/oh/columbus/632"
+  },
+  {
+    "warehouse_id": "1632",
+    "region": "OH",
+    "city_slug": "liberty-township",
+    "url": "https://www.costco.com/w/-/oh/liberty-township/1632"
+  },
+  {
+    "warehouse_id": "1635",
+    "region": "OH",
+    "city_slug": "north-canton",
+    "url": "https://www.costco.com/w/-/oh/north-canton/1635"
+  },
+  {
+    "warehouse_id": "1194",
+    "region": "OH",
+    "city_slug": "perrysburg",
+    "url": "https://www.costco.com/w/-/oh/perrysburg/1194"
+  },
+  {
+    "warehouse_id": "1243",
+    "region": "OH",
+    "city_slug": "plain-city",
+    "url": "https://www.costco.com/w/-/oh/plain-city/1243"
+  },
+  {
+    "warehouse_id": "625",
+    "region": "OH",
+    "city_slug": "strongsville",
+    "url": "https://www.costco.com/w/-/oh/strongsville/625"
+  },
+  {
+    "warehouse_id": "1007",
+    "region": "OH",
+    "city_slug": "toledo",
+    "url": "https://www.costco.com/w/-/oh/toledo/1007"
+  },
+  {
+    "warehouse_id": "1444",
+    "region": "OK",
+    "city_slug": "moore",
+    "url": "https://www.costco.com/w/-/ok/moore/1444"
+  },
+  {
+    "warehouse_id": "1350",
+    "region": "OK",
+    "city_slug": "oklahoma-city",
+    "url": "https://www.costco.com/w/-/ok/oklahoma-city/1350"
+  },
+  {
+    "warehouse_id": "1207",
+    "region": "OK",
+    "city_slug": "tulsa",
+    "url": "https://www.costco.com/w/-/ok/tulsa/1207"
+  },
+  {
+    "warehouse_id": "1640",
+    "region": "OK",
+    "city_slug": "tulsa",
+    "url": "https://www.costco.com/w/-/ok/tulsa/1640"
+  },
+  {
+    "warehouse_id": "682",
+    "region": "OR",
+    "city_slug": "albany",
+    "url": "https://www.costco.com/w/-/or/albany/682"
+  },
+  {
+    "warehouse_id": "9",
+    "region": "OR",
+    "city_slug": "aloha",
+    "url": "https://www.costco.com/w/-/or/aloha/9"
+  },
+  {
+    "warehouse_id": "1696",
+    "region": "OR",
+    "city_slug": "bend",
+    "url": "https://www.costco.com/w/-/or/bend/1696"
+  },
+  {
+    "warehouse_id": "1287",
+    "region": "OR",
+    "city_slug": "central-point",
+    "url": "https://www.costco.com/w/-/or/central-point/1287"
+  },
+  {
+    "warehouse_id": "97",
+    "region": "OR",
+    "city_slug": "clackamas",
+    "url": "https://www.costco.com/w/-/or/clackamas/97"
+  },
+  {
+    "warehouse_id": "17",
+    "region": "OR",
+    "city_slug": "eugene",
+    "url": "https://www.costco.com/w/-/or/eugene/17"
+  },
+  {
+    "warehouse_id": "692",
+    "region": "OR",
+    "city_slug": "hillsboro",
+    "url": "https://www.costco.com/w/-/or/hillsboro/692"
+  },
+  {
+    "warehouse_id": "2",
+    "region": "OR",
+    "city_slug": "portland",
+    "url": "https://www.costco.com/w/-/or/portland/2"
+  },
+  {
+    "warehouse_id": "1073",
+    "region": "OR",
+    "city_slug": "roseburg",
+    "url": "https://www.costco.com/w/-/or/roseburg/1073"
+  },
+  {
+    "warehouse_id": "1492",
+    "region": "OR",
+    "city_slug": "salem",
+    "url": "https://www.costco.com/w/-/or/salem/1492"
+  },
+  {
+    "warehouse_id": "111",
+    "region": "OR",
+    "city_slug": "tigard",
+    "url": "https://www.costco.com/w/-/or/tigard/111"
+  },
+  {
+    "warehouse_id": "1059",
+    "region": "OR",
+    "city_slug": "warrenton",
+    "url": "https://www.costco.com/w/-/or/warrenton/1059"
+  },
+  {
+    "warehouse_id": "766",
+    "region": "OR",
+    "city_slug": "wilsonville",
+    "url": "https://www.costco.com/w/-/or/wilsonville/766"
+  },
+  {
+    "warehouse_id": "1211",
+    "region": "PA",
+    "city_slug": "allentown",
+    "url": "https://www.costco.com/w/-/pa/allentown/1211"
+  },
+  {
+    "warehouse_id": "328",
+    "region": "PA",
+    "city_slug": "cranberry-township",
+    "url": "https://www.costco.com/w/-/pa/cranberry-township/328"
+  },
+  {
+    "warehouse_id": "1114",
+    "region": "PA",
+    "city_slug": "glen-mills",
+    "url": "https://www.costco.com/w/-/pa/glen-mills/1114"
+  },
+  {
+    "warehouse_id": "327",
+    "region": "PA",
+    "city_slug": "harrisburg",
+    "url": "https://www.costco.com/w/-/pa/harrisburg/327"
+  },
+  {
+    "warehouse_id": "649",
+    "region": "PA",
+    "city_slug": "homestead",
+    "url": "https://www.costco.com/w/-/pa/homestead/649"
+  },
+  {
+    "warehouse_id": "245",
+    "region": "PA",
+    "city_slug": "king-of-prussia",
+    "url": "https://www.costco.com/w/-/pa/king-of-prussia/245"
+  },
+  {
+    "warehouse_id": "317",
+    "region": "PA",
+    "city_slug": "lancaster",
+    "url": "https://www.costco.com/w/-/pa/lancaster/317"
+  },
+  {
+    "warehouse_id": "1719",
+    "region": "PA",
+    "city_slug": "mechanicsburg",
+    "url": "https://www.costco.com/w/-/pa/mechanicsburg/1719"
+  },
+  {
+    "warehouse_id": "248",
+    "region": "PA",
+    "city_slug": "north-wales",
+    "url": "https://www.costco.com/w/-/pa/north-wales/248"
+  },
+  {
+    "warehouse_id": "332",
+    "region": "PA",
+    "city_slug": "pittsburgh",
+    "url": "https://www.costco.com/w/-/pa/pittsburgh/332"
+  },
+  {
+    "warehouse_id": "1081",
+    "region": "PA",
+    "city_slug": "pottstown",
+    "url": "https://www.costco.com/w/-/pa/pottstown/1081"
+  },
+  {
+    "warehouse_id": "1103",
+    "region": "PA",
+    "city_slug": "warminster",
+    "url": "https://www.costco.com/w/-/pa/warminster/1103"
+  },
+  {
+    "warehouse_id": "363",
+    "region": "PR",
+    "city_slug": "bayamon",
+    "url": "https://www.costco.com/w/-/pr/bayamon/363"
+  },
+  {
+    "warehouse_id": "364",
+    "region": "PR",
+    "city_slug": "bayamon",
+    "url": "https://www.costco.com/w/-/pr/bayamon/364"
+  },
+  {
+    "warehouse_id": "365",
+    "region": "PR",
+    "city_slug": "caguas-bairoa-ward",
+    "url": "https://www.costco.com/w/-/pr/caguas-bairoa-ward/365"
+  },
+  {
+    "warehouse_id": "1622",
+    "region": "PR",
+    "city_slug": "san-juan",
+    "url": "https://www.costco.com/w/-/pr/san-juan/1622"
+  },
+  {
+    "warehouse_id": "335",
+    "region": "PR",
+    "city_slug": "san-juan",
+    "url": "https://www.costco.com/w/-/pr/san-juan/335"
+  },
+  {
+    "warehouse_id": "360",
+    "region": "SC",
+    "city_slug": "charleston",
+    "url": "https://www.costco.com/w/-/sc/charleston/360"
+  },
+  {
+    "warehouse_id": "1232",
+    "region": "SC",
+    "city_slug": "columbia",
+    "url": "https://www.costco.com/w/-/sc/columbia/1232"
+  },
+  {
+    "warehouse_id": "1005",
+    "region": "SC",
+    "city_slug": "greenville",
+    "url": "https://www.costco.com/w/-/sc/greenville/1005"
+  },
+  {
+    "warehouse_id": "1714",
+    "region": "SC",
+    "city_slug": "indian-land",
+    "url": "https://www.costco.com/w/-/sc/indian-land/1714"
+  },
+  {
+    "warehouse_id": "1319",
+    "region": "SC",
+    "city_slug": "mount-pleasant",
+    "url": "https://www.costco.com/w/-/sc/mount-pleasant/1319"
+  },
+  {
+    "warehouse_id": "338",
+    "region": "SC",
+    "city_slug": "myrtle-beach",
+    "url": "https://www.costco.com/w/-/sc/myrtle-beach/338"
+  },
+  {
+    "warehouse_id": "1008",
+    "region": "SC",
+    "city_slug": "spartanburg",
+    "url": "https://www.costco.com/w/-/sc/spartanburg/1008"
+  },
+  {
+    "warehouse_id": "1159",
+    "region": "SD",
+    "city_slug": "sioux-falls",
+    "url": "https://www.costco.com/w/-/sd/sioux-falls/1159"
+  },
+  {
+    "warehouse_id": "1785",
+    "region": "TN",
+    "city_slug": "brentwood",
+    "url": "https://www.costco.com/w/-/tn/brentwood/1785"
+  },
+  {
+    "warehouse_id": "386",
+    "region": "TN",
+    "city_slug": "brentwood",
+    "url": "https://www.costco.com/w/-/tn/brentwood/386"
+  },
+  {
+    "warehouse_id": "352",
+    "region": "TN",
+    "city_slug": "cordova",
+    "url": "https://www.costco.com/w/-/tn/cordova/352"
+  },
+  {
+    "warehouse_id": "1659",
+    "region": "TN",
+    "city_slug": "hendersonville",
+    "url": "https://www.costco.com/w/-/tn/hendersonville/1659"
+  },
+  {
+    "warehouse_id": "1116",
+    "region": "TN",
+    "city_slug": "knoxville",
+    "url": "https://www.costco.com/w/-/tn/knoxville/1116"
+  },
+  {
+    "warehouse_id": "353",
+    "region": "TN",
+    "city_slug": "memphis",
+    "url": "https://www.costco.com/w/-/tn/memphis/353"
+  },
+  {
+    "warehouse_id": "1686",
+    "region": "TN",
+    "city_slug": "mt.-juliet",
+    "url": "https://www.costco.com/w/-/tn/mt.-juliet/1686"
+  },
+  {
+    "warehouse_id": "1448",
+    "region": "TN",
+    "city_slug": "murfreesboro",
+    "url": "https://www.costco.com/w/-/tn/murfreesboro/1448"
+  },
+  {
+    "warehouse_id": "630",
+    "region": "TN",
+    "city_slug": "nashville",
+    "url": "https://www.costco.com/w/-/tn/nashville/630"
+  },
+  {
+    "warehouse_id": "1739",
+    "region": "TX",
+    "city_slug": "allen",
+    "url": "https://www.costco.com/w/-/tx/allen/1739"
+  },
+  {
+    "warehouse_id": "668",
+    "region": "TX",
+    "city_slug": "arlington",
+    "url": "https://www.costco.com/w/-/tx/arlington/668"
+  },
+  {
+    "warehouse_id": "641",
+    "region": "TX",
+    "city_slug": "austin",
+    "url": "https://www.costco.com/w/-/tx/austin/641"
+  },
+  {
+    "warehouse_id": "681",
+    "region": "TX",
+    "city_slug": "austin",
+    "url": "https://www.costco.com/w/-/tx/austin/681"
+  },
+  {
+    "warehouse_id": "1152",
+    "region": "TX",
+    "city_slug": "cedar-park",
+    "url": "https://www.costco.com/w/-/tx/cedar-park/1152"
+  },
+  {
+    "warehouse_id": "1614",
+    "region": "TX",
+    "city_slug": "college-station",
+    "url": "https://www.costco.com/w/-/tx/college-station/1614"
+  },
+  {
+    "warehouse_id": "1189",
+    "region": "TX",
+    "city_slug": "conroe",
+    "url": "https://www.costco.com/w/-/tx/conroe/1189"
+  },
+  {
+    "warehouse_id": "1208",
+    "region": "TX",
+    "city_slug": "cypress",
+    "url": "https://www.costco.com/w/-/tx/cypress/1208"
+  },
+  {
+    "warehouse_id": "1266",
+    "region": "TX",
+    "city_slug": "dallas",
+    "url": "https://www.costco.com/w/-/tx/dallas/1266"
+  },
+  {
+    "warehouse_id": "636",
+    "region": "TX",
+    "city_slug": "duncanville",
+    "url": "https://www.costco.com/w/-/tx/duncanville/636"
+  },
+  {
+    "warehouse_id": "768",
+    "region": "TX",
+    "city_slug": "el-paso",
+    "url": "https://www.costco.com/w/-/tx/el-paso/768"
+  },
+  {
+    "warehouse_id": "1771",
+    "region": "TX",
+    "city_slug": "forney",
+    "url": "https://www.costco.com/w/-/tx/forney/1771"
+  },
+  {
+    "warehouse_id": "1173",
+    "region": "TX",
+    "city_slug": "fort-worth",
+    "url": "https://www.costco.com/w/-/tx/fort-worth/1173"
+  },
+  {
+    "warehouse_id": "489",
+    "region": "TX",
+    "city_slug": "fort-worth",
+    "url": "https://www.costco.com/w/-/tx/fort-worth/489"
+  },
+  {
+    "warehouse_id": "1097",
+    "region": "TX",
+    "city_slug": "frisco",
+    "url": "https://www.costco.com/w/-/tx/frisco/1097"
+  },
+  {
+    "warehouse_id": "1385",
+    "region": "TX",
+    "city_slug": "georgetown",
+    "url": "https://www.costco.com/w/-/tx/georgetown/1385"
+  },
+  {
+    "warehouse_id": "1018",
+    "region": "TX",
+    "city_slug": "houston",
+    "url": "https://www.costco.com/w/-/tx/houston/1018"
+  },
+  {
+    "warehouse_id": "675",
+    "region": "TX",
+    "city_slug": "houston",
+    "url": "https://www.costco.com/w/-/tx/houston/675"
+  },
+  {
+    "warehouse_id": "680",
+    "region": "TX",
+    "city_slug": "houston",
+    "url": "https://www.costco.com/w/-/tx/houston/680"
+  },
+  {
+    "warehouse_id": "1228",
+    "region": "TX",
+    "city_slug": "humble",
+    "url": "https://www.costco.com/w/-/tx/humble/1228"
+  },
+  {
+    "warehouse_id": "1167",
+    "region": "TX",
+    "city_slug": "katy",
+    "url": "https://www.costco.com/w/-/tx/katy/1167"
+  },
+  {
+    "warehouse_id": "1629",
+    "region": "TX",
+    "city_slug": "kyle",
+    "url": "https://www.costco.com/w/-/tx/kyle/1629"
+  },
+  {
+    "warehouse_id": "683",
+    "region": "TX",
+    "city_slug": "lewisville",
+    "url": "https://www.costco.com/w/-/tx/lewisville/683"
+  },
+  {
+    "warehouse_id": "1767",
+    "region": "TX",
+    "city_slug": "liberty-hill",
+    "url": "https://www.costco.com/w/-/tx/liberty-hill/1767"
+  },
+  {
+    "warehouse_id": "1163",
+    "region": "TX",
+    "city_slug": "lubbock",
+    "url": "https://www.costco.com/w/-/tx/lubbock/1163"
+  },
+  {
+    "warehouse_id": "1284",
+    "region": "TX",
+    "city_slug": "mckinney",
+    "url": "https://www.costco.com/w/-/tx/mckinney/1284"
+  },
+  {
+    "warehouse_id": "1756",
+    "region": "TX",
+    "city_slug": "midland",
+    "url": "https://www.costco.com/w/-/tx/midland/1756"
+  },
+  {
+    "warehouse_id": "1766",
+    "region": "TX",
+    "city_slug": "new-braunfels",
+    "url": "https://www.costco.com/w/-/tx/new-braunfels/1766"
+  },
+  {
+    "warehouse_id": "1221",
+    "region": "TX",
+    "city_slug": "pearland",
+    "url": "https://www.costco.com/w/-/tx/pearland/1221"
+  },
+  {
+    "warehouse_id": "1322",
+    "region": "TX",
+    "city_slug": "pflugerville",
+    "url": "https://www.costco.com/w/-/tx/pflugerville/1322"
+  },
+  {
+    "warehouse_id": "1108",
+    "region": "TX",
+    "city_slug": "pharr",
+    "url": "https://www.costco.com/w/-/tx/pharr/1108"
+  },
+  {
+    "warehouse_id": "664",
+    "region": "TX",
+    "city_slug": "plano",
+    "url": "https://www.costco.com/w/-/tx/plano/664"
+  },
+  {
+    "warehouse_id": "684",
+    "region": "TX",
+    "city_slug": "plano",
+    "url": "https://www.costco.com/w/-/tx/plano/684"
+  },
+  {
+    "warehouse_id": "1694",
+    "region": "TX",
+    "city_slug": "prosper",
+    "url": "https://www.costco.com/w/-/tx/prosper/1694"
+  },
+  {
+    "warehouse_id": "1697",
+    "region": "TX",
+    "city_slug": "richmond",
+    "url": "https://www.costco.com/w/-/tx/richmond/1697"
+  },
+  {
+    "warehouse_id": "1049",
+    "region": "TX",
+    "city_slug": "rockwall",
+    "url": "https://www.costco.com/w/-/tx/rockwall/1049"
+  },
+  {
+    "warehouse_id": "1449",
+    "region": "TX",
+    "city_slug": "san-antonio",
+    "url": "https://www.costco.com/w/-/tx/san-antonio/1449"
+  },
+  {
+    "warehouse_id": "689",
+    "region": "TX",
+    "city_slug": "san-antonio",
+    "url": "https://www.costco.com/w/-/tx/san-antonio/689"
+  },
+  {
+    "warehouse_id": "693",
+    "region": "TX",
+    "city_slug": "san-antonio",
+    "url": "https://www.costco.com/w/-/tx/san-antonio/693"
+  },
+  {
+    "warehouse_id": "1006",
+    "region": "TX",
+    "city_slug": "selma",
+    "url": "https://www.costco.com/w/-/tx/selma/1006"
+  },
+  {
+    "warehouse_id": "669",
+    "region": "TX",
+    "city_slug": "southlake",
+    "url": "https://www.costco.com/w/-/tx/southlake/669"
+  },
+  {
+    "warehouse_id": "1146",
+    "region": "TX",
+    "city_slug": "sugar-land",
+    "url": "https://www.costco.com/w/-/tx/sugar-land/1146"
+  },
+  {
+    "warehouse_id": "1687",
+    "region": "TX",
+    "city_slug": "tomball",
+    "url": "https://www.costco.com/w/-/tx/tomball/1687"
+  },
+  {
+    "warehouse_id": "1735",
+    "region": "TX",
+    "city_slug": "weatherford",
+    "url": "https://www.costco.com/w/-/tx/weatherford/1735"
+  },
+  {
+    "warehouse_id": "1330",
+    "region": "TX",
+    "city_slug": "webster",
+    "url": "https://www.costco.com/w/-/tx/webster/1330"
+  },
+  {
+    "warehouse_id": "733",
+    "region": "UT",
+    "city_slug": "lehi",
+    "url": "https://www.costco.com/w/-/ut/lehi/733"
+  },
+  {
+    "warehouse_id": "1633",
+    "region": "UT",
+    "city_slug": "logan",
+    "url": "https://www.costco.com/w/-/ut/logan/1633"
+  },
+  {
+    "warehouse_id": "764",
+    "region": "UT",
+    "city_slug": "murray",
+    "url": "https://www.costco.com/w/-/ut/murray/764"
+  },
+  {
+    "warehouse_id": "770",
+    "region": "UT",
+    "city_slug": "ogden",
+    "url": "https://www.costco.com/w/-/ut/ogden/770"
+  },
+  {
+    "warehouse_id": "484",
+    "region": "UT",
+    "city_slug": "orem",
+    "url": "https://www.costco.com/w/-/ut/orem/484"
+  },
+  {
+    "warehouse_id": "1441",
+    "region": "UT",
+    "city_slug": "riverton",
+    "url": "https://www.costco.com/w/-/ut/riverton/1441"
+  },
+  {
+    "warehouse_id": "672",
+    "region": "UT",
+    "city_slug": "saint-george",
+    "url": "https://www.costco.com/w/-/ut/saint-george/672"
+  },
+  {
+    "warehouse_id": "113",
+    "region": "UT",
+    "city_slug": "salt-lake-city",
+    "url": "https://www.costco.com/w/-/ut/salt-lake-city/113"
+  },
+  {
+    "warehouse_id": "622",
+    "region": "UT",
+    "city_slug": "salt-lake-city",
+    "url": "https://www.costco.com/w/-/ut/salt-lake-city/622"
+  },
+  {
+    "warehouse_id": "487",
+    "region": "UT",
+    "city_slug": "sandy",
+    "url": "https://www.costco.com/w/-/ut/sandy/487"
+  },
+  {
+    "warehouse_id": "1383",
+    "region": "UT",
+    "city_slug": "saratoga-springs",
+    "url": "https://www.costco.com/w/-/ut/saratoga-springs/1383"
+  },
+  {
+    "warehouse_id": "1019",
+    "region": "UT",
+    "city_slug": "south-jordan",
+    "url": "https://www.costco.com/w/-/ut/south-jordan/1019"
+  },
+  {
+    "warehouse_id": "1118",
+    "region": "UT",
+    "city_slug": "spanish-fork",
+    "url": "https://www.costco.com/w/-/ut/spanish-fork/1118"
+  },
+  {
+    "warehouse_id": "1764",
+    "region": "UT",
+    "city_slug": "st.-george",
+    "url": "https://www.costco.com/w/-/ut/st.-george/1764"
+  },
+  {
+    "warehouse_id": "735",
+    "region": "UT",
+    "city_slug": "west-bountiful",
+    "url": "https://www.costco.com/w/-/ut/west-bountiful/735"
+  },
+  {
+    "warehouse_id": "1115",
+    "region": "VA",
+    "city_slug": "alexandria",
+    "url": "https://www.costco.com/w/-/va/alexandria/1115"
+  },
+  {
+    "warehouse_id": "233",
+    "region": "VA",
+    "city_slug": "arlington",
+    "url": "https://www.costco.com/w/-/va/arlington/233"
+  },
+  {
+    "warehouse_id": "334",
+    "region": "VA",
+    "city_slug": "chantilly",
+    "url": "https://www.costco.com/w/-/va/chantilly/334"
+  },
+  {
+    "warehouse_id": "1184",
+    "region": "VA",
+    "city_slug": "charlottesville",
+    "url": "https://www.costco.com/w/-/va/charlottesville/1184"
+  },
+  {
+    "warehouse_id": "204",
+    "region": "VA",
+    "city_slug": "fairfax",
+    "url": "https://www.costco.com/w/-/va/fairfax/204"
+  },
+  {
+    "warehouse_id": "340",
+    "region": "VA",
+    "city_slug": "fredericksburg",
+    "url": "https://www.costco.com/w/-/va/fredericksburg/340"
+  },
+  {
+    "warehouse_id": "205",
+    "region": "VA",
+    "city_slug": "glen-allen",
+    "url": "https://www.costco.com/w/-/va/glen-allen/205"
+  },
+  {
+    "warehouse_id": "238",
+    "region": "VA",
+    "city_slug": "harrisonburg",
+    "url": "https://www.costco.com/w/-/va/harrisonburg/238"
+  },
+  {
+    "warehouse_id": "337",
+    "region": "VA",
+    "city_slug": "leesburg",
+    "url": "https://www.costco.com/w/-/va/leesburg/337"
+  },
+  {
+    "warehouse_id": "225",
+    "region": "VA",
+    "city_slug": "manassas",
+    "url": "https://www.costco.com/w/-/va/manassas/225"
+  },
+  {
+    "warehouse_id": "247",
+    "region": "VA",
+    "city_slug": "newport-news",
+    "url": "https://www.costco.com/w/-/va/newport-news/247"
+  },
+  {
+    "warehouse_id": "202",
+    "region": "VA",
+    "city_slug": "norfolk",
+    "url": "https://www.costco.com/w/-/va/norfolk/202"
+  },
+  {
+    "warehouse_id": "1089",
+    "region": "VA",
+    "city_slug": "north-chesterfield",
+    "url": "https://www.costco.com/w/-/va/north-chesterfield/1089"
+  },
+  {
+    "warehouse_id": "227",
+    "region": "VA",
+    "city_slug": "springfield",
+    "url": "https://www.costco.com/w/-/va/springfield/227"
+  },
+  {
+    "warehouse_id": "218",
+    "region": "VA",
+    "city_slug": "sterling",
+    "url": "https://www.costco.com/w/-/va/sterling/218"
+  },
+  {
+    "warehouse_id": "239",
+    "region": "VA",
+    "city_slug": "winchester",
+    "url": "https://www.costco.com/w/-/va/winchester/239"
+  },
+  {
+    "warehouse_id": "626",
+    "region": "VA",
+    "city_slug": "woodbridge",
+    "url": "https://www.costco.com/w/-/va/woodbridge/626"
+  },
+  {
+    "warehouse_id": "314",
+    "region": "VT",
+    "city_slug": "colchester",
+    "url": "https://www.costco.com/w/-/vt/colchester/314"
+  },
+  {
+    "warehouse_id": "1216",
+    "region": "WA",
+    "city_slug": "bellingham",
+    "url": "https://www.costco.com/w/-/wa/bellingham/1216"
+  },
+  {
+    "warehouse_id": "1278",
+    "region": "WA",
+    "city_slug": "bonney-lake",
+    "url": "https://www.costco.com/w/-/wa/bonney-lake/1278"
+  },
+  {
+    "warehouse_id": "662",
+    "region": "WA",
+    "city_slug": "burlington",
+    "url": "https://www.costco.com/w/-/wa/burlington/662"
+  },
+  {
+    "warehouse_id": "1086",
+    "region": "WA",
+    "city_slug": "camas",
+    "url": "https://www.costco.com/w/-/wa/camas/1086"
+  },
+  {
+    "warehouse_id": "103",
+    "region": "WA",
+    "city_slug": "clarkston",
+    "url": "https://www.costco.com/w/-/wa/clarkston/103"
+  },
+  {
+    "warehouse_id": "1029",
+    "region": "WA",
+    "city_slug": "covington",
+    "url": "https://www.costco.com/w/-/wa/covington/1029"
+  },
+  {
+    "warehouse_id": "112",
+    "region": "WA",
+    "city_slug": "east-wenatchee",
+    "url": "https://www.costco.com/w/-/wa/east-wenatchee/112"
+  },
+  {
+    "warehouse_id": "114",
+    "region": "WA",
+    "city_slug": "everett",
+    "url": "https://www.costco.com/w/-/wa/everett/114"
+  },
+  {
+    "warehouse_id": "61",
+    "region": "WA",
+    "city_slug": "federal-way",
+    "url": "https://www.costco.com/w/-/wa/federal-way/61"
+  },
+  {
+    "warehouse_id": "624",
+    "region": "WA",
+    "city_slug": "gig-harbor",
+    "url": "https://www.costco.com/w/-/wa/gig-harbor/624"
+  },
+  {
+    "warehouse_id": "110",
+    "region": "WA",
+    "city_slug": "issaquah",
+    "url": "https://www.costco.com/w/-/wa/issaquah/110"
+  },
+  {
+    "warehouse_id": "486",
+    "region": "WA",
+    "city_slug": "kennewick",
+    "url": "https://www.costco.com/w/-/wa/kennewick/486"
+  },
+  {
+    "warehouse_id": "8",
+    "region": "WA",
+    "city_slug": "kirkland",
+    "url": "https://www.costco.com/w/-/wa/kirkland/8"
+  },
+  {
+    "warehouse_id": "740",
+    "region": "WA",
+    "city_slug": "lacey",
+    "url": "https://www.costco.com/w/-/wa/lacey/740"
+  },
+  {
+    "warehouse_id": "1588",
+    "region": "WA",
+    "city_slug": "lake-stevens",
+    "url": "https://www.costco.com/w/-/wa/lake-stevens/1588"
+  },
+  {
+    "warehouse_id": "1190",
+    "region": "WA",
+    "city_slug": "lynnwood",
+    "url": "https://www.costco.com/w/-/wa/lynnwood/1190"
+  },
+  {
+    "warehouse_id": "642",
+    "region": "WA",
+    "city_slug": "marysville",
+    "url": "https://www.costco.com/w/-/wa/marysville/642"
+  },
+  {
+    "warehouse_id": "660",
+    "region": "WA",
+    "city_slug": "puyallup",
+    "url": "https://www.costco.com/w/-/wa/puyallup/660"
+  },
+  {
+    "warehouse_id": "1225",
+    "region": "WA",
+    "city_slug": "redmond",
+    "url": "https://www.costco.com/w/-/wa/redmond/1225"
+  },
+  {
+    "warehouse_id": "1718",
+    "region": "WA",
+    "city_slug": "richland",
+    "url": "https://www.costco.com/w/-/wa/richland/1718"
+  },
+  {
+    "warehouse_id": "1703",
+    "region": "WA",
+    "city_slug": "ridgefield",
+    "url": "https://www.costco.com/w/-/wa/ridgefield/1703"
+  },
+  {
+    "warehouse_id": "1",
+    "region": "WA",
+    "city_slug": "seattle",
+    "url": "https://www.costco.com/w/-/wa/seattle/1"
+  },
+  {
+    "warehouse_id": "639",
+    "region": "WA",
+    "city_slug": "sequim",
+    "url": "https://www.costco.com/w/-/wa/sequim/639"
+  },
+  {
+    "warehouse_id": "106",
+    "region": "WA",
+    "city_slug": "shoreline",
+    "url": "https://www.costco.com/w/-/wa/shoreline/106"
+  },
+  {
+    "warehouse_id": "13",
+    "region": "WA",
+    "city_slug": "silverdale",
+    "url": "https://www.costco.com/w/-/wa/silverdale/13"
+  },
+  {
+    "warehouse_id": "1298",
+    "region": "WA",
+    "city_slug": "spokane",
+    "url": "https://www.costco.com/w/-/wa/spokane/1298"
+  },
+  {
+    "warehouse_id": "670",
+    "region": "WA",
+    "city_slug": "spokane",
+    "url": "https://www.costco.com/w/-/wa/spokane/670"
+  },
+  {
+    "warehouse_id": "95",
+    "region": "WA",
+    "city_slug": "tacoma",
+    "url": "https://www.costco.com/w/-/wa/tacoma/95"
+  },
+  {
+    "warehouse_id": "6",
+    "region": "WA",
+    "city_slug": "tukwila",
+    "url": "https://www.costco.com/w/-/wa/tukwila/6"
+  },
+  {
+    "warehouse_id": "64",
+    "region": "WA",
+    "city_slug": "tumwater",
+    "url": "https://www.costco.com/w/-/wa/tumwater/64"
+  },
+  {
+    "warehouse_id": "1013",
+    "region": "WA",
+    "city_slug": "union-gap",
+    "url": "https://www.costco.com/w/-/wa/union-gap/1013"
+  },
+  {
+    "warehouse_id": "772",
+    "region": "WA",
+    "city_slug": "vancouver",
+    "url": "https://www.costco.com/w/-/wa/vancouver/772"
+  },
+  {
+    "warehouse_id": "747",
+    "region": "WA",
+    "city_slug": "woodinville",
+    "url": "https://www.costco.com/w/-/wa/woodinville/747"
+  },
+  {
+    "warehouse_id": "1162",
+    "region": "WI",
+    "city_slug": "bellevue",
+    "url": "https://www.costco.com/w/-/wi/bellevue/1162"
+  },
+  {
+    "warehouse_id": "1664",
+    "region": "WI",
+    "city_slug": "eau-claire",
+    "url": "https://www.costco.com/w/-/wi/eau-claire/1664"
+  },
+  {
+    "warehouse_id": "628",
+    "region": "WI",
+    "city_slug": "grafton",
+    "url": "https://www.costco.com/w/-/wi/grafton/628"
+  },
+  {
+    "warehouse_id": "1222",
+    "region": "WI",
+    "city_slug": "grand-chute",
+    "url": "https://www.costco.com/w/-/wi/grand-chute/1222"
+  },
+  {
+    "warehouse_id": "1209",
+    "region": "WI",
+    "city_slug": "menomonee-falls",
+    "url": "https://www.costco.com/w/-/wi/menomonee-falls/1209"
+  },
+  {
+    "warehouse_id": "1020",
+    "region": "WI",
+    "city_slug": "middleton",
+    "url": "https://www.costco.com/w/-/wi/middleton/1020"
+  },
+  {
+    "warehouse_id": "1212",
+    "region": "WI",
+    "city_slug": "new-berlin",
+    "url": "https://www.costco.com/w/-/wi/new-berlin/1212"
+  },
+  {
+    "warehouse_id": "1101",
+    "region": "WI",
+    "city_slug": "pewaukee",
+    "url": "https://www.costco.com/w/-/wi/pewaukee/1101"
+  },
+  {
+    "warehouse_id": "1198",
+    "region": "WI",
+    "city_slug": "pleasant-prairie",
+    "url": "https://www.costco.com/w/-/wi/pleasant-prairie/1198"
+  },
+  {
+    "warehouse_id": "1121",
+    "region": "WI",
+    "city_slug": "sun-prairie",
+    "url": "https://www.costco.com/w/-/wi/sun-prairie/1121"
+  },
+  {
+    "warehouse_id": "1491",
+    "region": "WI",
+    "city_slug": "verona",
+    "url": "https://www.costco.com/w/-/wi/verona/1491"
+  }
+]

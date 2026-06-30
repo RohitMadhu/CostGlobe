@@ -1,0 +1,53 @@
+[
+  {
+    "id": "costco-is-costcoicelandwarehouse",
+    "name": "Kauptun",
+    "address": "Kauptún 3, Gardabaer, Iceland, 210",
+    "country": "IS",
+    "region": null,
+    "city": "Gardabaer",
+    "timezone": "Atlantic/Reykjavik",
+    "lat": 64.0741718,
+    "lon": -21.9120474,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoIcelandWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      }
+    ]
+  }
+]

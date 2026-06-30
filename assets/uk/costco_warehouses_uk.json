@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "costco-gb-aberdeen",
+    "name": "Aberdeen",
+    "address": "Endeavour Drive, Arnhall Business Park, Westhill, Aberdeenshire, United Kingdom, AB32 6UF",
+    "country": "GB",
+    "region": null,
+    "city": "Aberdeenshire",
+    "timezone": "Europe/London",
+    "lat": 57.147337,
+    "lon": -2.280379,
+    "canonical_maps_url": null,
+    "external_place_id": "aberdeen",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-birmingham",
+    "name": "Birmingham",
+    "address": "100 Watson Road, Nechells, Birmingham, United Kingdom, B7 5SA",
+    "country": "GB",
+    "region": null,
+    "city": "Birmingham",
+    "timezone": "Europe/London",
+    "lat": 52.502927,
+    "lon": -1.854687,
+    "canonical_maps_url": null,
+    "external_place_id": "birmingham",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-bristol",
+    "name": "Bristol",
+    "address": "St Brendans Way, Avonmouth, Bristol, United Kingdom, BS11 9EZ",
+    "country": "GB",
+    "region": null,
+    "city": "Bristol",
+    "timezone": "Europe/London",
+    "lat": 51.500021,
+    "lon": -2.692668,
+    "canonical_maps_url": null,
+    "external_place_id": "bristol",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1110
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-cardiff",
+    "name": "Cardiff",
+    "address": "Capital Retail Park, Leckwith Road, Cardiff, United Kingdom, CF11 8EG",
+    "country": "GB",
+    "region": null,
+    "city": "Cardiff",
+    "timezone": "Europe/London",
+    "lat": 51.470631,
+    "lon": -3.203362,
+    "canonical_maps_url": null,
+    "external_place_id": "cardiff",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-chester",
+    "name": "Chester",
+    "address": "Dunkirk Trading Estate, Chester Gates, United Kingdom, CH1 6LT",
+    "country": "GB",
+    "region": null,
+    "city": "Chester",
+    "timezone": "Europe/London",
+    "lat": 53.245625,
+    "lon": -2.933402,
+    "canonical_maps_url": null,
+    "external_place_id": "chester",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-chingford",
+    "name": "Chingford",
+    "address": "1 Shadbolt Avenue, Off Harbet Road, Chingford, United Kingdom, E4 8GP",
+    "country": "GB",
+    "region": null,
+    "city": "Chingford",
+    "timezone": "Europe/London",
+    "lat": 51.609557,
+    "lon": -0.031749,
+    "canonical_maps_url": null,
+    "external_place_id": "chingford",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-coventry",
+    "name": "Coventry",
+    "address": "Torrington Avenue, Coventry, United Kingdom, CV4 9AQ",
+    "country": "GB",
+    "region": null,
+    "city": "Coventry",
+    "timezone": "Europe/London",
+    "lat": 52.398583,
+    "lon": -1.560788,
+    "canonical_maps_url": null,
+    "external_place_id": "coventry",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1110
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-derby",
+    "name": "Derby",
+    "address": "Wyvernside, Wyvern Way, Derby, United Kingdom, DE21 6RS",
+    "country": "GB",
+    "region": null,
+    "city": "Derby",
+    "timezone": "Europe/London",
+    "lat": 52.919296,
+    "lon": -1.445617,
+    "canonical_maps_url": null,
+    "external_place_id": "derby",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-edinburgh",
+    "name": "Edinburgh",
+    "address": "Costkea Way, Loanhead, Edinburgh, United Kingdom, EH20 9BY",
+    "country": "GB",
+    "region": null,
+    "city": "Edinburgh",
+    "timezone": "Europe/London",
+    "lat": 55.879462,
+    "lon": -3.166192,
+    "canonical_maps_url": null,
+    "external_place_id": "edinburgh",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-thurrock",
+    "name": "Thurrock",
+    "address": "West Thurrock Way, Essex, United Kingdom, RM20 3WY",
+    "country": "GB",
+    "region": null,
+    "city": "Essex",
+    "timezone": "Europe/London",
+    "lat": 51.483213,
+    "lon": 0.282004,
+    "canonical_maps_url": null,
+    "external_place_id": "thurrock",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-glasgow",
+    "name": "Glasgow",
+    "address": "St. Rollox Business Park, 15 Cobden Road, Springburn, Glasgow, United Kingdom, G21 1YX",
+    "country": "GB",
+    "region": null,
+    "city": "Glasgow",
+    "timezone": "Europe/London",
+    "lat": 55.875598,
+    "lon": -4.228221,
+    "canonical_maps_url": null,
+    "external_place_id": "glasgow",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-farnborough",
+    "name": "Farnborough",
+    "address": "2 Templer Avenue, Farnborough, Hampshire, United Kingdom, GU14 6FE",
+    "country": "GB",
+    "region": null,
+    "city": "Hampshire",
+    "timezone": "Europe/London",
+    "lat": 51.283857,
+    "lon": -0.768408,
+    "canonical_maps_url": null,
+    "external_place_id": "farnborough",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-southampton",
+    "name": "Southampton",
+    "address": "Regents Park Road, Southampton, Hampshire, United Kingdom, SO15 8TA",
+    "country": "GB",
+    "region": null,
+    "city": "Hampshire",
+    "timezone": "Europe/London",
+    "lat": 50.915888,
+    "lon": -1.438042,
+    "canonical_maps_url": null,
+    "external_place_id": "southampton",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1110
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-stevenage",
+    "name": "Stevenage",
+    "address": "Gunnels Wood Road, Stevenage (for SatNav use SG1 2EH), Hertfordshire, United Kingdom, SG1 2FW",
+    "country": "GB",
+    "region": null,
+    "city": "Hertfordshire",
+    "timezone": "Europe/London",
+    "lat": 51.905979,
+    "lon": -0.218808,
+    "canonical_maps_url": null,
+    "external_place_id": "stevenage",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-watford",
+    "name": "Watford",
+    "address": "Hartspring Lane, Watford, Hertfordshire, United Kingdom, WD25 8JS",
+    "country": "GB",
+    "region": null,
+    "city": "Hertfordshire",
+    "timezone": "Europe/London",
+    "lat": 51.663494,
+    "lon": -0.361674,
+    "canonical_maps_url": null,
+    "external_place_id": "watford",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-leeds",
+    "name": "Leeds",
+    "address": "Leathley Road, Hunslet, Leeds, United Kingdom, LS10 1BG",
+    "country": "GB",
+    "region": null,
+    "city": "Leeds",
+    "timezone": "Europe/London",
+    "lat": 53.78694,
+    "lon": -1.536018,
+    "canonical_maps_url": null,
+    "external_place_id": "leeds",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1110
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-leicester",
+    "name": "Leicester",
+    "address": "3 Westmoreland Avenue, Thurmaston (For SatNav use LE4 8BX), Leicester, United Kingdom, LE4 8PH",
+    "country": "GB",
+    "region": null,
+    "city": "Leicester",
+    "timezone": "Europe/London",
+    "lat": 52.685736,
+    "lon": -1.097538,
+    "canonical_maps_url": null,
+    "external_place_id": "leicester",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1110
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-liverpool",
+    "name": "Liverpool",
+    "address": "30 Waterloo Road, Liverpool, United Kingdom, L3 7HY",
+    "country": "GB",
+    "region": null,
+    "city": "Liverpool",
+    "timezone": "Europe/London",
+    "lat": 53.41525,
+    "lon": -2.997377,
+    "canonical_maps_url": null,
+    "external_place_id": "liverpool",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-hayes",
+    "name": "Hayes",
+    "address": "Western International Park, Hayes Road, London, United Kingdom, UB2 5XJ",
+    "country": "GB",
+    "region": null,
+    "city": "London",
+    "timezone": "Europe/London",
+    "lat": 51.496387,
+    "lon": -0.402671,
+    "canonical_maps_url": null,
+    "external_place_id": "hayes",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-wembley",
+    "name": "Wembley",
+    "address": "30 Second Way, Wembley, London, United Kingdom, HA9 0YJ",
+    "country": "GB",
+    "region": null,
+    "city": "London",
+    "timezone": "Europe/London",
+    "lat": 51.557082,
+    "lon": -0.272238,
+    "canonical_maps_url": null,
+    "external_place_id": "wembley",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-manchester",
+    "name": "Manchester",
+    "address": "Barton Dock Road, Trafford Park, Manchester, United Kingdom, M41 7PP",
+    "country": "GB",
+    "region": null,
+    "city": "Manchester",
+    "timezone": "Europe/London",
+    "lat": 53.470028,
+    "lon": -2.342379,
+    "canonical_maps_url": null,
+    "external_place_id": "manchester",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-haydock",
+    "name": "Haydock",
+    "address": "Andover Road, Haydock, Merseyside, United Kingdom, WA11 9FA",
+    "country": "GB",
+    "region": null,
+    "city": "Merseyside",
+    "timezone": "Europe/London",
+    "lat": 53.474435,
+    "lon": -2.660873,
+    "canonical_maps_url": null,
+    "external_place_id": "haydock",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-miltonkeynes",
+    "name": "Milton Keynes",
+    "address": "Mandeville Drive, Kingston, Milton Keynes, United Kingdom, MK10 0DB",
+    "country": "GB",
+    "region": null,
+    "city": "Milton Keynes",
+    "timezone": "Europe/London",
+    "lat": 52.039671,
+    "lon": -0.68965,
+    "canonical_maps_url": null,
+    "external_place_id": "miltonkeynes",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-oldham",
+    "name": "Oldham",
+    "address": "The Broadway, Chadderton, Oldham, United Kingdom, OL9 8AU",
+    "country": "GB",
+    "region": null,
+    "city": "Oldham",
+    "timezone": "Europe/London",
+    "lat": 53.529777,
+    "lon": -2.159038,
+    "canonical_maps_url": null,
+    "external_place_id": "oldham",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-reading",
+    "name": "Reading",
+    "address": "100 South Oak Way, Green Park, Reading, United Kingdom, RG2 6UE",
+    "country": "GB",
+    "region": null,
+    "city": "Reading",
+    "timezone": "Europe/London",
+    "lat": 51.420906,
+    "lon": -0.983806,
+    "canonical_maps_url": null,
+    "external_place_id": "reading",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-sheffield",
+    "name": "Sheffield",
+    "address": "Unit 8, The Parkway, 1 Parkway Drive, Sheffield, United Kingdom, S9 4WU",
+    "country": "GB",
+    "region": null,
+    "city": "Sheffield",
+    "timezone": "Europe/London",
+    "lat": 53.384341,
+    "lon": -1.420441,
+    "canonical_maps_url": null,
+    "external_place_id": "sheffield",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-sunbury",
+    "name": "Sunbury",
+    "address": "Hanworth Road, Sunbury on Thames, United Kingdom, TW16 5LN",
+    "country": "GB",
+    "region": null,
+    "city": "Sunbury",
+    "timezone": "Europe/London",
+    "lat": 51.422806,
+    "lon": -0.412846,
+    "canonical_maps_url": null,
+    "external_place_id": "sunbury",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-croydon",
+    "name": "Croydon",
+    "address": "Imperial Way, Croydon, Surrey, United Kingdom, CR0 4RR",
+    "country": "GB",
+    "region": null,
+    "city": "Surrey",
+    "timezone": "Europe/London",
+    "lat": 51.353925,
+    "lon": -0.117325,
+    "canonical_maps_url": null,
+    "external_place_id": "croydon",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  },
+  {
+    "id": "costco-gb-gateshead",
+    "name": "Gateshead",
+    "address": "Mandela Way, Off Handy Drive, Gateshead, Tyne & Wear, United Kingdom, NE11 9DH",
+    "country": "GB",
+    "region": null,
+    "city": "Tyne & Wear",
+    "timezone": "Europe/London",
+    "lat": 54.960866,
+    "lon": -1.659133,
+    "canonical_maps_url": null,
+    "external_place_id": "gateshead",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 660,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 660,
+        "close_minutes": 1020
+      }
+    ]
+  }
+]

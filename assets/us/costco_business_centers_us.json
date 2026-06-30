@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "costco-us-729",
+    "name": "Hackensack Business Center Warehouse",
+    "address": "80 S RIVER ST, HACKENSACK, NJ 07601-6954",
+    "country": "US",
+    "region": "NJ",
+    "city": "Hackensack",
+    "timezone": "America/New_York",
+    "lat": 40.87639008,
+    "lon": -74.03887121,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2080%20S%20RIVER%20ST%2C%20HACKENSACK%2C%20NJ%2007601-6954",
+    "external_place_id": "729",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-1663",
+    "name": "Southfield Business Center Warehouse",
+    "address": "21110 NORTHWESTERN HWY, SOUTHFIELD, MI 48075-5013",
+    "country": "US",
+    "region": "MI",
+    "city": "Southfield",
+    "timezone": "America/New_York",
+    "lat": 42.447734581720425,
+    "lon": -83.20456013556013,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2021110%20NORTHWESTERN%20HWY%2C%20SOUTHFIELD%2C%20MI%2048075-5013",
+    "external_place_id": "1663",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-579",
+    "name": "Morrow Business Center Warehouse",
+    "address": "1700 MOUNT ZION RD, MORROW, GA 30260-3014",
+    "country": "US",
+    "region": "GA",
+    "city": "Morrow",
+    "timezone": "America/New_York",
+    "lat": 33.57211196,
+    "lon": -84.33365782,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201700%20MOUNT%20ZION%20RD%2C%20MORROW%2C%20GA%2030260-3014",
+    "external_place_id": "579",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-580",
+    "name": "Bedford Park Business Center Warehouse",
+    "address": "7300 S CICERO AVE, CHICAGO, IL 60629-5817",
+    "country": "US",
+    "region": "IL",
+    "city": "Chicago",
+    "timezone": "America/Chicago",
+    "lat": 41.75878519,
+    "lon": -87.74459082,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207300%20S%20CICERO%20AVE%2C%20CHICAGO%2C%20IL%2060629-5817",
+    "external_place_id": "580",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-1665",
+    "name": "St John Business Center Warehouse",
+    "address": "8421 ST JOHN INDUSTRIAL LANE, ST. LOUIS, MO 63114-4550",
+    "country": "US",
+    "region": "MO",
+    "city": "St. Louis",
+    "timezone": "America/Chicago",
+    "lat": 38.704879,
+    "lon": -90.334843,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%208421%20ST%20JOHN%20INDUSTRIAL%20LANE%2C%20ST.%20LOUIS%2C%20MO%2063114-4550",
+    "external_place_id": "1665",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-651",
+    "name": "Orlando Business Center Warehouse",
+    "address": "2101 WATERBRIDGE BLVD, ORLANDO, FL 32837-9283",
+    "country": "US",
+    "region": "FL",
+    "city": "Orlando",
+    "timezone": "America/New_York",
+    "lat": 28.40404658,
+    "lon": -81.40614041,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202101%20WATERBRIDGE%20BLVD%2C%20ORLANDO%2C%20FL%2032837-9283",
+    "external_place_id": "651",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-652",
+    "name": "Minneapolis Business Center Warehouse",
+    "address": "3311 BROADWAY ST NE, MINNEAPOLIS, MN 55413-4553",
+    "country": "US",
+    "region": "MN",
+    "city": "Minneapolis",
+    "timezone": "America/Chicago",
+    "lat": 45.00039617,
+    "lon": -93.21626094,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203311%20BROADWAY%20ST%20NE%2C%20MINNEAPOLIS%2C%20MN%2055413-4553",
+    "external_place_id": "652",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-655",
+    "name": "Dallas Business Center Warehouse",
+    "address": "8282 PARK LN, DALLAS, TX 75231-6023",
+    "country": "US",
+    "region": "TX",
+    "city": "Dallas",
+    "timezone": "America/Chicago",
+    "lat": 32.86888258,
+    "lon": -96.76383365,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%208282%20PARK%20LN%2C%20DALLAS%2C%20TX%2075231-6023",
+    "external_place_id": "655",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-1487",
+    "name": "Stafford Business Center Warehouse",
+    "address": "12717 NETWORK DR, STAFFORD, TX 77477-1738",
+    "country": "US",
+    "region": "TX",
+    "city": "Stafford",
+    "timezone": "America/Chicago",
+    "lat": 29.63782024,
+    "lon": -95.57688291,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2012717%20NETWORK%20DR%2C%20STAFFORD%2C%20TX%2077477-1738",
+    "external_place_id": "1487",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-650",
+    "name": "Denver Business Center Warehouse",
+    "address": "400 S ZUNI ST, DENVER, CO 80223-1969",
+    "country": "US",
+    "region": "CO",
+    "city": "Denver",
+    "timezone": "America/Denver",
+    "lat": 39.70884378,
+    "lon": -105.0138643,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20400%20S%20ZUNI%20ST%2C%20DENVER%2C%20CO%2080223-1969",
+    "external_place_id": "650",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-827",
+    "name": "Phoenix Business Center Warehouse",
+    "address": "3801 N 33RD AVE, PHOENIX, AZ 85017-4508",
+    "country": "US",
+    "region": "AZ",
+    "city": "Phoenix",
+    "timezone": "America/Phoenix",
+    "lat": 33.491791,
+    "lon": -112.12838,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203801%20N%2033RD%20AVE%2C%20PHOENIX%2C%20AZ%2085017-4508",
+    "external_place_id": "827",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-563",
+    "name": "Las Vegas Business Center Warehouse",
+    "address": "222 S MARTIN L KING BLVD, LAS VEGAS, NV 89106-4305",
+    "country": "US",
+    "region": "NV",
+    "city": "Las Vegas",
+    "timezone": "America/Los_Angeles",
+    "lat": 36.17164508,
+    "lon": -115.1620639,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20222%20S%20MARTIN%20L%20KING%20BLVD%2C%20LAS%20VEGAS%2C%20NV%2089106-4305",
+    "external_place_id": "563",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-947",
+    "name": "Ontario Business Center Warehouse",
+    "address": "3680 E GUASTI RD, ONTARIO, CA 91761-3708",
+    "country": "US",
+    "region": "CA",
+    "city": "Ontario",
+    "timezone": "America/Los_Angeles",
+    "lat": 34.06393134,
+    "lon": -117.5729052,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203680%20E%20GUASTI%20RD%2C%20ONTARIO%2C%20CA%2091761-3708",
+    "external_place_id": "947",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-1581",
+    "name": "San Marcos Business Center Warehouse",
+    "address": "150 S. BENT AVE, SAN MARCOS, CA 92078-1202",
+    "country": "US",
+    "region": "CA",
+    "city": "San Marcos",
+    "timezone": "America/Los_Angeles",
+    "lat": 33.13745264,
+    "lon": -117.1841061,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20150%20S.%20BENT%20AVE%2C%20SAN%20MARCOS%2C%20CA%2092078-1202",
+    "external_place_id": "1581",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-578",
+    "name": "San Diego Business Center Warehouse",
+    "address": "7803 OTHELLO AVE, SAN DIEGO, CA 92111-3709",
+    "country": "US",
+    "region": "CA",
+    "city": "San Diego",
+    "timezone": "America/Los_Angeles",
+    "lat": 32.81627172,
+    "lon": -117.1528837,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207803%20OTHELLO%20AVE%2C%20SAN%20DIEGO%2C%20CA%2092111-3709",
+    "external_place_id": "578",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-943",
+    "name": "Westminster Business Center Warehouse",
+    "address": "13225 BEACH BLVD, WESTMINSTER, CA 92683-9210",
+    "country": "US",
+    "region": "CA",
+    "city": "Westminster",
+    "timezone": "America/Los_Angeles",
+    "lat": 33.76905632,
+    "lon": -117.9928498,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2013225%20BEACH%20BLVD%2C%20WESTMINSTER%2C%20CA%2092683-9210",
+    "external_place_id": "943",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-569",
+    "name": "Commerce Business Center Warehouse",
+    "address": "6333 TELEGRAPH RD, COMMERCE, CA 90040-2513",
+    "country": "US",
+    "region": "CA",
+    "city": "Commerce",
+    "timezone": "America/Los_Angeles",
+    "lat": 33.99473793,
+    "lon": -118.1409049,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%206333%20TELEGRAPH%20RD%2C%20COMMERCE%2C%20CA%2090040-2513",
+    "external_place_id": "569",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-653",
+    "name": "Burbank Business Center Warehouse",
+    "address": "11428 SHERMAN WAY, NORTH HOLLYWOOD, CA 91605-5807",
+    "country": "US",
+    "region": "CA",
+    "city": "North Hollywood",
+    "timezone": "America/Los_Angeles",
+    "lat": 34.20002236,
+    "lon": -118.3799325,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2011428%20SHERMAN%20WAY%2C%20NORTH%20HOLLYWOOD%2C%20CA%2091605-5807",
+    "external_place_id": "653",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-564",
+    "name": "Hawthorne Business Center Warehouse",
+    "address": "12530 PRAIRIE AVE, HAWTHORNE, CA 90250-4638",
+    "country": "US",
+    "region": "CA",
+    "city": "Hawthorne",
+    "timezone": "America/Los_Angeles",
+    "lat": 33.91863689,
+    "lon": -118.34312,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2012530%20PRAIRIE%20AVE%2C%20HAWTHORNE%2C%20CA%2090250-4638",
+    "external_place_id": "564",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-115",
+    "name": "Lynnwood Business Center Warehouse",
+    "address": "19105 HIGHWAY 99, LYNNWOOD, WA 98036-5228",
+    "country": "US",
+    "region": "WA",
+    "city": "Lynnwood",
+    "timezone": "America/Los_Angeles",
+    "lat": 47.82565564,
+    "lon": -122.3104726,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2019105%20HIGHWAY%2099%2C%20LYNNWOOD%2C%20WA%2098036-5228",
+    "external_place_id": "115",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-767",
+    "name": "Fife Business Center Warehouse",
+    "address": "3900 20TH ST E, FIFE, WA 98424-1818",
+    "country": "US",
+    "region": "WA",
+    "city": "Fife",
+    "timezone": "America/Los_Angeles",
+    "lat": 47.23829293,
+    "lon": -122.3740171,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203900%2020TH%20ST%20E%2C%20FIFE%2C%20WA%2098424-1818",
+    "external_place_id": "767",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-893",
+    "name": "Sacramento Business Center Warehouse",
+    "address": "3360 EL CAMINO AVE, SACRAMENTO, CA 95821-6308",
+    "country": "US",
+    "region": "CA",
+    "city": "Sacramento",
+    "timezone": "America/Los_Angeles",
+    "lat": 38.60793781,
+    "lon": -121.3859483,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203360%20EL%20CAMINO%20AVE%2C%20SACRAMENTO%2C%20CA%2095821-6308",
+    "external_place_id": "893",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-848",
+    "name": "San Jose Business Center Warehouse",
+    "address": "2376 S EVERGREEN LOOP, SAN JOSE, CA 95122-4030",
+    "country": "US",
+    "region": "CA",
+    "city": "San Jose",
+    "timezone": "America/Los_Angeles",
+    "lat": 37.31796462,
+    "lon": -121.8113073,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202376%20S%20EVERGREEN%20LOOP%2C%20SAN%20JOSE%2C%20CA%2095122-4030",
+    "external_place_id": "848",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-823",
+    "name": "Hayward Business Center Warehouse",
+    "address": "22330 HATHAWAY AVE, HAYWARD, CA 94541-4861",
+    "country": "US",
+    "region": "CA",
+    "city": "Hayward",
+    "timezone": "America/Los_Angeles",
+    "lat": 37.66759283,
+    "lon": -122.1030431,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2022330%20HATHAWAY%20AVE%2C%20HAYWARD%2C%20CA%2094541-4861",
+    "external_place_id": "823",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-654",
+    "name": "S San Francisco Business Center Warehouse",
+    "address": "900 DUBUQUE AVE, SOUTH SAN FRANCISCO, CA 94080-1805",
+    "country": "US",
+    "region": "CA",
+    "city": "South San Francisco",
+    "timezone": "America/Los_Angeles",
+    "lat": 37.66110395,
+    "lon": -122.4010963,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20900%20DUBUQUE%20AVE%2C%20SOUTH%20SAN%20FRANCISCO%2C%20CA%2094080-1805",
+    "external_place_id": "654",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-us-1661",
+    "name": "Anchorage Business Center Warehouse",
+    "address": "1074 N MULDOON RD, ANCHORAGE, AK 99504-2073",
+    "country": "US",
+    "region": "AK",
+    "city": "Anchorage",
+    "timezone": "America/Anchorage",
+    "lat": 61.229188,
+    "lon": -149.737765,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201074%20N%20MULDOON%20RD%2C%20ANCHORAGE%2C%20AK%2099504-2073",
+    "external_place_id": "1661",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 420,
+        "close_minutes": 1080
+      }
+    ]
+  }
+]

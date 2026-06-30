@@ -1,0 +1,242 @@
+[
+  {
+    "id": "costco-es-5477",
+    "name": "Getafe",
+    "address": "Calle Agustín de Betancourt 17, 28906 Getafe, Spain",
+    "country": "ES",
+    "region": null,
+    "city": "28906 Getafe",
+    "timezone": "Europe/Madrid",
+    "lat": 40.28339,
+    "lon": -3.689134,
+    "canonical_maps_url": null,
+    "external_place_id": "5477",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-es-5476",
+    "name": "Sevilla",
+    "address": "Calle Ganimedes 9, 41015 Sevilla, Spain",
+    "country": "ES",
+    "region": null,
+    "city": "41015 Sevilla",
+    "timezone": "Europe/Madrid",
+    "lat": 37.433745,
+    "lon": -5.971986,
+    "canonical_maps_url": null,
+    "external_place_id": "5476",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-es-5478",
+    "name": "Las Rozas",
+    "address": "Calle Innovación, 19, Las Rozas, Spain, 28232",
+    "country": "ES",
+    "region": null,
+    "city": "Las Rozas",
+    "timezone": "Europe/Madrid",
+    "lat": 40.511011,
+    "lon": -3.878425,
+    "canonical_maps_url": null,
+    "external_place_id": "5478",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-es-5479",
+    "name": "Bilbao",
+    "address": "Av. Babcock & Wilcox,, 2-4-6, Sestao, Spain, 48900",
+    "country": "ES",
+    "region": null,
+    "city": "Sestao",
+    "timezone": "Europe/Madrid",
+    "lat": 43.30335177953141,
+    "lon": -3.0050798995542047,
+    "canonical_maps_url": null,
+    "external_place_id": "5479",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-es-5480",
+    "name": "Zaragoza",
+    "address": "Calle Isla de Pantelaria, 38, Zaragoza, Spain, 50197",
+    "country": "ES",
+    "region": null,
+    "city": "Zaragoza",
+    "timezone": "Europe/Madrid",
+    "lat": 41.634301,
+    "lon": -0.98514,
+    "canonical_maps_url": null,
+    "external_place_id": "5480",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  }
+]

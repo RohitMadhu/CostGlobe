@@ -1,0 +1,150 @@
+[
+  {
+    "id": "costco-fr-5403",
+    "name": "Mulhouse",
+    "address": "170 Rue des Romains, Mulhouse, France, 68200",
+    "country": "FR",
+    "region": null,
+    "city": "Mulhouse",
+    "timezone": "Europe/Paris",
+    "lat": 47.774956,
+    "lon": 7.337897,
+    "canonical_maps_url": null,
+    "external_place_id": "5403",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      }
+    ]
+  },
+  {
+    "id": "costco-fr-5402",
+    "name": "Pontault-Combault",
+    "address": "35 route de Paris 77340, Zac Les 4 Chênes, Pontault-Combault, France",
+    "country": "FR",
+    "region": null,
+    "city": "Pontault-Combault",
+    "timezone": "Europe/Paris",
+    "lat": 48.77637276143303,
+    "lon": 2.591285314390123,
+    "canonical_maps_url": null,
+    "external_place_id": "5402",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 480,
+        "close_minutes": 720
+      }
+    ]
+  },
+  {
+    "id": "costco-fr-5401",
+    "name": "Villebon-sur-Yvette",
+    "address": "3 avenue de Bréhat 91140, Villebon-sur-Yvette, France",
+    "country": "FR",
+    "region": null,
+    "city": "Villebon-sur-Yvette",
+    "timezone": "Europe/Paris",
+    "lat": 48.687240867859174,
+    "lon": 2.2218972776086483,
+    "canonical_maps_url": null,
+    "external_place_id": "5401",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 480,
+        "close_minutes": 720
+      }
+    ]
+  }
+]

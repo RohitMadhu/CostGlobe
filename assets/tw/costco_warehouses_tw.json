@@ -1,0 +1,716 @@
+[
+  {
+    "id": "costco-tw-009",
+    "name": "Beitou",
+    "address": "117 Lide Rd., Beitou Dist., Taiwan, 112",
+    "country": "TW",
+    "region": null,
+    "city": "Beitou",
+    "timezone": "Asia/Taipei",
+    "lat": 25.1275267,
+    "lon": 121.4698778,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse009",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-007",
+    "name": "Chiayi",
+    "address": "668 Zhongxiao Rd., East Dist., Chiayi, Taiwan, 600",
+    "country": "TW",
+    "region": null,
+    "city": "Chiayi",
+    "timezone": "Asia/Taipei",
+    "lat": 23.501599879590238,
+    "lon": 120.4500454373932,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse007",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-886",
+    "name": "Chungho",
+    "address": "347 Zhongshan Rd., Sec. 2, Chungho Dist., Taiwan, 235",
+    "country": "TW",
+    "region": null,
+    "city": "Chungho",
+    "timezone": "Asia/Taipei",
+    "lat": 25.002530183949037,
+    "lon": 121.49222026464224,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse886",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-010",
+    "name": "Chungli",
+    "address": "508 Mintsu Rd., Sec. 6, Zhongli Dist., Chungli, Taiwan, 320",
+    "country": "TW",
+    "region": null,
+    "city": "Chungli",
+    "timezone": "Asia/Taipei",
+    "lat": 24.9636189,
+    "lon": 121.1558083,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse010",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-001",
+    "name": "Hsinchu",
+    "address": "188 Ciyun Rd., East Dist., Hsinchu, Taiwan, 300",
+    "country": "TW",
+    "region": null,
+    "city": "Hsinchu",
+    "timezone": "Asia/Taipei",
+    "lat": 24.793209,
+    "lon": 121.013193,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse001",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-872",
+    "name": "Neihu",
+    "address": "268 Jiuzong Rd., Sec. 1, Neihu Dist., Taiwan, 114",
+    "country": "TW",
+    "region": null,
+    "city": "Neihu",
+    "timezone": "Asia/Taipei",
+    "lat": 25.064177240587917,
+    "lon": 121.57591952843892,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse872",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-002",
+    "name": "North Kaohsiung (Dashun)",
+    "address": "111 Dashun 1st Rd., Gushan Dist., North Kaohsiung (Dashun), Taiwan, 804",
+    "country": "TW",
+    "region": null,
+    "city": "North Kaohsiung (Dashun)",
+    "timezone": "Asia/Taipei",
+    "lat": 22.656050883906968,
+    "lon": 120.3072057797101,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse002",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-018",
+    "name": "North Taichung",
+    "address": "No. 368, Dunfu Rd., Beitun Dist.,Taichung City, North Taichung, Taiwan, 406",
+    "country": "TW",
+    "region": null,
+    "city": "North Taichung",
+    "timezone": "Asia/Taipei",
+    "lat": 24.18685296620411,
+    "lon": 120.70798809060759,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse018",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-873",
+    "name": "Kaohsiung",
+    "address": "656 Jhonghua 5th Rd., Cianjen Dist., Qianzhen Dist., Taiwan, 806",
+    "country": "TW",
+    "region": null,
+    "city": "Qianzhen Dist.",
+    "timezone": "Asia/Taipei",
+    "lat": 22.603568,
+    "lon": 120.3063018,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse873",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-874",
+    "name": "Shihchih",
+    "address": "158 Datong Rd., Sec. 1, Xizh Dist., Shihchih, Taiwan, 221",
+    "country": "TW",
+    "region": null,
+    "city": "Shihchih",
+    "timezone": "Asia/Taipei",
+    "lat": 25.05581243576955,
+    "lon": 121.63360087766928,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse874",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-011",
+    "name": "Sinjhuang",
+    "address": "138 Jianguo 1st Rd., Xinzhuang Dist., Sinjhuang, Taiwan, 242",
+    "country": "TW",
+    "region": null,
+    "city": "Sinjhuang",
+    "timezone": "Asia/Taipei",
+    "lat": 25.02740641907481,
+    "lon": 121.43420190968318,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse011",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-870",
+    "name": "Taichung",
+    "address": "289 Wenxin S. 3rd Rd., Nantun Dist., Taichung, Taiwan, 408",
+    "country": "TW",
+    "region": null,
+    "city": "Taichung",
+    "timezone": "Asia/Taipei",
+    "lat": 24.13291559084887,
+    "lon": 120.6489843925344,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse870",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-008",
+    "name": "Tainan",
+    "address": "8 Hewei Rd., Sec. 4, North Dist., Tainan, Taiwan, 704",
+    "country": "TW",
+    "region": null,
+    "city": "Tainan",
+    "timezone": "Asia/Taipei",
+    "lat": 23.010019539799853,
+    "lon": 120.19357726355115,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse008",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  },
+  {
+    "id": "costco-tw-003",
+    "name": "Taoyuan",
+    "address": "369 Nankan Rd., Sec. 1, Luzhu Dist., Taoyuan, Taiwan, 338",
+    "country": "TW",
+    "region": null,
+    "city": "Taoyuan",
+    "timezone": "Asia/Taipei",
+    "lat": 25.0546991,
+    "lon": 121.2822328,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoTaiwanWarehouse003",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1290
+      }
+    ]
+  }
+]

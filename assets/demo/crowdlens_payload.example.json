@@ -1,0 +1,16 @@
+{
+  "observed_at_utc": "2026-04-07T18:00:00Z",
+  "live_percent": 92.0,
+  "is_open": true,
+  "confidence": 0.94,
+  "signal_type": "live",
+  "historical_curve": [
+    { "day_of_week": 1, "hour": 12, "expected_percent": 61.0 },
+    { "day_of_week": 1, "hour": 13, "expected_percent": 67.0 },
+    { "day_of_week": 1, "hour": 14, "expected_percent": 63.0 }
+  ],
+  "diagnostics": {
+    "source": "crowdlens",
+    "maps_place_hint": "brooklyn-sunset"
+  }
+}

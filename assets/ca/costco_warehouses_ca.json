@@ -1,0 +1,5867 @@
+[
+  {
+    "id": "costco-ca-1217",
+    "name": "E Calgary Calgary, AB Warehouse",
+    "address": "75 EAST HILLS BLVD SE, CALGARY, AB T2A 6J8",
+    "country": "CA",
+    "region": "AB",
+    "city": "Calgary",
+    "timezone": "America/Edmonton",
+    "lat": 51.04271327,
+    "lon": -113.9168985,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2075%20EAST%20HILLS%20BLVD%20SE%2C%20CALGARY%2C%20AB%20T2A%206J8",
+    "external_place_id": "1217",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-251",
+    "name": "S Calgary Calgary, AB Warehouse",
+    "address": "99 HERITAGE GATE SE, CALGARY, AB T2H 3A7",
+    "country": "CA",
+    "region": "AB",
+    "city": "Calgary",
+    "timezone": "America/Edmonton",
+    "lat": 50.98956876,
+    "lon": -114.0459116,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2099%20HERITAGE%20GATE%20SE%2C%20CALGARY%2C%20AB%20T2H%203A7",
+    "external_place_id": "251",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-543",
+    "name": "Nw Calgary Calgary, AB Warehouse",
+    "address": "11588 SARCEE TRAIL NW, CALGARY, AB T3R 0A1",
+    "country": "CA",
+    "region": "AB",
+    "city": "Calgary",
+    "timezone": "America/Edmonton",
+    "lat": 51.15525821,
+    "lon": -114.1563373,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2011588%20SARCEE%20TRAIL%20NW%2C%20CALGARY%2C%20AB%20T3R%200A1",
+    "external_place_id": "543",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-56",
+    "name": "N Calgary Calgary, AB Warehouse",
+    "address": "2853 32 ST NE, CALGARY, AB T1Y 6T7",
+    "country": "CA",
+    "region": "AB",
+    "city": "Calgary",
+    "timezone": "America/Edmonton",
+    "lat": 51.07885258,
+    "lon": -113.9899926,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202853%2032%20ST%20NE%2C%20CALGARY%2C%20AB%20T1Y%206T7",
+    "external_place_id": "56",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1112",
+    "name": "W Edmonton Edmonton, AB Warehouse",
+    "address": "7259 WINTERBURN RD NW, EDMONTON, AB T5T 4K2",
+    "country": "CA",
+    "region": "AB",
+    "city": "Edmonton",
+    "timezone": "America/Edmonton",
+    "lat": 53.50951906,
+    "lon": -113.6861943,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207259%20WINTERBURN%20RD%20NW%2C%20EDMONTON%2C%20AB%20T5T%204K2",
+    "external_place_id": "1112",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-154",
+    "name": "N Edmonton Edmonton, AB Warehouse",
+    "address": "12450 149 ST NW, EDMONTON, AB T5V 1G9",
+    "country": "CA",
+    "region": "AB",
+    "city": "Edmonton",
+    "timezone": "America/Edmonton",
+    "lat": 53.57950056,
+    "lon": -113.5793026,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2012450%20149%20ST%20NW%2C%20EDMONTON%2C%20AB%20T5V%201G9",
+    "external_place_id": "154",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-156",
+    "name": "E Edmonton Edmonton, AB Warehouse",
+    "address": "13650 50 ST NW, EDMONTON, AB T5A 4Y3",
+    "country": "CA",
+    "region": "AB",
+    "city": "Edmonton",
+    "timezone": "America/Edmonton",
+    "lat": 53.59615938,
+    "lon": -113.4160303,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2013650%2050%20ST%20NW%2C%20EDMONTON%2C%20AB%20T5A%204Y3",
+    "external_place_id": "156",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-258",
+    "name": "S Edmonton Edmonton, AB Warehouse",
+    "address": "2616 91 ST NW, EDMONTON, AB T6N 1N2",
+    "country": "CA",
+    "region": "AB",
+    "city": "Edmonton",
+    "timezone": "America/Edmonton",
+    "lat": 53.45527803,
+    "lon": -113.4691727,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202616%2091%20ST%20NW%2C%20EDMONTON%2C%20AB%20T6N%201N2",
+    "external_place_id": "258",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-656",
+    "name": "W Edmonton Business Centre Warehouse",
+    "address": "10310 186 STREET NW, EDMONTON, AB T5S 0P3",
+    "country": "CA",
+    "region": "AB",
+    "city": "Edmonton",
+    "timezone": "America/Edmonton",
+    "lat": 53.54554036,
+    "lon": -113.6479485,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2010310%20186%20STREET%20NW%2C%20EDMONTON%2C%20AB%20T5S%200P3",
+    "external_place_id": "656",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1270",
+    "name": "Nisku Edmonton International Airport, AB Warehouse",
+    "address": "2584 46TH AVE EAST, EDMONTON INTERNATIONAL AIRPORT, AB T9E 1K2",
+    "country": "CA",
+    "region": "AB",
+    "city": "Edmonton International Airport",
+    "timezone": "America/Edmonton",
+    "lat": 53.30705106,
+    "lon": -113.5568181,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202584%2046TH%20AVE%20EAST%2C%20EDMONTON%20INTERNATIONAL%20AIRPORT%2C%20AB%20T9E%201K2",
+    "external_place_id": "1270",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-254",
+    "name": "Grande Prairie, AB Warehouse",
+    "address": "9901 116 ST, GRANDE PRAIRIE, AB T8V 5W3",
+    "country": "CA",
+    "region": "AB",
+    "city": "Grande Prairie",
+    "timezone": "America/Edmonton",
+    "lat": 55.16924099,
+    "lon": -118.8448246,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%209901%20116%20ST%2C%20GRANDE%20PRAIRIE%2C%20AB%20T8V%205W3",
+    "external_place_id": "254",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-160",
+    "name": "Lethbridge, AB Warehouse",
+    "address": "3200 MAYOR MAGRATH DR S, LETHBRIDGE, AB T1K 6Y6",
+    "country": "CA",
+    "region": "AB",
+    "city": "Lethbridge",
+    "timezone": "America/Edmonton",
+    "lat": 49.66052441,
+    "lon": -112.7956383,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203200%20MAYOR%20MAGRATH%20DR%20S%2C%20LETHBRIDGE%2C%20AB%20T1K%206Y6",
+    "external_place_id": "160",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-593",
+    "name": "Medicine Hat, AB Warehouse",
+    "address": "2350 BOX SPRINGS BLVD NW, MEDICINE HAT, AB T1C 0C8",
+    "country": "CA",
+    "region": "AB",
+    "city": "Medicine Hat",
+    "timezone": "America/Edmonton",
+    "lat": 50.06378428,
+    "lon": -110.7415723,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202350%20BOX%20SPRINGS%20BLVD%20NW%2C%20MEDICINE%20HAT%2C%20AB%20T1C%200C8",
+    "external_place_id": "593",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1069",
+    "name": "Okotoks, AB Warehouse",
+    "address": "202-104 SOUTHBANK BLVD, OKOTOKS, AB T1S 0K4",
+    "country": "CA",
+    "region": "AB",
+    "city": "Okotoks",
+    "timezone": "America/Edmonton",
+    "lat": 50.70576819,
+    "lon": -113.9467788,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20202-104%20SOUTHBANK%20BLVD%2C%20OKOTOKS%2C%20AB%20T1S%200K4",
+    "external_place_id": "1069",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-164",
+    "name": "Red Deer, AB Warehouse",
+    "address": "162 LEVA AVE, RED DEER, AB T4E 0A5",
+    "country": "CA",
+    "region": "AB",
+    "city": "Red Deer",
+    "timezone": "America/Edmonton",
+    "lat": 52.21281759,
+    "lon": -113.8187565,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20162%20LEVA%20AVE%2C%20RED%20DEER%2C%20AB%20T4E%200A5",
+    "external_place_id": "164",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1076",
+    "name": "Rocky View Rocky View County, AB Warehouse",
+    "address": "300-293020 CROSSIRON COMMON, ROCKY VIEW COUNTY, AB T4A 0J6",
+    "country": "CA",
+    "region": "AB",
+    "city": "Rocky View County",
+    "timezone": "America/Edmonton",
+    "lat": 51.21073857,
+    "lon": -113.9840553,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20300-293020%20CROSSIRON%20COMMON%2C%20ROCKY%20VIEW%20COUNTY%2C%20AB%20T4A%200J6",
+    "external_place_id": "1076",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-544",
+    "name": "Sherwood Park, AB Warehouse",
+    "address": "2201 BROADMOOR BLVD, SHERWOOD PARK, AB T8H 0A1",
+    "country": "CA",
+    "region": "AB",
+    "city": "Sherwood Park",
+    "timezone": "America/Edmonton",
+    "lat": 53.5470487,
+    "lon": -113.3179829,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202201%20BROADMOOR%20BLVD%2C%20SHERWOOD%20PARK%2C%20AB%20T8H%200A1",
+    "external_place_id": "544",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1157",
+    "name": "St Albert St. Albert, AB Warehouse",
+    "address": "1075 ST ALBERT TRAIL, ST. ALBERT, AB T8N 4K6",
+    "country": "CA",
+    "region": "AB",
+    "city": "St. Albert",
+    "timezone": "America/Edmonton",
+    "lat": 53.67131582,
+    "lon": -113.6365957,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201075%20ST%20ALBERT%20TRAIL%2C%20ST.%20ALBERT%2C%20AB%20T8N%204K6",
+    "external_place_id": "1157",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1381",
+    "name": "Sw Calgary Tsuut'ina, AB Warehouse",
+    "address": "12905 BUFFALO RUN BLVD, TSUUT'INA, AB T3T 0E3",
+    "country": "CA",
+    "region": "AB",
+    "city": "Tsuutina",
+    "timezone": "America/Edmonton",
+    "lat": 50.93920995,
+    "lon": -114.1450798,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2012905%20BUFFALO%20RUN%20BLVD%2C%20TSUUT'INA%2C%20AB%20T3T%200E3",
+    "external_place_id": "1381",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-163",
+    "name": "Abbotsford, BC Warehouse",
+    "address": "1127 SUMAS WAY, ABBOTSFORD, BC V2S 8H2",
+    "country": "CA",
+    "region": "BC",
+    "city": "Abbotsford",
+    "timezone": "America/Vancouver",
+    "lat": 49.02258104,
+    "lon": -122.2664876,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201127%20SUMAS%20WAY%2C%20ABBOTSFORD%2C%20BC%20V2S%208H2",
+    "external_place_id": "163",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-51",
+    "name": "Burnaby, BC Warehouse",
+    "address": "3550 BRIGHTON AVE, BURNABY, BC V5A 4W3",
+    "country": "CA",
+    "region": "BC",
+    "city": "Burnaby",
+    "timezone": "America/Vancouver",
+    "lat": 49.25142658,
+    "lon": -122.9178219,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203550%20BRIGHTON%20AVE%2C%20BURNABY%2C%20BC%20V5A%204W3",
+    "external_place_id": "51",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-548",
+    "name": "Willingdon Burnaby, BC Warehouse",
+    "address": "4500 STILL CREEK DR, BURNABY, BC V5C 0E5",
+    "country": "CA",
+    "region": "BC",
+    "city": "Burnaby",
+    "timezone": "America/Vancouver",
+    "lat": 49.26077706,
+    "lon": -123.000183,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%204500%20STILL%20CREEK%20DR%2C%20BURNABY%2C%20BC%20V5C%200E5",
+    "external_place_id": "548",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1092",
+    "name": "Courtenay, BC Warehouse",
+    "address": "588 CROWN ISLE BLVD, COURTENAY, BC V9N 0A6",
+    "country": "CA",
+    "region": "BC",
+    "city": "Courtenay",
+    "timezone": "America/Vancouver",
+    "lat": 49.71380678,
+    "lon": -124.9634253,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20588%20CROWN%20ISLE%20BLVD%2C%20COURTENAY%2C%20BC%20V9N%200A6",
+    "external_place_id": "1092",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-161",
+    "name": "Kamloops, BC Warehouse",
+    "address": "1675 VERSATILE DR, KAMLOOPS, BC V1S 1W7",
+    "country": "CA",
+    "region": "BC",
+    "city": "Kamloops",
+    "timezone": "America/Vancouver",
+    "lat": 50.65488826,
+    "lon": -120.3886169,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201675%20VERSATILE%20DR%2C%20KAMLOOPS%2C%20BC%20V1S%201W7",
+    "external_place_id": "161",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1578",
+    "name": "Kelowna, BC Warehouse",
+    "address": "2125 BARON ROAD, KELOWNA, BC V1X 0B2",
+    "country": "CA",
+    "region": "BC",
+    "city": "Kelowna",
+    "timezone": "America/Vancouver",
+    "lat": 49.88051854,
+    "lon": -119.4287686,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202125%20BARON%20ROAD%2C%20KELOWNA%2C%20BC%20V1X%200B2",
+    "external_place_id": "1578",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-259",
+    "name": "Langley, BC Warehouse",
+    "address": "20499 64 AVE, LANGLEY, BC V2Y 1N5",
+    "country": "CA",
+    "region": "BC",
+    "city": "Langley",
+    "timezone": "America/Vancouver",
+    "lat": 49.11975069,
+    "lon": -122.6552553,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2020499%2064%20AVE%2C%20LANGLEY%2C%20BC%20V2Y%201N5",
+    "external_place_id": "259",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-155",
+    "name": "Nanaimo, BC Warehouse",
+    "address": "6700 ISLAND HWY N, NANAIMO, BC V9V 1K8",
+    "country": "CA",
+    "region": "BC",
+    "city": "Nanaimo",
+    "timezone": "America/Vancouver",
+    "lat": 49.23692531,
+    "lon": -124.0444843,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%206700%20ISLAND%20HWY%20N%2C%20NANAIMO%2C%20BC%20V9V%201K8",
+    "external_place_id": "155",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1723",
+    "name": "New Westminster Business Centre Warehouse",
+    "address": "1085 TANAKA CT, NEW WESTMINSTER, BC V3M 0G2",
+    "country": "CA",
+    "region": "BC",
+    "city": "New Westminster",
+    "timezone": "America/Vancouver",
+    "lat": 49.1878092,
+    "lon": -122.95295,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201085%20TANAKA%20CT%2C%20NEW%20WESTMINSTER%2C%20BC%20V3M%200G2",
+    "external_place_id": "1723",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-255",
+    "name": "Port Coquitlam, BC Warehouse",
+    "address": "2370 OTTAWA ST, PORT COQUITLAM, BC V3B 7Z1",
+    "country": "CA",
+    "region": "BC",
+    "city": "Port Coquitlam",
+    "timezone": "America/Vancouver",
+    "lat": 49.25612729,
+    "lon": -122.745038,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202370%20OTTAWA%20ST%2C%20PORT%20COQUITLAM%2C%20BC%20V3B%207Z1",
+    "external_place_id": "255",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-158",
+    "name": "Prince George, BC Warehouse",
+    "address": "2555 RANGE RD, PRINCE GEORGE, BC V2N 4G8",
+    "country": "CA",
+    "region": "BC",
+    "city": "Prince George",
+    "timezone": "America/Vancouver",
+    "lat": 53.88357019,
+    "lon": -122.771935,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202555%20RANGE%20RD%2C%20PRINCE%20GEORGE%2C%20BC%20V2N%204G8",
+    "external_place_id": "158",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-54",
+    "name": "Richmond Bc Richmond, BC Warehouse",
+    "address": "9151 BRIDGEPORT RD, RICHMOND, BC V6X 3L9",
+    "country": "CA",
+    "region": "BC",
+    "city": "Richmond",
+    "timezone": "America/Vancouver",
+    "lat": 49.1926,
+    "lon": -123.122383,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%209151%20BRIDGEPORT%20RD%2C%20RICHMOND%2C%20BC%20V6X%203L9",
+    "external_place_id": "54",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-55",
+    "name": "Surrey, BC Warehouse",
+    "address": "7423 KING GEORGE BLVD, SURREY, BC V3W 5A8",
+    "country": "CA",
+    "region": "BC",
+    "city": "Surrey",
+    "timezone": "America/Vancouver",
+    "lat": 49.1388,
+    "lon": -122.8466,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207423%20KING%20GEORGE%20BLVD%2C%20SURREY%2C%20BC%20V3W%205A8",
+    "external_place_id": "55",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-552",
+    "name": "Vancouver Bc Vancouver, BC Warehouse",
+    "address": "605 EXPO BLVD, VANCOUVER, BC V6B 1V4",
+    "country": "CA",
+    "region": "BC",
+    "city": "Vancouver",
+    "timezone": "America/Vancouver",
+    "lat": 49.2785,
+    "lon": -123.1096,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20605%20EXPO%20BLVD%2C%20VANCOUVER%2C%20BC%20V6B%201V4",
+    "external_place_id": "552",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-256",
+    "name": "Langford Victoria, BC Warehouse",
+    "address": "799 MCCALLUM RD, VICTORIA, BC V9B 6A2",
+    "country": "CA",
+    "region": "BC",
+    "city": "Victoria",
+    "timezone": "America/Vancouver",
+    "lat": 48.45795219,
+    "lon": -123.5016632,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20799%20MCCALLUM%20RD%2C%20VICTORIA%2C%20BC%20V9B%206A2",
+    "external_place_id": "256",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-153",
+    "name": "E Winnipeg Winnipeg, MB Warehouse",
+    "address": "1499 REGENT AVE W, WINNIPEG, MB R2C 4M4",
+    "country": "CA",
+    "region": "MB",
+    "city": "Winnipeg",
+    "timezone": "America/Winnipeg",
+    "lat": 49.89691454,
+    "lon": -97.05216542,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201499%20REGENT%20AVE%20W%2C%20WINNIPEG%2C%20MB%20R2C%204M4",
+    "external_place_id": "153",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1747",
+    "name": "W Winnipeg Winnipeg, MB Warehouse",
+    "address": "4077 PORTAGE AVE, WINNIPEG, MB R3K 2K1",
+    "country": "CA",
+    "region": "MB",
+    "city": "Winnipeg",
+    "timezone": "America/Winnipeg",
+    "lat": 49.8820794,
+    "lon": -97.3369549,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%204077%20PORTAGE%20AVE%2C%20WINNIPEG%2C%20MB%20R3K%202K1",
+    "external_place_id": "1747",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1768",
+    "name": "Winnipeg Business Centre Warehouse",
+    "address": "1315 ST. JAMES STREET, WINNIPEG, MB R3H 0K9",
+    "country": "CA",
+    "region": "MB",
+    "city": "Winnipeg",
+    "timezone": "America/Winnipeg",
+    "lat": 49.9038554,
+    "lon": -97.1980781,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201315%20ST.%20JAMES%20STREET%2C%20WINNIPEG%2C%20MB%20R3H%200K9",
+    "external_place_id": "1768",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-549",
+    "name": "S Winnipeg Winnipeg, MB Warehouse",
+    "address": "2365 MCGILLIVRAY BLVD, WINNIPEG, MB R3Y 0A1",
+    "country": "CA",
+    "region": "MB",
+    "city": "Winnipeg",
+    "timezone": "America/Winnipeg",
+    "lat": 49.82036954,
+    "lon": -97.20816689,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202365%20MCGILLIVRAY%20BLVD%2C%20WINNIPEG%2C%20MB%20R3Y%200A1",
+    "external_place_id": "549",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1090",
+    "name": "Fredericton, NB Warehouse",
+    "address": "25 WAYNE SQUIBB BLVD, FREDERICTON, NB E3C 0G8",
+    "country": "CA",
+    "region": "NB",
+    "city": "Fredericton",
+    "timezone": "America/Moncton",
+    "lat": 45.92762148,
+    "lon": -66.66351129,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2025%20WAYNE%20SQUIBB%20BLVD%2C%20FREDERICTON%2C%20NB%20E3C%200G8",
+    "external_place_id": "1090",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1345",
+    "name": "Moncton, NB Warehouse",
+    "address": "140 GRANITE DR, MONCTON, NB E1H 0K6",
+    "country": "CA",
+    "region": "NB",
+    "city": "Moncton",
+    "timezone": "America/Moncton",
+    "lat": 46.12887972,
+    "lon": -64.77765896,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20140%20GRANITE%20DR%2C%20MONCTON%2C%20NB%20E1H%200K6",
+    "external_place_id": "1345",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1055",
+    "name": "Saint John, NB Warehouse",
+    "address": "300 RETAIL DRIVE, SAINT JOHN, NB E2J 2R2",
+    "country": "CA",
+    "region": "NB",
+    "city": "Saint John",
+    "timezone": "America/Moncton",
+    "lat": 45.30497841,
+    "lon": -66.02789841,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20300%20RETAIL%20DRIVE%2C%20SAINT%20JOHN%2C%20NB%20E2J%202R2",
+    "external_place_id": "1055",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1324",
+    "name": "St Johns St. John's, NL Warehouse",
+    "address": "75 DANNY DR, ST. JOHN'S, NL A1H 0N4",
+    "country": "CA",
+    "region": "NL",
+    "city": "St. Johns",
+    "timezone": "America/St_Johns",
+    "lat": 47.50731997,
+    "lon": -52.83506698,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2075%20DANNY%20DR%2C%20ST.%20JOHN'S%2C%20NL%20A1H%200N4",
+    "external_place_id": "1324",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-551",
+    "name": "Dartmouth, NS Warehouse",
+    "address": "137 COUNTRYVIEW DR, DARTMOUTH, NS B3B 0E7",
+    "country": "CA",
+    "region": "NS",
+    "city": "Dartmouth",
+    "timezone": "America/Halifax",
+    "lat": 44.70436523,
+    "lon": -63.56651173,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20137%20COUNTRYVIEW%20DR%2C%20DARTMOUTH%2C%20NS%20B3B%200E7",
+    "external_place_id": "551",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-519",
+    "name": "Halifax, NS Warehouse",
+    "address": "230 CHAIN LAKE DR, HALIFAX, NS B3S 1C5",
+    "country": "CA",
+    "region": "NS",
+    "city": "Halifax",
+    "timezone": "America/Halifax",
+    "lat": 44.65632657,
+    "lon": -63.67590133,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20230%20CHAIN%20LAKE%20DR%2C%20HALIFAX%2C%20NS%20B3S%201C5",
+    "external_place_id": "519",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-159",
+    "name": "Ajax, ON Warehouse",
+    "address": "150 KINGSTON RD E, AJAX, ON L1Z 1E5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Ajax",
+    "timezone": "America/Toronto",
+    "lat": 43.8646,
+    "lon": -79.0193,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20150%20KINGSTON%20RD%20E%2C%20AJAX%2C%20ON%20L1Z%201E5",
+    "external_place_id": "159",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1105",
+    "name": "Ancaster, ON Warehouse",
+    "address": "100 LEGEND CRT, ANCASTER, ON L9K 1J3",
+    "country": "CA",
+    "region": "ON",
+    "city": "Ancaster",
+    "timezone": "America/Toronto",
+    "lat": 43.23007847,
+    "lon": -79.94744849,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20100%20LEGEND%20CRT%2C%20ANCASTER%2C%20ON%20L9K%201J3",
+    "external_place_id": "1105",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-252",
+    "name": "Barrie, ON Warehouse",
+    "address": "41 MAPLEVIEW DR E, BARRIE, ON L4N 9A9",
+    "country": "CA",
+    "region": "ON",
+    "city": "Barrie",
+    "timezone": "America/Toronto",
+    "lat": 44.33448054,
+    "lon": -79.68157856,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2041%20MAPLEVIEW%20DR%20E%2C%20BARRIE%2C%20ON%20L4N%209A9",
+    "external_place_id": "252",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-162",
+    "name": "Brampton, ON Warehouse",
+    "address": "100 BISCAYNE CRES, BRAMPTON, ON L6W 4S1",
+    "country": "CA",
+    "region": "ON",
+    "city": "Brampton",
+    "timezone": "America/Toronto",
+    "lat": 43.68281295,
+    "lon": -79.71223402,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20100%20BISCAYNE%20CRES%2C%20BRAMPTON%2C%20ON%20L6W%204S1",
+    "external_place_id": "162",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1669",
+    "name": "Brantford, ON Warehouse",
+    "address": "175 ROY BOULEVARD, BRANTFORD, ON N3R 7K1",
+    "country": "CA",
+    "region": "ON",
+    "city": "Brantford",
+    "timezone": "America/Toronto",
+    "lat": 43.16772,
+    "lon": -80.24053,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20175%20ROY%20BOULEVARD%2C%20BRANTFORD%2C%20ON%20N3R%207K1",
+    "external_place_id": "1669",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-253",
+    "name": "Burlington On Burlington, ON Warehouse",
+    "address": "1225 BRANT ST, BURLINGTON, ON L7P 1X7",
+    "country": "CA",
+    "region": "ON",
+    "city": "Burlington",
+    "timezone": "America/Toronto",
+    "lat": 43.34396858,
+    "lon": -79.8223382,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201225%20BRANT%20ST%2C%20BURLINGTON%2C%20ON%20L7P%201X7",
+    "external_place_id": "253",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1668",
+    "name": "East Gwillimbury Business Centre Warehouse",
+    "address": "18182 YONGE ST., EAST GWILLIMBURY, ON L9N 0J3",
+    "country": "CA",
+    "region": "ON",
+    "city": "East Gwillimbury",
+    "timezone": "America/Toronto",
+    "lat": 44.0707712,
+    "lon": -79.4889165,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2018182%20YONGE%20ST.%2C%20EAST%20GWILLIMBURY%2C%20ON%20L9N%200J3",
+    "external_place_id": "1668",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1655",
+    "name": "Nw Toronto Etobicoke, ON Warehouse",
+    "address": "2260 ISLINGTON AVE, ETOBICOKE, ON M9W 3W6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Etobicoke",
+    "timezone": "America/Toronto",
+    "lat": 43.71164363,
+    "lon": -79.555631,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202260%20ISLINGTON%20AVE%2C%20ETOBICOKE%2C%20ON%20M9W%203W6",
+    "external_place_id": "1655",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-524",
+    "name": "Etobicoke, ON Warehouse",
+    "address": "50 QUEEN ELIZABETH BLVD, ETOBICOKE, ON M8Z 1M1",
+    "country": "CA",
+    "region": "ON",
+    "city": "Etobicoke",
+    "timezone": "America/Toronto",
+    "lat": 43.62300419,
+    "lon": -79.50734397,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2050%20QUEEN%20ELIZABETH%20BLVD%2C%20ETOBICOKE%2C%20ON%20M8Z%201M1",
+    "external_place_id": "524",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1362",
+    "name": "Gloucester, ON Warehouse",
+    "address": "1405 BLAIR TOWERS PLACE, GLOUCESTER, ON K1J 1A5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Gloucester",
+    "timezone": "America/Toronto",
+    "lat": 45.43522097,
+    "lon": -75.6027632,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201405%20BLAIR%20TOWERS%20PLACE%2C%20GLOUCESTER%2C%20ON%20K1J%201A5",
+    "external_place_id": "1362",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-802",
+    "name": "Gloucester Business Centre Warehouse",
+    "address": "1900 CYRVILLE RD, GLOUCESTER, ON K1B 1A5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Gloucester",
+    "timezone": "America/Toronto",
+    "lat": 45.41475269,
+    "lon": -75.60233317,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201900%20CYRVILLE%20RD%2C%20GLOUCESTER%2C%20ON%20K1B%201A5",
+    "external_place_id": "802",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1168",
+    "name": "Guelph, ON Warehouse",
+    "address": "19 ELMIRA RD S, GUELPH, ON N1K 0B6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Guelph",
+    "timezone": "America/Toronto",
+    "lat": 43.52250605,
+    "lon": -80.29377791,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2019%20ELMIRA%20RD%20S%2C%20GUELPH%2C%20ON%20N1K%200B6",
+    "external_place_id": "1168",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-541",
+    "name": "Kanata, ON Warehouse",
+    "address": "770 SILVER SEVEN RD, KANATA, ON K2V 0A1",
+    "country": "CA",
+    "region": "ON",
+    "city": "Kanata",
+    "timezone": "America/Toronto",
+    "lat": 45.3025,
+    "lon": -75.912,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20770%20SILVER%20SEVEN%20RD%2C%20KANATA%2C%20ON%20K2V%200A1",
+    "external_place_id": "541",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-533",
+    "name": "Kingston, ON Warehouse",
+    "address": "1015 CENTENNIAL DR, KINGSTON, ON K7P 3B7",
+    "country": "CA",
+    "region": "ON",
+    "city": "Kingston",
+    "timezone": "America/Toronto",
+    "lat": 44.26057469,
+    "lon": -76.55988276,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201015%20CENTENNIAL%20DR%2C%20KINGSTON%2C%20ON%20K7P%203B7",
+    "external_place_id": "533",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-512",
+    "name": "Kitchener, ON Warehouse",
+    "address": "4438 KING STE EAST, KITCHENER, ON N2P 2G4",
+    "country": "CA",
+    "region": "ON",
+    "city": "Kitchener",
+    "timezone": "America/Toronto",
+    "lat": 43.40708278,
+    "lon": -80.39225379,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%204438%20KING%20STE%20EAST%2C%20KITCHENER%2C%20ON%20N2P%202G4",
+    "external_place_id": "512",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1619",
+    "name": "S London London, ON Warehouse",
+    "address": "3140 DINGMAN DRIVE, LONDON, ON N6E 3W8",
+    "country": "CA",
+    "region": "ON",
+    "city": "London",
+    "timezone": "America/Toronto",
+    "lat": 42.91585,
+    "lon": -81.21316,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203140%20DINGMAN%20DRIVE%2C%20LONDON%2C%20ON%20N6E%203W8",
+    "external_place_id": "1619",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-530",
+    "name": "N London London, ON Warehouse",
+    "address": "693 WONDERLAND RD N, LONDON, ON N4H 4L1",
+    "country": "CA",
+    "region": "ON",
+    "city": "London",
+    "timezone": "America/Toronto",
+    "lat": 42.98736672,
+    "lon": -81.29299937,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20693%20WONDERLAND%20RD%20N%2C%20LONDON%2C%20ON%20N4H%204L1",
+    "external_place_id": "530",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-151",
+    "name": "Markham, ON Warehouse",
+    "address": "1 YORKTECH DR, MARKHAM, ON L6G 1A6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Markham",
+    "timezone": "America/Toronto",
+    "lat": 43.84586761,
+    "lon": -79.35438632,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201%20YORKTECH%20DR%2C%20MARKHAM%2C%20ON%20L6G%201A6",
+    "external_place_id": "151",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-545",
+    "name": "E Markham Markham, ON Warehouse",
+    "address": "65 KIRKHAM DR, MARKHAM, ON L3S 0A9",
+    "country": "CA",
+    "region": "ON",
+    "city": "Markham",
+    "timezone": "America/Toronto",
+    "lat": 43.85082548,
+    "lon": -79.25114953,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2065%20KIRKHAM%20DR%2C%20MARKHAM%2C%20ON%20L3S%200A9",
+    "external_place_id": "545",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1169",
+    "name": "C Mississauga Mississauga, ON Warehouse",
+    "address": "1570 DUNDAS STE EAST, MISSISSAUGA, ON L4X 1L4",
+    "country": "CA",
+    "region": "ON",
+    "city": "Mississauga",
+    "timezone": "America/Toronto",
+    "lat": 43.61027792,
+    "lon": -79.57692561,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201570%20DUNDAS%20STE%20EAST%2C%20MISSISSAUGA%2C%20ON%20L4X%201L4",
+    "external_place_id": "1169",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1740",
+    "name": "Mississauga Business Centre Warehouse",
+    "address": "3115 ARGENTIA ROAD, MISSISSAUGA, ON L5N 8E1",
+    "country": "CA",
+    "region": "ON",
+    "city": "Mississauga",
+    "timezone": "America/Toronto",
+    "lat": 43.598301,
+    "lon": -79.789757,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203115%20ARGENTIA%20ROAD%2C%20MISSISSAUGA%2C%20ON%20L5N%208E1",
+    "external_place_id": "1740",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-526",
+    "name": "N Mississauga Mississauga, ON Warehouse",
+    "address": "5900 RODEO DR, MISSISSAUGA, ON L5R 3S9",
+    "country": "CA",
+    "region": "ON",
+    "city": "Mississauga",
+    "timezone": "America/Toronto",
+    "lat": 43.61233341,
+    "lon": -79.69123736,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%205900%20RODEO%20DR%2C%20MISSISSAUGA%2C%20ON%20L5R%203S9",
+    "external_place_id": "526",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-531",
+    "name": "S Mississauga Mississauga, ON Warehouse",
+    "address": "3180 LAIRD RD, MISSISSAUGA, ON L5L 6A5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Mississauga",
+    "timezone": "America/Toronto",
+    "lat": 43.52105836,
+    "lon": -79.68811756,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203180%20LAIRD%20RD%2C%20MISSISSAUGA%2C%20ON%20L5L%206A5",
+    "external_place_id": "531",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1263",
+    "name": "Barrhaven Nepean, ON Warehouse",
+    "address": "4315 STRANDHERD DR, NEPEAN, ON K2J 6E5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Nepean",
+    "timezone": "America/Toronto",
+    "lat": 45.26904766,
+    "lon": -75.784024,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%204315%20STRANDHERD%20DR%2C%20NEPEAN%2C%20ON%20K2J%206E5",
+    "external_place_id": "1263",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-540",
+    "name": "Nepean, ON Warehouse",
+    "address": "1849 MERIVALE RD, NEPEAN, ON K2G 1E3",
+    "country": "CA",
+    "region": "ON",
+    "city": "Nepean",
+    "timezone": "America/Toronto",
+    "lat": 45.33791804,
+    "lon": -75.72343704,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201849%20MERIVALE%20RD%2C%20NEPEAN%2C%20ON%20K2G%201E3",
+    "external_place_id": "540",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1667",
+    "name": "Newmarket, ON Warehouse",
+    "address": "107 HARRY WALKER PARKWAY S, NEWMARKET, ON L3Y 7B3",
+    "country": "CA",
+    "region": "ON",
+    "city": "Newmarket",
+    "timezone": "America/Toronto",
+    "lat": 44.065,
+    "lon": -79.42217,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20107%20HARRY%20WALKER%20PARKWAY%20S%2C%20NEWMARKET%2C%20ON%20L3Y%207B3",
+    "external_place_id": "1667",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1414",
+    "name": "Niagara Falls, ON Warehouse",
+    "address": "7500 PIN OAK DRIVE, NIAGARA FALLS, ON L2H 3S7",
+    "country": "CA",
+    "region": "ON",
+    "city": "Niagara Falls",
+    "timezone": "America/Toronto",
+    "lat": 43.06641973,
+    "lon": -79.12701224,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207500%20PIN%20OAK%20DRIVE%2C%20NIAGARA%20FALLS%2C%20ON%20L2H%203S7",
+    "external_place_id": "1414",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-535",
+    "name": "Downsview North York, ON Warehouse",
+    "address": "100 BILLY BISHOP WAY, NORTH YORK, ON M3K 2C8",
+    "country": "CA",
+    "region": "ON",
+    "city": "North York",
+    "timezone": "America/Toronto",
+    "lat": 43.73061994,
+    "lon": -79.45511783,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20100%20BILLY%20BISHOP%20WAY%2C%20NORTH%20YORK%2C%20ON%20M3K%202C8",
+    "external_place_id": "535",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1265",
+    "name": "Orillia, ON Warehouse",
+    "address": "625 UNIVERSITY AVE, ORILLIA, ON L3V 0Y7",
+    "country": "CA",
+    "region": "ON",
+    "city": "Orillia",
+    "timezone": "America/Toronto",
+    "lat": 44.59483058,
+    "lon": -79.45323162,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20625%20UNIVERSITY%20AVE%2C%20ORILLIA%2C%20ON%20L3V%200Y7",
+    "external_place_id": "1265",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1128",
+    "name": "Oshawa, ON Warehouse",
+    "address": "130 RITSON RD NORTH, OSHAWA, ON L1G 0A6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Oshawa",
+    "timezone": "America/Toronto",
+    "lat": 43.90338628,
+    "lon": -78.85729872,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20130%20RITSON%20RD%20NORTH%2C%20OSHAWA%2C%20ON%20L1G%200A6",
+    "external_place_id": "1128",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1591",
+    "name": "N Oshawa Oshawa, ON Warehouse",
+    "address": "100 WINDFIELDS FARM DR E, OSHAWA, ON L1L 0R8",
+    "country": "CA",
+    "region": "ON",
+    "city": "Oshawa",
+    "timezone": "America/Toronto",
+    "lat": 43.96507513,
+    "lon": -78.90203976,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20100%20WINDFIELDS%20FARM%20DR%20E%2C%20OSHAWA%2C%20ON%20L1L%200R8",
+    "external_place_id": "1591",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-591",
+    "name": "Peterborough, ON Warehouse",
+    "address": "485 THE PARKWAY, PETERBOROUGH, ON K9J 0B3",
+    "country": "CA",
+    "region": "ON",
+    "city": "Peterborough",
+    "timezone": "America/Toronto",
+    "lat": 44.27219644,
+    "lon": -78.34067191,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20485%20THE%20PARKWAY%2C%20PETERBOROUGH%2C%20ON%20K9J%200B3",
+    "external_place_id": "591",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-592",
+    "name": "Richmond Hill, ON Warehouse",
+    "address": "35 JOHN BIRCHALL RD, RICHMOND HILL, ON L4S 0B2",
+    "country": "CA",
+    "region": "ON",
+    "city": "Richmond Hill",
+    "timezone": "America/Toronto",
+    "lat": 43.90168865,
+    "lon": -79.39181411,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2035%20JOHN%20BIRCHALL%20RD%2C%20RICHMOND%20HILL%2C%20ON%20L4S%200B2",
+    "external_place_id": "592",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-537",
+    "name": "Scarborough On Scarborough, ON Warehouse",
+    "address": "1411 WARDEN AVE, SCARBOROUGH, ON M1R 2S3",
+    "country": "CA",
+    "region": "ON",
+    "city": "Scarborough",
+    "timezone": "America/Toronto",
+    "lat": 43.759,
+    "lon": -79.2967,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201411%20WARDEN%20AVE%2C%20SCARBOROUGH%2C%20ON%20M1R%202S3",
+    "external_place_id": "537",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-595",
+    "name": "Scarborough Business Centre Warehouse",
+    "address": "50 THERMOS RD, SCARBOROUGH, ON M1L 0E6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Scarborough",
+    "timezone": "America/Toronto",
+    "lat": 43.73089694,
+    "lon": -79.28347154,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2050%20THERMOS%20RD%2C%20SCARBOROUGH%2C%20ON%20M1L%200E6",
+    "external_place_id": "595",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1436",
+    "name": "St Catharines Business Centre Warehouse",
+    "address": "3 NORTH SERVICE RD, ST. CATHARINES, ON L2N 7R1",
+    "country": "CA",
+    "region": "ON",
+    "city": "St. Catharines",
+    "timezone": "America/Toronto",
+    "lat": 43.17788877,
+    "lon": -79.24814552,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203%20NORTH%20SERVICE%20RD%2C%20ST.%20CATHARINES%2C%20ON%20L2N%207R1",
+    "external_place_id": "1436",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1273",
+    "name": "Stoney Creek, ON Warehouse",
+    "address": "1330 SOUTH SERVICE RD, STONEY CREEK, ON L8E 5C5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Stoney Creek",
+    "timezone": "America/Toronto",
+    "lat": 43.21588754,
+    "lon": -79.64362318,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201330%20SOUTH%20SERVICE%20RD%2C%20STONEY%20CREEK%2C%20ON%20L8E%205C5",
+    "external_place_id": "1273",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-257",
+    "name": "Sudbury, ON Warehouse",
+    "address": "1465 KINGSWAY, SUDBURY, ON P3B 0A5",
+    "country": "CA",
+    "region": "ON",
+    "city": "Sudbury",
+    "timezone": "America/Toronto",
+    "lat": 46.50380387,
+    "lon": -80.94580654,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201465%20KINGSWAY%2C%20SUDBURY%2C%20ON%20P3B%200A5",
+    "external_place_id": "257",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1316",
+    "name": "Thorncliffe Park Toronto, ON Warehouse",
+    "address": "42 OVERLEA BLVD, TORONTO, ON M4H 1B6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Toronto",
+    "timezone": "America/Toronto",
+    "lat": 43.7074393,
+    "lon": -79.34780281,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2042%20OVERLEA%20BLVD%2C%20TORONTO%2C%20ON%20M4H%201B6",
+    "external_place_id": "1316",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1248",
+    "name": "Waterloo, ON Warehouse",
+    "address": "930 ERB ST W, WATERLOO, ON N2J 3Z4",
+    "country": "CA",
+    "region": "ON",
+    "city": "Waterloo",
+    "timezone": "America/Toronto",
+    "lat": 43.44532325,
+    "lon": -80.57917194,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20930%20ERB%20ST%20W%2C%20WATERLOO%2C%20ON%20N2J%203Z4",
+    "external_place_id": "1248",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-534",
+    "name": "Windsor, ON Warehouse",
+    "address": "4411 WALKER RD, WINDSOR, ON N8W 3T6",
+    "country": "CA",
+    "region": "ON",
+    "city": "Windsor",
+    "timezone": "America/Toronto",
+    "lat": 42.25490565,
+    "lon": -82.96579415,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%204411%20WALKER%20RD%2C%20WINDSOR%2C%20ON%20N8W%203T6",
+    "external_place_id": "534",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1261",
+    "name": "Nw Vaughan Woodbridge, ON Warehouse",
+    "address": "55 NEW HUNTINGTON RD, WOODBRIDGE, ON L4H 0S8",
+    "country": "CA",
+    "region": "ON",
+    "city": "Woodbridge",
+    "timezone": "America/Toronto",
+    "lat": 43.77035275,
+    "lon": -79.63929914,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2055%20NEW%20HUNTINGTON%20RD%2C%20WOODBRIDGE%2C%20ON%20L4H%200S8",
+    "external_place_id": "1261",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-547",
+    "name": "Vaughan Woodbridge, ON Warehouse",
+    "address": "71 COLOSSUS DR, WOODBRIDGE, ON L4L 9J8",
+    "country": "CA",
+    "region": "ON",
+    "city": "Woodbridge",
+    "timezone": "America/Toronto",
+    "lat": 43.78602945,
+    "lon": -79.54220092,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2071%20COLOSSUS%20DR%2C%20WOODBRIDGE%2C%20ON%20L4L%209J8",
+    "external_place_id": "547",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1446",
+    "name": "Anjou, QC Warehouse",
+    "address": "9401 BOULEVARD DES SCIENCES, ANJOU, QC H1J 0A6",
+    "country": "CA",
+    "region": "QC",
+    "city": "Anjou",
+    "timezone": "America/Montreal",
+    "lat": 45.62277643,
+    "lon": -73.55801348,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%209401%20BOULEVARD%20DES%20SCIENCES%2C%20ANJOU%2C%20QC%20H1J%200A6",
+    "external_place_id": "1446",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1447",
+    "name": "Anjou Business Centre Warehouse",
+    "address": "7373 RUE BOMBARDIER, ANJOU, QC H1J 2V2",
+    "country": "CA",
+    "region": "QC",
+    "city": "Anjou",
+    "timezone": "America/Montreal",
+    "lat": 45.60919228,
+    "lon": -73.58509259,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%207373%20RUE%20BOMBARDIER%2C%20ANJOU%2C%20QC%20H1J%202V2",
+    "external_place_id": "1447",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-546",
+    "name": "Boisbriand Warehouse",
+    "address": "3600 AVE DES GRANDES TOURELLES, BOISBRIAND, QC J7H 0A1",
+    "country": "CA",
+    "region": "QC",
+    "city": "Boisbriand",
+    "timezone": "America/Montreal",
+    "lat": 45.6315,
+    "lon": -73.85,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203600%20AVE%20DES%20GRANDES%20TOURELLES%2C%20BOISBRIAND%2C%20QC%20J7H%200A1",
+    "external_place_id": "546",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-532",
+    "name": "Boucherville Warehouse",
+    "address": "635 CHEMIN DE TOURAINE, BOUCHERVILLE, QC J4B 5E4",
+    "country": "CA",
+    "region": "QC",
+    "city": "Boucherville",
+    "timezone": "America/Montreal",
+    "lat": 45.57694433,
+    "lon": -73.40574312,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20635%20CHEMIN%20DE%20TOURAINE%2C%20BOUCHERVILLE%2C%20QC%20J4B%205E4",
+    "external_place_id": "532",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-521",
+    "name": "Brossard Warehouse",
+    "address": "9430 BOUL TASCHEREAU, BROSSARD, QC J4X 2W2",
+    "country": "CA",
+    "region": "QC",
+    "city": "Brossard",
+    "timezone": "America/Montreal",
+    "lat": 45.43417028,
+    "lon": -73.47933808,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%209430%20BOUL%20TASCHEREAU%2C%20BROSSARD%2C%20QC%20J4X%202W2",
+    "external_place_id": "521",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-556",
+    "name": "Candiac, QC Warehouse",
+    "address": "60 RUE STRASBOURG, CANDIAC, QC J5R 0B4",
+    "country": "CA",
+    "region": "QC",
+    "city": "Candiac",
+    "timezone": "America/Montreal",
+    "lat": 45.371,
+    "lon": -73.5168,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2060%20RUE%20STRASBOURG%2C%20CANDIAC%2C%20QC%20J5R%200B4",
+    "external_place_id": "556",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-536",
+    "name": "Chicoutimi, QC Warehouse",
+    "address": "2500 BOUL TALBOT RR4, CHICOUTIMI, QC G7H 5B1",
+    "country": "CA",
+    "region": "QC",
+    "city": "Chicoutimi",
+    "timezone": "America/Montreal",
+    "lat": 48.38335235,
+    "lon": -71.08444142,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202500%20BOUL%20TALBOT%20RR4%2C%20CHICOUTIMI%2C%20QC%20G7H%205B1",
+    "external_place_id": "536",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1127",
+    "name": "Drummondville Warehouse",
+    "address": "105 RUE ROBERT-BERNARD, DRUMMONDVILLE, QC J2C 0P6",
+    "country": "CA",
+    "region": "QC",
+    "city": "Drummondville",
+    "timezone": "America/Montreal",
+    "lat": 45.90753625,
+    "lon": -72.51637996,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20105%20RUE%20ROBERT-BERNARD%2C%20DRUMMONDVILLE%2C%20QC%20J2C%200P6",
+    "external_place_id": "1127",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-542",
+    "name": "Gatineau, QC Warehouse",
+    "address": "1100 BOUL MALONEY OUEST, GATINEAU, QC J8T 6G3",
+    "country": "CA",
+    "region": "QC",
+    "city": "Gatineau",
+    "timezone": "America/Montreal",
+    "lat": 45.47499036,
+    "lon": -75.70065456,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201100%20BOUL%20MALONEY%20OUEST%2C%20GATINEAU%2C%20QC%20J8T%206G3",
+    "external_place_id": "542",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-505",
+    "name": "Laval, QC Warehouse",
+    "address": "2999 AUTOROUTE LAVAL 440 OUEST, LAVAL, QC H7P 5P4",
+    "country": "CA",
+    "region": "QC",
+    "city": "Laval",
+    "timezone": "America/Montreal",
+    "lat": 45.57359291,
+    "lon": -73.75723019,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202999%20AUTOROUTE%20LAVAL%20440%20OUEST%2C%20LAVAL%2C%20QC%20H7P%205P4",
+    "external_place_id": "505",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1186",
+    "name": "Levis, QC Warehouse",
+    "address": "1160 RUE DE LA CONCORDE, LEVIS, QC G6W 0M4",
+    "country": "CA",
+    "region": "QC",
+    "city": "Levis",
+    "timezone": "America/Montreal",
+    "lat": 46.72968621,
+    "lon": -71.26220855,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201160%20RUE%20DE%20LA%20CONCORDE%2C%20LEVIS%2C%20QC%20G6W%200M4",
+    "external_place_id": "1186",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-515",
+    "name": "Montreal, QC Warehouse",
+    "address": "300 RUE BRIDGE, MONTREAL, QC H3K 2C3",
+    "country": "CA",
+    "region": "QC",
+    "city": "Montreal",
+    "timezone": "America/Montreal",
+    "lat": 45.48598782,
+    "lon": -73.55264623,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20300%20RUE%20BRIDGE%2C%20MONTREAL%2C%20QC%20H3K%202C3",
+    "external_place_id": "515",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-527",
+    "name": "Marche Central Montreal, QC Warehouse",
+    "address": "1015 RUE DU MARCHE CENTRAL, MONTREAL, QC H4N 3J8",
+    "country": "CA",
+    "region": "QC",
+    "city": "Montreal",
+    "timezone": "America/Montreal",
+    "lat": 45.5358088,
+    "lon": -73.66029935,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201015%20RUE%20DU%20MARCHE%20CENTRAL%2C%20MONTREAL%2C%20QC%20H4N%203J8",
+    "external_place_id": "527",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-528",
+    "name": "Pointe Claire Pointe-claire, QC Warehouse",
+    "address": "5701 AUT TRANSCANADIENNE NORD, POINTE-CLAIRE, QC H9R 1B7",
+    "country": "CA",
+    "region": "QC",
+    "city": "Pointe Claire",
+    "timezone": "America/Montreal",
+    "lat": 45.46982849,
+    "lon": -73.81856479,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%205701%20AUT%20TRANSCANADIENNE%20NORD%2C%20POINTE-CLAIRE%2C%20QC%20H9R%201B7",
+    "external_place_id": "528",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-503",
+    "name": "Quebec, QC Warehouse",
+    "address": "440 RUE BOUVIER, QUEBEC, QC G2J 1E3",
+    "country": "CA",
+    "region": "QC",
+    "city": "Quebec",
+    "timezone": "America/Montreal",
+    "lat": 46.83958711,
+    "lon": -71.2690605,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20440%20RUE%20BOUVIER%2C%20QUEBEC%2C%20QC%20G2J%201E3",
+    "external_place_id": "503",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-516",
+    "name": "Sainte Foy Quebec, QC Warehouse",
+    "address": "3233 AV WATT, QUEBEC, QC G1X 4W2",
+    "country": "CA",
+    "region": "QC",
+    "city": "Quebec",
+    "timezone": "America/Montreal",
+    "lat": 46.78075482,
+    "lon": -71.32817998,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203233%20AV%20WATT%2C%20QUEBEC%2C%20QC%20G1X%204W2",
+    "external_place_id": "516",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1775",
+    "name": "Quebec City Business Centre Warehouse",
+    "address": "999 RUE DU MARAIS, QUEBEC CITY, QC G1M 3T9",
+    "country": "CA",
+    "region": "QC",
+    "city": "Quebec City",
+    "timezone": "America/Montreal",
+    "lat": 46.82432536217208,
+    "lon": -71.28868094385392,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20999%20RUE%20DU%20MARAIS%2C%20QUEBEC%20CITY%2C%20QC%20G1M%203T9",
+    "external_place_id": "1775",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1720",
+    "name": "Rimouski, QC Warehouse",
+    "address": "425 BOULEVARD ARTHUR-BUIES EST, RIMOUSKI, QC G5M 0Y8",
+    "country": "CA",
+    "region": "QC",
+    "city": "Rimouski",
+    "timezone": "America/Montreal",
+    "lat": 48.453638,
+    "lon": -68.494582,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20425%20BOULEVARD%20ARTHUR-BUIES%20EST%2C%20RIMOUSKI%2C%20QC%20G5M%200Y8",
+    "external_place_id": "1720",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1359",
+    "name": "Saint Bruno Warehouse",
+    "address": "1000 BOUL SAINT-BRUNO, SAINT-BRUNO, QC J3V 6P4",
+    "country": "CA",
+    "region": "QC",
+    "city": "Saint Bruno",
+    "timezone": "America/Montreal",
+    "lat": 45.50149239,
+    "lon": -73.38193026,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201000%20BOUL%20SAINT-BRUNO%2C%20SAINT-BRUNO%2C%20QC%20J3V%206P4",
+    "external_place_id": "1359",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-529",
+    "name": "St Jerome Saint-jerome, QC Warehouse",
+    "address": "1001 BOUL JEAN-BAPTISTE-ROLLAND, SAINT-JEROME, QC J7Y 4Y7",
+    "country": "CA",
+    "region": "QC",
+    "city": "Saint Jerome",
+    "timezone": "America/Montreal",
+    "lat": 45.7651316,
+    "lon": -74.01891309,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%201001%20BOUL%20JEAN-BAPTISTE-ROLLAND%2C%20SAINT-JEROME%2C%20QC%20J7Y%204Y7",
+    "external_place_id": "529",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-801",
+    "name": "St Hubert Business Centre Warehouse",
+    "address": "5025 BOUL COUSINEAU, SAINT-HUBERT, QC J3Y 3K7",
+    "country": "CA",
+    "region": "QC",
+    "city": "Saint-Hubert",
+    "timezone": "America/Montreal",
+    "lat": 45.50539155,
+    "lon": -73.43094581,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%205025%20BOUL%20COUSINEAU%2C%20SAINT-HUBERT%2C%20QC%20J3Y%203K7",
+    "external_place_id": "801",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 420,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1367",
+    "name": "Sherbrooke Warehouse",
+    "address": "3800 BLVD DE MONSEIGNEUR-FORTIER, SHERBROOKE, QC J1L 0J6",
+    "country": "CA",
+    "region": "QC",
+    "city": "Sherbrooke",
+    "timezone": "America/Montreal",
+    "lat": 45.42308948,
+    "lon": -71.96177188,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203800%20BLVD%20DE%20MONSEIGNEUR-FORTIER%2C%20SHERBROOKE%2C%20QC%20J1L%200J6",
+    "external_place_id": "1367",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-525",
+    "name": "Terrebonne, QC Warehouse",
+    "address": "870 MONTEE DES PIONNIERS, TERREBONNE, QC J6V 1N9",
+    "country": "CA",
+    "region": "QC",
+    "city": "Terrebonne",
+    "timezone": "America/Montreal",
+    "lat": 45.7212866,
+    "lon": -73.50648562,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20870%20MONTEE%20DES%20PIONNIERS%2C%20TERREBONNE%2C%20QC%20J6V%201N9",
+    "external_place_id": "525",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-518",
+    "name": "Trois Rivieres Warehouse",
+    "address": "3000 DES RECOLLETS BLVD, TROIS-RIVIERES, QC G9A 6J2",
+    "country": "CA",
+    "region": "QC",
+    "city": "Trois Rivieres",
+    "timezone": "America/Montreal",
+    "lat": 46.33005914,
+    "lon": -72.57060021,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%203000%20DES%20RECOLLETS%20BLVD%2C%20TROIS-RIVIERES%2C%20QC%20G9A%206J2",
+    "external_place_id": "518",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1213",
+    "name": "Vaudreuil Vaudreuil-dorion, QC Warehouse",
+    "address": "22400 CH DUMBERRY, VAUDREUIL-DORION, QC J7V 0M8",
+    "country": "CA",
+    "region": "QC",
+    "city": "Vaudreuil Dorion",
+    "timezone": "America/Montreal",
+    "lat": 45.41494782,
+    "lon": -74.03844796,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%2022400%20CH%20DUMBERRY%2C%20VAUDREUIL-DORION%2C%20QC%20J7V%200M8",
+    "external_place_id": "1213",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1296",
+    "name": "Regina, SK Warehouse",
+    "address": "2110 ANAQUOD ROAD, REGINA, SK S4V 3T7",
+    "country": "CA",
+    "region": "SK",
+    "city": "Regina",
+    "timezone": "America/Regina",
+    "lat": 50.44389071,
+    "lon": -104.5087197,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%202110%20ANAQUOD%20ROAD%2C%20REGINA%2C%20SK%20S4V%203T7",
+    "external_place_id": "1296",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-1234",
+    "name": "S Saskatoon Saskatoon, SK Warehouse",
+    "address": "225 MARKET DRIVE, SASKATOON, SK S7V 0L2",
+    "country": "CA",
+    "region": "SK",
+    "city": "Saskatoon",
+    "timezone": "America/Regina",
+    "lat": 52.0908239,
+    "lon": -106.5298856,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20225%20MARKET%20DRIVE%2C%20SASKATOON%2C%20SK%20S7V%200L2",
+    "external_place_id": "1234",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "costco-ca-152",
+    "name": "Saskatoon, SK Warehouse",
+    "address": "115 MARQUIS DR W, SASKATOON, SK S7R 1C7",
+    "country": "CA",
+    "region": "SK",
+    "city": "Saskatoon",
+    "timezone": "America/Regina",
+    "lat": 52.19396293,
+    "lon": -106.6752203,
+    "canonical_maps_url": "https://www.google.com/maps/dir/?api=1&destination=Costco%20Wholesale%2C%20115%20MARQUIS%20DR%20W%2C%20SASKATOON%2C%20SK%20S7R%201C7",
+    "external_place_id": "152",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 540,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 540,
+        "close_minutes": 1140
+      }
+    ]
+  }
+]

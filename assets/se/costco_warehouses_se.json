@@ -1,0 +1,104 @@
+[
+  {
+    "id": "costco-se-502",
+    "name": "Malmö",
+    "address": "Vassvägen 27, Arlöv, Malmö, Sweden, 232 61",
+    "country": "SE",
+    "region": null,
+    "city": "Arlöv, Malmö",
+    "timezone": "Europe/Stockholm",
+    "lat": 55.61561183432201,
+    "lon": 13.107955746035149,
+    "canonical_maps_url": null,
+    "external_place_id": "502",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      }
+    ]
+  },
+  {
+    "id": "costco-se-costcoswedenwarehouse",
+    "name": "Arninge",
+    "address": "187 66 Täby, Sweden 5 Sweden 11187",
+    "country": "SE",
+    "region": null,
+    "city": "Arninge",
+    "timezone": "Europe/Stockholm",
+    "lat": 59.46100030996251,
+    "lon": 18.137810922779423,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoSwedenWarehouse",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1080
+      }
+    ]
+  }
+]

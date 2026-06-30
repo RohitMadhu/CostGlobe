@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0e0f" />
+    <title>Costco Globe</title>
+    <link rel="preconnect" href="https://tiles.openfreemap.org" />
+    <link rel="preconnect" href="https://fonts.openfreemap.org" crossorigin />
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div id="map" aria-label="Global Costco anomaly map"></div>
+    <div class="map-shade" aria-hidden="true"></div>
+
+    <main class="shell">
+      <header class="topbar panel">
+        <div class="brand-block">
+          <span class="eyebrow">GLOBAL WAREHOUSE MONITOR</span>
+          <div class="title-line">
+            <h1 id="field-status">LINKING LIVE SIGNALS</h1>
+            <span id="connection-dot" class="connection-dot"></span>
+          </div>
+          <span id="api-status" class="subtle">Connecting to normalized signal API</span>
+        </div>
+
+        <div class="topbar-metrics">
+          <div class="metric-chip">
+            <span class="metric-label">LAST SWEEP</span>
+            <strong id="last-sweep">--:-- UTC</strong>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-label">LIVE SIGNALS</span>
+            <strong id="live-signals">0/0</strong>
+          </div>
+          <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch map theme">
+            <span class="theme-icon" aria-hidden="true"></span>
+            <span id="theme-label">LIGHT</span>
+          </button>
+        </div>
+      </header>
+
+      <aside class="left-rail panel">
+        <div class="rail-header">
+          <div>
+            <span class="eyebrow">ANOMALY FEED</span>
+            <h2>Global deviations</h2>
+          </div>
+          <span id="feed-count" class="count-badge">0</span>
+        </div>
+
+        <div class="filters">
+          <label class="search-field">
+            <span class="sr-only">Search stores</span>
+            <input id="store-search" type="search" placeholder="Search warehouse or region" autocomplete="off" />
+          </label>
+          <label class="select-field">
+            <span class="sr-only">Filter status</span>
+            <select id="status-filter">
+              <option value="ALL">ALL SIGNALS</option>
+              <option value="EXTREME">EXTREME</option>
+              <option value="SURGING">SURGING</option>
+              <option value="ELEVATED">ELEVATED</option>
+              <option value="QUIET">QUIET</option>
+              <option value="NORMAL">NORMAL</option>
+            </select>
+          </label>
+        </div>
+
+        <section class="feed-section">
+          <div class="section-heading">
+            <span>SURGE INDEX</span>
+            <span>ANOMALY</span>
+          </div>
+          <div id="anomaly-list" class="feed-list"></div>
+        </section>
+
+        <section class="feed-section quiet-section">
+          <div class="section-heading">
+            <span>QUIET STORES</span>
+            <span>DELTA</span>
+          </div>
+          <div id="quiet-list" class="feed-list compact"></div>
+        </section>
+
+        <section class="signal-health">
+          <div class="section-heading">
+            <span>SIGNAL HEALTH</span>
+            <span id="coverage-rate">0%</span>
+          </div>
+          <div id="signal-health-grid" class="health-grid"></div>
+        </section>
+      </aside>
+
+      <aside id="dossier" class="right-drawer panel">
+        <div class="empty-state">
+          <span class="eyebrow">STORE DOSSIER</span>
+          <h2>Select a warehouse</h2>
+          <p>Choose a signal on the globe or anomaly feed to inspect its local baseline.</p>
+        </div>
+      </aside>
+
+      <div class="map-controls panel">
+        <button id="reset-view" type="button">GLOBAL VIEW</button>
+        <span class="control-divider"></span>
+        <span id="map-readout">GLOBE / DARK</span>
+      </div>
+    </main>
+
+    <div id="loading-screen" class="loading-screen">
+      <div class="loader-mark"></div>
+      <span class="eyebrow">INITIALIZING FIELD MAP</span>
+    </div>
+  </body>
+</html>

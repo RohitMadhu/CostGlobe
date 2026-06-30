@@ -1,0 +1,17 @@
+[
+  {
+    "id": "us-bkn-sunset",
+    "name": "Costco Brooklyn",
+    "address": "976 3rd Ave, Brooklyn, NY 11232",
+    "country": "United States",
+    "region": "New York",
+    "city": "Brooklyn",
+    "timezone": "America/New_York",
+    "lat": 40.6545,
+    "lon": -74.0109,
+    "canonical_maps_url": "https://maps.google.com/?cid=brooklyn-sunset",
+    "external_place_id": "place_us_bkn_sunset",
+    "is_active": true
+  }
+]
+

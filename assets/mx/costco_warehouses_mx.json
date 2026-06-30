@@ -1,0 +1,2210 @@
+[
+  {
+    "id": "costco-mx-708",
+    "name": "Aguascalientes",
+    "address": "Blvd. Aguascalientes Norte 802, Las Trojes, Aguascalientes, Aguascalientes, Mexico, 20864",
+    "country": "MX",
+    "region": "AGU",
+    "city": "Aguascalientes",
+    "timezone": "America/Mexico_City",
+    "lat": 21.9162434,
+    "lon": -102.2878865,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse708",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-754",
+    "name": "Ensenada",
+    "address": "Carretera Transpeninsular Ensenada 4179, Carlos Pacheco, Ensenada, Baja California, Mexico, 22898",
+    "country": "MX",
+    "region": "BCN",
+    "city": "Ensenada",
+    "timezone": "America/Tijuana",
+    "lat": 31.81802738,
+    "lon": -116.5969888,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse754",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-750",
+    "name": "Mexicali",
+    "address": "Carretera San Luis - Río Colorado Km. 7.5, Ex Ejido de Coahuila, Mexicali, Baja California, Mexico, 21397",
+    "country": "MX",
+    "region": "BCN",
+    "city": "Mexicali",
+    "timezone": "America/Tijuana",
+    "lat": 32.60663671,
+    "lon": -115.4343584,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse750",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-752",
+    "name": "Tijuana",
+    "address": "Av. Enrique Silvestre 8351, Los Santos, Tijuana, Baja California, Mexico, 22104",
+    "country": "MX",
+    "region": "BCN",
+    "city": "Tijuana",
+    "timezone": "America/Tijuana",
+    "lat": 32.50854033,
+    "lon": -116.964269,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse752",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-753",
+    "name": "Tijuana Río",
+    "address": "Blvd. Rodolfo Sánchez Taboada 8944, Zona Urbana Rio, Tijuana, Baja California, Mexico, 22010",
+    "country": "MX",
+    "region": "BCN",
+    "city": "Tijuana",
+    "timezone": "America/Tijuana",
+    "lat": 32.53191667,
+    "lon": -117.0289102,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse753",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-724",
+    "name": "Los Cabos",
+    "address": "Carretera San José Del Cabo 1659, El Tezal, Los Cabos, Baja California Sur, Mexico, 23454",
+    "country": "MX",
+    "region": "BCS",
+    "city": "Los Cabos",
+    "timezone": "America/Mazatlan",
+    "lat": 22.90427532,
+    "lon": -109.882454,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse724",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-755",
+    "name": "Juárez",
+    "address": "Rancho Agua Caliente 6911, Pradera Dorada, Cd. Juárez, Chihuahua, Mexico, 32618",
+    "country": "MX",
+    "region": "CHH",
+    "city": "Cd. Juárez",
+    "timezone": "America/Ciudad_Juarez",
+    "lat": 31.70232033,
+    "lon": -106.4231661,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse755",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-756",
+    "name": "Chihuahua",
+    "address": "Av. de la Juventud 7513, Fracc. Las Misiones I, Chihuahua, Chihuahua, Mexico, 31115",
+    "country": "MX",
+    "region": "CHH",
+    "city": "Chihuahua",
+    "timezone": "America/Chihuahua",
+    "lat": 28.648768,
+    "lon": -106.13049,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse756",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-707",
+    "name": "Mixcoac",
+    "address": "Blvd. Adolfo López Mateos 1181, San Pedro De Los Pinos, Alvaro Obregón, Ciudad de México, Mexico, 01180",
+    "country": "MX",
+    "region": "CMX",
+    "city": "Alvaro Obregón",
+    "timezone": "America/Mexico_City",
+    "lat": 19.38723675,
+    "lon": -99.19071826,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse707",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-702",
+    "name": "Villa Coapa",
+    "address": "Puente 186, Amsa, Coapa, Ciudad de México, Mexico, 14380",
+    "country": "MX",
+    "region": "CMX",
+    "city": "Coapa",
+    "timezone": "America/Mexico_City",
+    "lat": 19.28435907,
+    "lon": -99.13865463,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse702",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5315",
+    "name": "Santa Fe",
+    "address": "Av. Tamaulipas 1300, Lomas de Santa Fe, Cuajimalpa de Morelos, Ciudad de México, Mexico, 05000",
+    "country": "MX",
+    "region": "CMX",
+    "city": "Cuajimalpa de Morelos",
+    "timezone": "America/Mexico_City",
+    "lat": 19.353671,
+    "lon": -99.273885,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5315",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5312",
+    "name": "Lindavista",
+    "address": "Av. Insurgentes Norte 1320, Lindavista, Gustavo A. Madero, Ciudad de México, Mexico, 07760",
+    "country": "MX",
+    "region": "CMX",
+    "city": "Gustavo A. Madero",
+    "timezone": "America/Mexico_City",
+    "lat": 19.481697,
+    "lon": -99.1300626,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5312",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-720",
+    "name": "Polanco",
+    "address": "Blvd. Miguel de Cervantes Saavedra 397, Irrigación, Miguel Hidalgo, Ciudad de México, Mexico, 11500",
+    "country": "MX",
+    "region": "CMX",
+    "city": "Miguel Hidalgo",
+    "timezone": "America/Mexico_City",
+    "lat": 19.44158937,
+    "lon": -99.20568536,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse720",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5310",
+    "name": "Saltillo",
+    "address": "Blvd. Venustiano Carranza 6125, Fracc. Predio La Polka, Saltillo, Coahuila, Mexico, 25204",
+    "country": "MX",
+    "region": "COA",
+    "city": "Saltillo",
+    "timezone": "America/Monterrey",
+    "lat": 25.4781697,
+    "lon": -100.9756419,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5310",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5318",
+    "name": "Torreón",
+    "address": "Carretera Torreón San Pedro S/N, Ejido La Unión, Torreón, Coahuila, Mexico, 27018",
+    "country": "MX",
+    "region": "COA",
+    "city": "Torreón",
+    "timezone": "America/Monterrey",
+    "lat": 25.6138023,
+    "lon": -103.3974187,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5318",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-723",
+    "name": "Celaya",
+    "address": "Av. Tecnológico 651, Ciudad Industrial, Celaya, Guanajuato, Mexico, 38010",
+    "country": "MX",
+    "region": "GUA",
+    "city": "Celaya",
+    "timezone": "America/Mexico_City",
+    "lat": 20.54554608,
+    "lon": -100.8203319,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse723",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-705",
+    "name": "León",
+    "address": "Blvd. Juan Torres Landa 4137, Jardines del Jerez, León, Guanajuato, Mexico, 37530",
+    "country": "MX",
+    "region": "GUA",
+    "city": "León",
+    "timezone": "America/Mexico_City",
+    "lat": 21.09818391,
+    "lon": -101.6340068,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse705",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5307",
+    "name": "León Campestre",
+    "address": "Blvd. Eugenio Garza Sada 102, Fracc. Lomas Campestre, León, Guanajuato, Mexico, 37150",
+    "country": "MX",
+    "region": "GUA",
+    "city": "León",
+    "timezone": "America/Mexico_City",
+    "lat": 21.1574927,
+    "lon": -101.7064892,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5307",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-721",
+    "name": "Puerto Vallarta",
+    "address": "Av. Fluvial Vallarta 134, Fracc. Fluvial Vallarta, Puerto Vallarta, Jalisco, Mexico, 48312",
+    "country": "MX",
+    "region": "JAL",
+    "city": "Puerto Vallarta",
+    "timezone": "America/Mexico_City",
+    "lat": 20.64123829,
+    "lon": -105.2237144,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse721",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-730",
+    "name": "Guadalajara López Mateos",
+    "address": "Blvd. Adolfo López Mateos 3100, Fracc. Nueva Galicia, Tlajomulco de Zúñiga, Jalisco, Mexico, 45645",
+    "country": "MX",
+    "region": "JAL",
+    "city": "Tlajomulco de Zúñiga",
+    "timezone": "America/Mexico_City",
+    "lat": 20.57831396,
+    "lon": -103.4492937,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse730",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-703",
+    "name": "Guadalajara Av. Vallarta",
+    "address": "Av. Vallarta 4775, Camichines Vallarta, Zapopan, Jalisco, Mexico, 45020",
+    "country": "MX",
+    "region": "JAL",
+    "city": "Zapopan",
+    "timezone": "America/Mexico_City",
+    "lat": 20.67911491,
+    "lon": -103.4282974,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse703",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5319",
+    "name": "Guadalajara San Isidro",
+    "address": "Periférico Poniente Manuel Gómez Morín 1235, El Vigía, Zapopan, Jalisco, Mexico, 45140",
+    "country": "MX",
+    "region": "JAL",
+    "city": "Zapopan",
+    "timezone": "America/Mexico_City",
+    "lat": 20.738093,
+    "lon": -103.3854,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5319",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5311",
+    "name": "Atizapán",
+    "address": "Av. Ruiz Cortines 1 Mz, 3 Lte 3, Lomas de Atizapán 2a. Sección, Atizapán de Zaragoza, Mexico, Mexico, 52977",
+    "country": "MX",
+    "region": "MEX",
+    "city": "Atizapán de Zaragoza",
+    "timezone": "America/Mexico_City",
+    "lat": 19.5482341,
+    "lon": -99.2708027,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5311",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-718",
+    "name": "Interlomas",
+    "address": "Blvd. Magnocentro 4, San Fernando La Herradura, Huixquilucan, Mexico, Mexico, 52765",
+    "country": "MX",
+    "region": "MEX",
+    "city": "Huixquilucan",
+    "timezone": "America/Mexico_City",
+    "lat": 19.40340847,
+    "lon": -99.27353414,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse718",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-150",
+    "name": "Oficinas Centrales",
+    "address": "Blvd. Magnocentro 4, San Fernando La Herradura, Huixquilucan, Mexico, Mexico, 52765",
+    "country": "MX",
+    "region": "MEX",
+    "city": "Huixquilucan",
+    "timezone": "America/Mexico_City",
+    "lat": 19.404247,
+    "lon": -99.2735531,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse150",
+    "is_active": false,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-709",
+    "name": "Toluca",
+    "address": "Av. S.S. Juan Pablo II 501, San Mateo, Metepec, Mexico, Mexico, 52140",
+    "country": "MX",
+    "region": "MEX",
+    "city": "Metepec",
+    "timezone": "America/Mexico_City",
+    "lat": 19.257661,
+    "lon": -99.616825,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse709",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-701",
+    "name": "Satélite",
+    "address": "Circuito Centro Comercial 2001, Ciudad Satélite, Naucalpan, Mexico, Mexico, 53100",
+    "country": "MX",
+    "region": "MEX",
+    "city": "Naucalpan",
+    "timezone": "America/Mexico_City",
+    "lat": 19.50785036,
+    "lon": -99.23533753,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse701",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-726",
+    "name": "Arboledas",
+    "address": "Av. San Nicolás 10, Parque Industrial San Nicolás, Tlalnepantla, Mexico, Mexico, 54030",
+    "country": "MX",
+    "region": "MEX",
+    "city": "Tlalnepantla",
+    "timezone": "America/Mexico_City",
+    "lat": 19.55125298,
+    "lon": -99.20290338,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse726",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-710",
+    "name": "Morelia",
+    "address": "Periférico Paseo de la República Sector Independencia 2555, Sor Juana Inés de la Cruz, Morelia, Michoacan, Mexico, 58089",
+    "country": "MX",
+    "region": "MIC",
+    "city": "Morelia",
+    "timezone": "America/Mexico_City",
+    "lat": 19.67100901,
+    "lon": -101.2110117,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse710",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-713",
+    "name": "Cuernavaca",
+    "address": "Av. Vicente Guerrero 205, Lomas de la Selva, Cuernavaca, Morelos, Mexico, 62270",
+    "country": "MX",
+    "region": "MOR",
+    "city": "Cuernavaca",
+    "timezone": "America/Mexico_City",
+    "lat": 18.93448089,
+    "lon": -99.23342975,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse713",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5304",
+    "name": "Monterrey Carretera Nacional",
+    "address": "Carretera Nacional Km. 268 +500 5001, Bosques de Valle Alto, Monterrey, NuevoLeon, Mexico, 64989",
+    "country": "MX",
+    "region": "NLE",
+    "city": "Monterrey",
+    "timezone": "America/Monterrey",
+    "lat": 25.5781498,
+    "lon": -100.2512201,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5304",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-717",
+    "name": "Monterrey Cumbres",
+    "address": "Alejandro de Rodas 6767, Pedregal Cumbres, Monterrey, NuevoLeon, Mexico, 64344",
+    "country": "MX",
+    "region": "NLE",
+    "city": "Monterrey",
+    "timezone": "America/Monterrey",
+    "lat": 25.7295984,
+    "lon": -100.3927985,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse717",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-addr-11672402577584",
+    "name": "Monterrey Sendero",
+    "address": "Av. Sendero Divisorio 751, Joyas de Anáhuac, Monterrey, NuevoLeon, Mexico, 66059",
+    "country": "MX",
+    "region": "NLE",
+    "city": "Monterrey",
+    "timezone": "America/Monterrey",
+    "lat": 25.769867,
+    "lon": -100.282052,
+    "canonical_maps_url": null,
+    "external_place_id": "11672402577584",
+    "is_active": false,
+    "business_hours": []
+  },
+  {
+    "id": "costco-mx-715",
+    "name": "Monterrey",
+    "address": "Av. Lázaro Cárdenas 800, Valle Oriente, San Pedro de la Garza, NuevoLeon, Mexico, 66260",
+    "country": "MX",
+    "region": "NLE",
+    "city": "San Pedro de la Garza",
+    "timezone": "America/Monterrey",
+    "lat": 25.6398144,
+    "lon": -100.3177396,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse715",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-714",
+    "name": "Puebla",
+    "address": "Blvd. del Niño Poblano 2904, Reserva Territorial Atlixcáyotl, Puebla, Puebla, Mexico, 72197",
+    "country": "MX",
+    "region": "PUE",
+    "city": "Puebla",
+    "timezone": "America/Mexico_City",
+    "lat": 19.0334989,
+    "lon": -98.23779377,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse714",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-704",
+    "name": "Querétaro",
+    "address": "Blvd. Bernardo Quintana 4107, Plaza del Parque, Querétaro, Queretaro, Mexico, 76169",
+    "country": "MX",
+    "region": "QUE",
+    "city": "Querétaro",
+    "timezone": "America/Mexico_City",
+    "lat": 20.6142531,
+    "lon": -100.3937641,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse704",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-712",
+    "name": "Cancún",
+    "address": "Av. Kabah 24, Benito Juárez, Cancún, Quintana Roo, Mexico, 77500",
+    "country": "MX",
+    "region": "ROO",
+    "city": "Cancún",
+    "timezone": "America/Cancun",
+    "lat": 21.148481,
+    "lon": -86.83546,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse712",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5309",
+    "name": "Culiacán",
+    "address": "Blvd. Pedro Infante Poniente 2152, Desarrollo Urbano Tres Ríos, Culiacán, Sinaloa, Mexico, 80020",
+    "country": "MX",
+    "region": "SIN",
+    "city": "Culiacán",
+    "timezone": "America/Mazatlan",
+    "lat": 24.799144,
+    "lon": -107.4249186,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5309",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-716",
+    "name": "San Luis Potosí",
+    "address": "Av. Chapultepec 200, Fracc. Colinas del Parque, San Luis Potosí, San Luis Potosi, Mexico, 78260",
+    "country": "MX",
+    "region": "SLP",
+    "city": "San Luis Potosí",
+    "timezone": "America/Mexico_City",
+    "lat": 22.13841988,
+    "lon": -101.00593,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse716",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-751",
+    "name": "Hermosillo",
+    "address": "Blvd. Luis Donaldo Colosio 416, Villa Satélite, Hermosillo, Sonora, Mexico, 83200",
+    "country": "MX",
+    "region": "SON",
+    "city": "Hermosillo",
+    "timezone": "America/Hermosillo",
+    "lat": 29.08265135,
+    "lon": -110.9792415,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse751",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5314",
+    "name": "Villahermosa",
+    "address": "Periférico Carlos Pellicer Cámara 403, Plutarco Elías Calles, Villahermosa, Tabasco, Mexico, 86170",
+    "country": "MX",
+    "region": "TAB",
+    "city": "Villahermosa",
+    "timezone": "America/Mexico_City",
+    "lat": 17.9663734,
+    "lon": -92.9316065,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5314",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-732",
+    "name": "Veracruz",
+    "address": "Blvd. Adolfo Ruiz Cortines 1228, Fracc. S.U.T.S.E.M., Boca del Río, Veracruz, Mexico, 94294",
+    "country": "MX",
+    "region": "VER",
+    "city": "Boca del Río",
+    "timezone": "America/Mexico_City",
+    "lat": 19.16292455,
+    "lon": -96.10657486,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse732",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-719",
+    "name": "Xalapa",
+    "address": "Carretera Xalapa - Veracruz Km 1.8, Las Ánimas, Xalapa, Veracruz, Mexico, 91190",
+    "country": "MX",
+    "region": "VER",
+    "city": "Xalapa",
+    "timezone": "America/Mexico_City",
+    "lat": 19.5161154,
+    "lon": -96.88307973,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse719",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  },
+  {
+    "id": "costco-mx-5308",
+    "name": "Mérida",
+    "address": "Calle 3-B 243, Renovación, Mérida, Yucatan, Mexico, 97110",
+    "country": "MX",
+    "region": "YUC",
+    "city": "Mérida",
+    "timezone": "America/Merida",
+    "lat": 21.037792,
+    "lon": -89.6301495,
+    "canonical_maps_url": null,
+    "external_place_id": "costcoMexicoWharehouse5308",
+    "is_active": true,
+    "business_hours": [
+      {
+        "day_of_week": 0,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 1,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 2,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 3,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 4,
+        "open_minutes": 600,
+        "close_minutes": 1230
+      },
+      {
+        "day_of_week": 5,
+        "open_minutes": 570,
+        "close_minutes": 1260
+      },
+      {
+        "day_of_week": 6,
+        "open_minutes": 600,
+        "close_minutes": 1200
+      }
+    ]
+  }
+]
