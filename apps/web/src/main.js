@@ -138,11 +138,23 @@ elements.resetView.addEventListener("click", () => {
   map.flyTo({ ...DEFAULT_VIEW, duration: 1300, essential: true });
 });
 
-elements.feedToggle.addEventListener("click", () => {
+elements.feedToggle.addEventListener("pointerup", (event) => {
+  event.preventDefault();
   setPanelOpen("feed", !state.feedOpen);
 });
 
-elements.dossierToggle.addEventListener("click", () => {
+elements.feedToggle.addEventListener("click", (event) => {
+  if (event.detail !== 0) return;
+  setPanelOpen("feed", !state.feedOpen);
+});
+
+elements.dossierToggle.addEventListener("pointerup", (event) => {
+  event.preventDefault();
+  setPanelOpen("dossier", !state.dossierOpen);
+});
+
+elements.dossierToggle.addEventListener("click", (event) => {
+  if (event.detail !== 0) return;
   setPanelOpen("dossier", !state.dossierOpen);
 });
 
@@ -159,6 +171,7 @@ elements.statusFilter.addEventListener("change", (event) => {
 });
 
 document.addEventListener("click", (event) => {
+  if (event.target.closest("#feed-toggle, #dossier-toggle")) return;
   const row = event.target.closest("[data-store-id]");
   if (row) selectStore(row.dataset.storeId, { fly: true });
 });
