@@ -40,9 +40,12 @@ const state = {
   search: "",
   statusFilter: "ALL",
   mapReady: false,
+  feedOpen: !window.matchMedia("(max-width: 900px)").matches,
+  dossierOpen: !window.matchMedia("(max-width: 900px)").matches,
 };
 
 const elements = {
+  shell: document.querySelector(".shell"),
   fieldStatus: document.querySelector("#field-status"),
   apiStatus: document.querySelector("#api-status"),
   connectionDot: document.querySelector("#connection-dot"),
@@ -58,6 +61,8 @@ const elements = {
   signalHealth: document.querySelector("#signal-health-grid"),
   coverageRate: document.querySelector("#coverage-rate"),
   dossier: document.querySelector("#dossier"),
+  feedToggle: document.querySelector("#feed-toggle"),
+  dossierToggle: document.querySelector("#dossier-toggle"),
   resetView: document.querySelector("#reset-view"),
   mapReadout: document.querySelector("#map-readout"),
   loading: document.querySelector("#loading-screen"),
@@ -65,6 +70,7 @@ const elements = {
 
 document.documentElement.dataset.theme = state.theme;
 elements.themeLabel.textContent = state.theme === "dark" ? "LIGHT" : "DARK";
+syncPanelState();
 
 const map = new maplibregl.Map({
   container: "map",
@@ -132,6 +138,14 @@ elements.resetView.addEventListener("click", () => {
   map.flyTo({ ...DEFAULT_VIEW, duration: 1300, essential: true });
 });
 
+elements.feedToggle.addEventListener("click", () => {
+  setPanelOpen("feed", !state.feedOpen);
+});
+
+elements.dossierToggle.addEventListener("click", () => {
+  setPanelOpen("dossier", !state.dossierOpen);
+});
+
 elements.search.addEventListener("input", (event) => {
   state.search = event.target.value.trim().toLowerCase();
   renderFeeds();
@@ -147,6 +161,14 @@ elements.statusFilter.addEventListener("change", (event) => {
 document.addEventListener("click", (event) => {
   const row = event.target.closest("[data-store-id]");
   if (row) selectStore(row.dataset.storeId, { fly: true });
+});
+
+window.addEventListener("resize", () => {
+  if (!isMobileLayout()) {
+    state.feedOpen = true;
+    state.dossierOpen = true;
+    syncPanelState();
+  }
 });
 
 loadMonitor();
@@ -335,6 +357,7 @@ async function selectStore(storeId, { fly }) {
   renderFeeds();
   updateSelectedLayer();
   if (fly) {
+    if (isMobileLayout()) setPanelOpen("feed", false);
     map.flyTo({
       center: [item.store.lon, item.store.lat],
       zoom: Math.max(map.getZoom(), 8.6),
@@ -343,6 +366,8 @@ async function selectStore(storeId, { fly }) {
       duration: 1600,
       essential: true,
     });
+  } else if (isMobileLayout()) {
+    setPanelOpen("dossier", true);
   }
   await loadDossier(storeId, { renderLoading: true });
 }
@@ -500,6 +525,26 @@ function setConnectionState(mode, detail = "") {
 
 function hideLoadingWhenReady() {
   if (state.mapReady && state.summary) elements.loading.classList.add("is-hidden");
+}
+
+function setPanelOpen(panel, open) {
+  if (panel === "feed") state.feedOpen = open;
+  if (panel === "dossier") state.dossierOpen = open;
+  syncPanelState();
+  window.setTimeout(() => map.resize(), 180);
+}
+
+function syncPanelState() {
+  elements.shell.classList.toggle("feed-open", state.feedOpen);
+  elements.shell.classList.toggle("dossier-open", state.dossierOpen);
+  elements.feedToggle.setAttribute("aria-expanded", String(state.feedOpen));
+  elements.dossierToggle.setAttribute("aria-expanded", String(state.dossierOpen));
+  elements.feedToggle.textContent = state.feedOpen ? "HIDE FEED" : "FEED";
+  elements.dossierToggle.textContent = state.dossierOpen ? "HIDE DOSSIER" : "DOSSIER";
+}
+
+function isMobileLayout() {
+  return window.matchMedia("(max-width: 900px)").matches;
 }
 
 function apiBaseFromLocation() {

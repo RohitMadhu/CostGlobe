@@ -43,7 +43,12 @@
         </div>
       </header>
 
-      <aside class="left-rail panel">
+      <div class="panel-toggles" aria-label="Panel controls">
+        <button id="feed-toggle" class="panel-toggle panel" type="button" aria-controls="feed-panel" aria-expanded="false">FEED</button>
+        <button id="dossier-toggle" class="panel-toggle panel" type="button" aria-controls="dossier" aria-expanded="false">DOSSIER</button>
+      </div>
+
+      <aside id="feed-panel" class="left-rail panel">
         <div class="rail-header">
           <div>
             <span class="eyebrow">ANOMALY FEED</span>

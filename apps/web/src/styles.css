@@ -136,6 +136,8 @@ h2 { font-size: 18px; line-height: 1.2; letter-spacing: -0.01em; }
 
 .topbar-metrics { display: flex; align-items: stretch; gap: 10px; }
 
+.panel-toggles { display: none; }
+
 .metric-chip {
   min-width: 120px;
   padding: 10px 12px;
@@ -147,6 +149,7 @@ h2 { font-size: 18px; line-height: 1.2; letter-spacing: -0.01em; }
 .metric-chip strong { display: block; margin-top: 5px; font-size: 14px; }
 
 .icon-button,
+.panel-toggle,
 .map-controls button,
 .locate-button {
   border: 1px solid var(--border);
@@ -166,6 +169,16 @@ h2 { font-size: 18px; line-height: 1.2; letter-spacing: -0.01em; }
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
+}
+
+.panel-toggle {
+  min-height: 38px;
+  padding: 0 12px;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .theme-icon { width: 11px; height: 11px; border: 1.5px solid currentColor; border-radius: 50%; box-shadow: inset 5px 0 0 currentColor; }
@@ -332,15 +345,62 @@ h2 { font-size: 18px; line-height: 1.2; letter-spacing: -0.01em; }
   .topbar { top: 10px; right: 10px; left: 10px; width: auto; min-height: 72px; padding: 11px 13px; transform: none; }
   h1 { font-size: 16px; }
   .topbar .metric-chip { min-width: 90px; }
-  .left-rail { top: 94px; bottom: 10px; left: 10px; width: min(310px, calc(100vw - 20px)); }
-  .right-drawer { display: none; }
-  .map-controls { right: 10px; bottom: 10px; left: auto; transform: none; }
+  .panel-toggles {
+    position: absolute;
+    top: 96px;
+    right: 10px;
+    left: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    pointer-events: auto;
+  }
+  .panel-toggle {
+    flex: 1;
+    max-width: 160px;
+    background: var(--panel);
+  }
+  .left-rail,
+  .right-drawer {
+    top: 142px;
+    bottom: 10px;
+    width: min(360px, calc(100vw - 20px));
+    max-height: calc(100vh - 152px);
+    transition: transform 220ms ease, opacity 180ms ease, visibility 180ms ease;
+  }
+  .left-rail {
+    left: 10px;
+    transform: translateX(calc(-100% - 16px));
+    opacity: 0;
+    visibility: hidden;
+  }
+  .right-drawer {
+    right: 10px;
+    display: block;
+    transform: translateX(calc(100% + 16px));
+    opacity: 0;
+    visibility: hidden;
+  }
+  .shell.feed-open .left-rail,
+  .shell.dossier-open .right-drawer {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  .map-controls { right: 10px; bottom: 10px; left: auto; transform: none; max-width: calc(100vw - 20px); }
   .maplibregl-ctrl-bottom-right { right: 8px; bottom: 56px; }
 }
 
 @media (max-width: 620px) {
   .topbar-metrics .metric-chip { display: none; }
-  .left-rail { width: 274px; }
+  .topbar { min-height: 80px; }
+  .panel-toggles { top: 102px; }
+  .left-rail,
+  .right-drawer {
+    top: 148px;
+    width: calc(100vw - 20px);
+    max-height: calc(100vh - 158px);
+  }
   .filters { grid-template-columns: 1fr; }
   .map-controls span:last-child,
   .control-divider { display: none; }
